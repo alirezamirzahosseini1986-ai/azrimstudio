@@ -4,6 +4,7 @@ from playwright.async_api import async_playwright
 D = pathlib.Path(__file__).parent
 W = pathlib.Path("/home/claude/work/pr01"); W.mkdir(parents=True, exist_ok=True)
 LOGO = pathlib.Path("/home/claude/azrimstudio/img/logo.png").as_uri()
+SPEED = 1.25
 FPS, SEC, Y = 30, 22, 1536
 NAVY, RED, PINK, BLUE, YEL, GRN, GOLD, CREAM, INK = "#141824", "#D8332F", "#E87FA3", "#3F7FC4", "#F2C230", "#3E8E57", "#C9A84C", "#F3E9DA", "#151515"
 
@@ -97,9 +98,9 @@ async def main(only=None):
         b = await p.chromium.launch(executable_path="/usr/bin/google-chrome")
         pg = await b.new_page(viewport={"width":1080,"height":1920})
         await pg.goto((D/"_pr01.html").as_uri()); await pg.wait_for_timeout(800)
-        for i in (only if only is not None else range(int(FPS*SEC))):
-            await pg.evaluate(f"setT({i/FPS})")
+        for i in (only if only is not None else range(int(FPS*SEC/SPEED))):
+            await pg.evaluate(f"setT({i/FPS*SPEED})")
             await pg.screenshot(path=str(out/f"f{i:04d}.jpg"), type="jpeg", quality=92)
         await b.close()
 if __name__ == "__main__":
-    asyncio.run(main([int(round(float(x)*FPS)) for x in sys.argv[1:]] if len(sys.argv) > 1 else None))
+    asyncio.run(main([int(round(float(x)*FPS/SPEED)) for x in sys.argv[1:]] if len(sys.argv) > 1 else None))

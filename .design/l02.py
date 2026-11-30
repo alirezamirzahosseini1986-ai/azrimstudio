@@ -4,6 +4,7 @@ from playwright.async_api import async_playwright
 D = pathlib.Path(__file__).parent
 W = pathlib.Path("/home/claude/work/l02"); W.mkdir(parents=True, exist_ok=True)
 LOGO = pathlib.Path("/home/claude/azrimstudio/img/logo.png").as_uri()
+SPEED = 1.35
 FPS, SEC, Y = 30, 45, 1536
 TERRA, CREAM, INK, GOLD, RED = "#B5702A", "#F3E9DA", "#151515", "#C9A84C", "#D8432A"
 SPOON = ""
@@ -111,7 +112,7 @@ function pop(id,s){{const k=BK((T-s)/.4),el=$(id);el.style.opacity=Math.min(1,Ma
 function draw(id,s,d){{const p=$(id),L=p.getTotalLength();p.style.strokeDasharray=L;p.style.strokeDashoffset=L*(1-E((T-s)/d))}}
 const steps=[[0,'Brief'],[4.5,'Step 1 · kill the clichés'],[11,'Step 2 · type'],[18,'Step 3 · the idea'],[26,'Step 4 · colour'],[33,'Step 5 · test it'],[40,'Done']];
 window.setT=t=>{{T=t;
- const s=Math.floor(t);$('tm').textContent='00:'+String(s).padStart(2,'0');
+ const s=Math.floor(t/1.35);$('tm').textContent='00:'+String(s).padStart(2,'0');
  let lab='';for(const [a,b] of steps) if(t>=a) lab=b; $('st').textContent=lab;
  const dark=(t>=40);$('tm').style.background=dark?'{CREAM}':'{INK}';$('tm').style.color=dark?'{TERRA}':'{CREAM}';$('st').style.color=dark?'{CREAM}':'{INK}';
  vis('s1',-1,4.5);vis('s2',4.5,11);vis('s3',11,18);vis('s4',18,26);vis('s5',26,33);vis('s6',33,40);vis('s7',40,99);
@@ -135,10 +136,10 @@ async def main(only=None):
         b = await p.chromium.launch(executable_path="/usr/bin/google-chrome")
         pg = await b.new_page(viewport={"width":1080,"height":1920})
         await pg.goto((D/"_l02.html").as_uri()); await pg.wait_for_timeout(800)
-        frames = only if only is not None else range(int(FPS*SEC))
+        frames = only if only is not None else range(int(FPS*SEC/SPEED))
         for i in frames:
-            await pg.evaluate(f"setT({i/FPS})")
+            await pg.evaluate(f"setT({i/FPS*SPEED})")
             await pg.screenshot(path=str(out/f"f{i:04d}.jpg"), type="jpeg", quality=92)
         await b.close()
 if __name__ == "__main__":
-    asyncio.run(main([int(round(float(x)*FPS)) for x in sys.argv[1:]] if len(sys.argv) > 1 else None))
+    asyncio.run(main([int(round(float(x)*FPS/SPEED)) for x in sys.argv[1:]] if len(sys.argv) > 1 else None))
