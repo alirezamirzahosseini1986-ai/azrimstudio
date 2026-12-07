@@ -14,9 +14,9 @@ def window(inner, dark=False, w=450, h=520):
 def gift(x, y, s, c, r=0):
     return f'<div style="position:absolute;left:{x}px;top:{y}px;width:{s}px;height:{s*.8:.0f}px;background:{c};transform:rotate({r}deg)"><div style="position:absolute;left:45%;top:0;width:10%;height:100%;background:{GOLD}"></div><div style="position:absolute;top:40%;left:0;height:12%;width:100%;background:{GOLD}"></div></div>'
 CLUTTER = "".join(gift(20+(i*67)%330, 250+(i*53)%170, 50+(i*13)%40, ["#c0392b","#2e7d32","#1565c0","#f9a825","#6a1b9a"][i%5], (i*17)%30-15) for i in range(14)) + \
-  '<div style="position:absolute;top:20px;left:10px;right:10px;font-family:IT;font-weight:800;font-size:26px;color:#c0392b;transform:rotate(-4deg)">SALE!! -20% -30% NEW ARRIVALS GIFT CARDS OPEN SUNDAY</div>' + \
-  "".join(f'<div style="position:absolute;left:{30+k*80}px;top:80px;width:14px;height:14px;border-radius:50%;background:{["#ffeb3b","#e91e63","#00e5ff"][k%3]}"></div>' for k in range(5))
-HERO = gift(140, 230, 140, "#8b1e1e") + '<div style="position:absolute;top:60px;left:0;right:0;text-align:center;font-family:IS;font-style:italic;font-size:44px;color:#151515">The gift they’ll keep.</div><div style="position:absolute;top:118px;left:0;right:0;text-align:center;font-family:RC;font-size:16px;letter-spacing:.1em;color:#6e6a60">FROM 9 900 FT · INSIDE →</div>'
+  '<div style="position:absolute;top:20px;left:10px;right:10px;font-family:IT;font-weight:800;font-size:26px;line-height:1.3;color:#c0392b;transform:rotate(-4deg)">SALE!! -20% -30% NEW ARRIVALS GIFT CARDS OPEN SUNDAY</div>' + \
+  "".join(f'<div style="position:absolute;left:{30+k*80}px;top:124px;width:14px;height:14px;border-radius:50%;background:{["#ffeb3b","#e91e63","#00e5ff"][k%3]}"></div>' for k in range(5))
+HERO = gift(140, 230, 140, "#8b1e1e") + '<div style="position:absolute;top:60px;left:0;right:0;text-align:center;font-family:IS;font-style:italic;font-size:44px;color:#151515">The gift they’ll keep.</div><div style="position:absolute;top:130px;left:0;right:0;text-align:center;font-family:RC;font-size:16px;letter-spacing:.1em;color:#6e6a60">FROM 9 900 FT · INSIDE →</div>'
 
 def compare(i, n, title, why, bad, good, fix, dark, label):
     c = "#EFEBE1" if dark else "#151515"
@@ -33,7 +33,7 @@ def compare(i, n, title, why, bad, good, fix, dark, label):
 
 S = []
 S.append(page(1, f"""
-<div class=an style="position:absolute;top:140px;left:56px;font-size:150px;line-height:.88">Your Christmas<br>window.</div>
+<div class=an style="position:absolute;top:140px;left:56px;font-size:150px;line-height:1.02">Your Christmas<br>window.</div>
 <div class=it style="position:absolute;top:470px;left:64px;width:470px;font-size:64px;line-height:1.02">5 rules that make people stop.</div>
 <div style="position:absolute;top:440px;left:600px;transform:rotate(3deg) scale(.86);transform-origin:0 0">{window(HERO)}</div>
 <div class=hw style="position:absolute;top:1060px;left:70px;font-size:46px;transform:rotate(-4deg)">swipe →</div>
@@ -57,7 +57,7 @@ S.append(compare(6, "05", "Let the window work after closing.", "People pass at 
 items = ["One hero product or gift idea", "A warm spotlight on a timer", "One big message at eye level", "Half the stuff, double the space", "QR code + opening hours"]
 rows = "".join(f'<div style="display:flex;align-items:center;gap:26px;margin-top:34px"><div style="width:58px;height:58px;border:4px solid #151515;flex:none"></div><span style="font-size:42px">{t}</span></div>' for t in items)
 S.append(page(7, f"""
-<div class=an style="position:absolute;top:140px;left:64px;font-size:150px;line-height:.9">The window<br>check</div>
+<div class=an style="position:absolute;top:140px;left:64px;font-size:150px;line-height:1.02">The window<br>check</div>
 <div style="position:absolute;top:470px;left:64px">{rows}</div>
 <div class=hw style="position:absolute;top:1090px;left:560px;font-size:56px;color:{RED};transform:rotate(-5deg)">save this ↓</div>
 """, label="Checklist"))

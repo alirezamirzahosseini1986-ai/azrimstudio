@@ -14,7 +14,7 @@ B1 = board(f"""<div style="position:absolute;inset:0;background:#fffdf5"></div>
 <div style="position:absolute;left:30px;top:24px;font-family:HW;font-size:58px;color:#1565c0">Kovács</div>
 <div style="position:absolute;left:250px;top:30px;font-family:AN;font-size:54px;color:#c62828">VÍZ-GÁZ-FŰTÉS!!!</div>
 <svg style="position:absolute;right:30px;top:120px" width=120 height=150 viewBox="0 0 100 120"><path d="M50 5 C 20 50, 10 70, 10 85 A 40 35 0 0 0 90 85 C 90 70, 80 50, 50 5 Z" fill="#29b6f6"/><circle cx=35 cy=80 r=8 fill="#fff"/></svg>
-<div style="position:absolute;left:34px;top:130px;font-family:IS;font-style:italic;font-size:30px;color:#333;line-height:1.35">Duguláselhárítás, csőtörés, kazáncsere,<br>fürdőszoba felújítás, klíma, napelem...</div>
+<div style="position:absolute;left:34px;top:130px;font-family:IS;font-style:italic;font-size:30px;color:#333;line-height:1.5">Duguláselhárítás, csőtörés, kazáncsere,<br>fürdőszoba felújítás, klíma, napelem...</div>
 <div style="position:absolute;left:34px;bottom:30px;font-family:IT;font-size:22px;color:#444;line-height:1.5">Tel: +36 30 111 2233 · +36 20 444 5566 · +36 1 777 8899<br>kovacs.vizgaz.futes.szerviz@freemail.hu · www.kovacs-viz-gaz-futes-szerviz.hu</div>""")
 A1 = board(f"""<div style="position:absolute;inset:0;background:#0f3b5f;color:#fff"></div>
 <div class=an style="position:absolute;left:44px;top:40px;font-size:96px;color:#fff;line-height:.9">KOVÁCS</div>
@@ -22,7 +22,7 @@ A1 = board(f"""<div style="position:absolute;inset:0;background:#0f3b5f;color:#f
 <div style="position:absolute;left:46px;bottom:50px;font-family:AN;font-size:64px;color:#fff">+36 30 111 2233</div>
 <div style="position:absolute;right:44px;bottom:44px;width:120px;height:120px;background:repeating-conic-gradient(#0f3b5f 0 25%,#fff 0 50%) 0 0/24px 24px;border:8px solid #fff"></div>""")
 B2 = board(f"""<div style="position:absolute;inset:0;background:#f8c8d4"></div>
-<div style="position:absolute;left:0;right:0;top:150px;text-align:center;font-family:Allura;font-size:120px;color:#e6b980">Lina's Hair &amp; Beauty</div>
+<div style="position:absolute;left:0;right:0;top:170px;text-align:center;font-family:Allura;font-size:96px;line-height:1.2;white-space:nowrap;color:#e6b980">Lina's Hair &amp; Beauty</div>
 <div style="position:absolute;left:0;right:0;bottom:60px;text-align:center;font-family:Allura;font-size:34px;color:#e6b980">by appointment · @linashairandbeautystudio_budapest</div>""")
 A2 = board(f"""<div style="position:absolute;inset:0;background:#151515"></div>
 <div class=an style="position:absolute;left:0;right:0;top:80px;text-align:center;font-size:150px;color:#f8c8d4;line-height:.9">LINA</div>
@@ -36,9 +36,9 @@ A3 = board(f"""<div style="position:absolute;inset:0;background:#F3E9DA"></div>
 <div style="position:absolute;left:46px;top:120px;font-family:RC;font-size:22px;letter-spacing:.08em;color:#151515">THE 10TH COFFEE IS ON US</div>
 <div style="position:absolute;left:46px;top:190px;display:grid;grid-template-columns:repeat(5,110px);gap:20px">{''.join(f'<div style="width:110px;height:110px;border-radius:50%;border:4px solid #B9502C;{"background:#B9502C" if i<3 else ""}"></div>' for i in range(10))}</div>""")
 SCENES = [  # (id, t0, t1, num, title, before, after, circle, note)
- ("a", 2.6, 9.0, "01", "The plumber", B1, A1, (520, 940, 420, 120), "3 numbers, 4 fonts, 1 water drop"),
- ("b", 9.0, 14.6, "02", "The hair salon", B2, A2, (540, 880, 400, 120), "pretty — but can you read it?"),
- ("c", 14.6, 20.2, "03", "The café", B3, A3, (540, 900, 420, 150), "a menu nobody keeps"),
+ ("a", 2.6, 9.0, "01", "The plumber", B1, A1, (512, 1056, 476, 74), "3 numbers, 4 fonts, 1 water drop"),
+ ("b", 9.0, 14.6, "02", "The hair salon", B2, A2, (575, 895, 448, 147), "pretty — but can you read it?"),
+ ("c", 14.6, 20.2, "03", "The café", B3, A3, (484, 821, 435, 172), "a menu nobody keeps"),
 ]
 
 def scene(sid, t0, t1, num, title, before, after, circ, note):
@@ -68,7 +68,7 @@ svg.o{{position:absolute;inset:0;z-index:6;pointer-events:none}}
  <div class=frame style="left:70px;top:520px;width:432px;height:413px;transform:rotate(-4deg)"><div style="width:900px;height:860px;transform:scale(.48);transform-origin:0 0;position:relative">{B1}</div></div>
  <div class=frame style="left:560px;top:470px;width:432px;height:413px;transform:rotate(3deg)"><div style="width:900px;height:860px;transform:scale(.48);transform-origin:0 0;position:relative">{B2}</div></div>
  <div class=frame style="left:250px;top:880px;width:558px;height:533px;transform:rotate(-1deg)"><div style="width:900px;height:860px;transform:scale(.62);transform-origin:0 0;position:relative">{B3}</div></div>
- <div class="x it" id=h1 style="top:1460px;left:72px;font-size:96px;line-height:.95;z-index:8">I fixed 3<br>business cards.</div>
+ <div class="x it" id=h1 style="top:1450px;left:72px;font-size:96px;line-height:1.06;z-index:8">I fixed 3<br>business cards.</div>
 </div>
 {''.join(scene(*s) for s in SCENES)}
 <div class=L id=s5>
@@ -93,7 +93,7 @@ window.setT=t=>{{T=t;
  vis('s1',-1,2.6,.12);rise('h1',.2,.4,40);
  for(const [id,a,b] of SC){{vis('s'+id,a,b);
   draw('c'+id,a+.5,.4); {{const k=E((t-(a+.9))/.3);$('n'+id).style.opacity=t<a+3.2?k:Math.max(0,1-(t-(a+3.2))/.2)}}
-  const w=E((t-(a+3.2))/.8); $('af'+id).style.clipPath=`inset(0 ${{100-100*w}}% 0 0)`;
+  const cut=t>=a+3.3, pk=cut?E((t-(a+3.3))/.25):0; $('af'+id).style.clipPath=cut?'none':'inset(0 100% 0 0)'; $('bf'+id).style.visibility=cut?'hidden':'visible'; $('af'+id).style.transform=`scale(${{cut?1.035-0.035*pk:1}})`;
   $('c'+id).style.opacity=t<a+3.2?1:Math.max(0,1-(t-(a+3.2))/.3);
   draw('u'+id,a+3.6,1.1);
   const after=t>a+3.6; $('lbt'+id).textContent=after?'After':'Before'; $('lbt'+id).style.background=after?'{GOLD}':'{RED}'; $('lbt'+id).style.color=after?'{INK}':'#fff';

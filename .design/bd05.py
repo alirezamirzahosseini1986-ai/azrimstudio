@@ -20,8 +20,8 @@ B3 = board(HEAD("background:linear-gradient(135deg,#B9502C,#7a2f18)") + STARS("4
 A3 = board(HEAD("background:linear-gradient(135deg,#B9502C,#7a2f18)") + STARS("4.6", 12) + '<div style="margin-top:22px;font-size:24px;line-height:1.45"><b>Peter M.</b> ★★☆☆☆<br>Waited 20 minutes for a croissant.</div><div style="margin-top:10px;margin-left:24px;padding:14px 18px;background:#f1f3f4;border-radius:12px;font-size:22px;line-height:1.45"><b>Response from the owner</b><br>Sorry, Peter — Saturday rush. Next croissant is on us.</div></div>')
 SCENES = [  # (id, t0, t1, num, title, before, after, circle, note)
  ("a", 2.6, 9.0, "01", "Photos", B1, A1, (540, 680, 380, 140), "no photos = people scroll on"),
- ("b", 9.0, 14.6, "02", "Holiday hours", B2, A2, (520, 1000, 380, 120), "“hours might differ” = they go elsewhere"),
- ("c", 14.6, 20.2, "03", "Reviews", B3, A3, (520, 1080, 380, 110), "a bad review with no reply"),
+ ("b", 9.0, 14.6, "02", "Holiday hours", B2, A2, (384, 987, 334, 190), "“hours might differ” = they go elsewhere"),
+ ("c", 14.6, 20.2, "03", "Reviews", B3, A3, (468, 979, 383, 210), "a bad review with no reply"),
 ]
 
 def scene(sid, t0, t1, num, title, before, after, circ, note):
@@ -51,7 +51,7 @@ svg.o{{position:absolute;inset:0;z-index:6;pointer-events:none}}
  <div class=frame style="left:70px;top:520px;width:432px;height:413px;transform:rotate(-4deg)"><div style="width:900px;height:860px;transform:scale(.48);transform-origin:0 0;position:relative">{B1}</div></div>
  <div class=frame style="left:560px;top:470px;width:432px;height:413px;transform:rotate(3deg)"><div style="width:900px;height:860px;transform:scale(.48);transform-origin:0 0;position:relative">{B2}</div></div>
  <div class=frame style="left:250px;top:880px;width:558px;height:533px;transform:rotate(-1deg)"><div style="width:900px;height:860px;transform:scale(.62);transform-origin:0 0;position:relative">{B3}</div></div>
- <div class="x it" id=h1 style="top:1460px;left:72px;font-size:96px;line-height:.95;z-index:8">Your Google profile<br>before Christmas.</div>
+ <div class="x it" id=h1 style="top:1450px;left:72px;font-size:96px;line-height:1.06;z-index:8">Your Google profile<br>before Christmas.</div>
 </div>
 {''.join(scene(*s) for s in SCENES)}
 <div class=L id=s5>
@@ -76,7 +76,7 @@ window.setT=t=>{{T=t;
  vis('s1',-1,2.6,.12);rise('h1',.2,.4,40);
  for(const [id,a,b] of SC){{vis('s'+id,a,b);
   draw('c'+id,a+.5,.4); {{const k=E((t-(a+.9))/.3);$('n'+id).style.opacity=t<a+3.2?k:Math.max(0,1-(t-(a+3.2))/.2)}}
-  const w=E((t-(a+3.2))/.8); $('af'+id).style.clipPath=`inset(0 ${{100-100*w}}% 0 0)`;
+  const cut=t>=a+3.3, pk=cut?E((t-(a+3.3))/.25):0; $('af'+id).style.clipPath=cut?'none':'inset(0 100% 0 0)'; $('bf'+id).style.visibility=cut?'hidden':'visible'; $('af'+id).style.transform=`scale(${{cut?1.035-0.035*pk:1}})`;
   $('c'+id).style.opacity=t<a+3.2?1:Math.max(0,1-(t-(a+3.2))/.3);
   draw('u'+id,a+3.6,1.1);
   const after=t>a+3.6; $('lbt'+id).textContent=after?'After':'Before'; $('lbt'+id).style.background=after?'{GOLD}':'{RED}'; $('lbt'+id).style.color=after?'{INK}':'#fff';
