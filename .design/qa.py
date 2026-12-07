@@ -86,6 +86,8 @@ JS = r"""
   const seenAt = (x, y, els) => { const got = new Set(); if (x < 0 || y < 0 || x > innerWidth || y > innerHeight) return got;
     for (const e of document.elementsFromPoint(x, y)) { if (!clipOK(e, x, y)) continue; els.forEach((t, i) => { if ((e === t || t.contains(e) || e.contains(t)) && clipOK(t, x, y)) got.add(i); });
       if (got.size === els.length) break; if (!els.some(t => e.contains(t)) && opaque(e)) break; } return got; };
+  const gVis = (g, x, y) => { if (x < 0 || y < 0 || x > innerWidth || y > innerHeight) return false; const svg = g.ownerSVGElement || g;
+    for (const e of document.elementsFromPoint(x, y)) { if (e === g || e === svg || svg.contains(e)) return true; if (opaque(e)) return false; } return true; };
   const shown = L => { const k = L.ink; for (const [fx, fy] of [[.5,.5],[.2,.5],[.8,.5],[.5,.3],[.5,.7]]) if (seenAt(k.l + (k.r-k.l)*fx, k.t + (k.b-k.t)*fy, [L.el]).size) return true; return false; };
   const V = lines.filter(shown); lines.length = 0; lines.push(...V);
   const ov = (a, b) => Math.max(0, Math.min(a.r, b.r) - Math.max(a.l, b.l)) * Math.max(0, Math.min(a.b, b.b) - Math.max(a.t, b.t));
@@ -139,21 +141,36 @@ JS = r"""
     const hits = new Set(); const hw = Math.max(0, parseFloat(cs.strokeWidth) * Math.hypot(m.a, m.b) / 2 - 2);
     for (let s = 0; s <= visEnd; s += 3) {
       const p = g.getPointAtLength(s), x = m.a * p.x + m.c * p.y + m.e, y = m.b * p.x + m.d * p.y + m.f;
-      for (let i = 0; i < lines.length; i++) { const k = lines[i].ink; if (x > k.l + 2 - hw && x < k.r - 2 + hw && y > k.t + 2 - hw && y < k.b - 2 + hw) hits.add(i); }
+      for (let i = 0; i < lines.length; i++) { const k = lines[i].ink; if (!hits.has(i) && x > k.l + 2 - hw && x < k.r - 2 + hw && y > k.t + 2 - hw && y < k.b - 2 + hw && gVis(g, Math.min(Math.max(x, k.l), k.r), Math.min(Math.max(y, k.t), k.b))) hits.add(i); }
     }
     for (const i of hits) out.push({ code: 'W1', msg: `stroke through text: "${lines[i].txt}"`, box: lines[i].ink });
   }
   // W4: text ink over solid SVG shapes (logos, letters drawn as SVG, icons)
   for (const g of geos) {
     if (skip(g, 'shape') || !vis(g)) continue;
-    const cs = getComputedStyle(g); if ((cs.fill === 'none' || cs.fillOpacity === '0') && cs.stroke === 'none') continue;
+    const cs = getComputedStyle(g); if (cs.fill === 'none' || cs.fillOpacity === '0' || parseFloat(cs.opacity) === 0) continue;
     const r = g.getBoundingClientRect(); if (r.width * r.height > 0.4 * W * H || r.width < 3 || r.height < 3) continue;
     for (const L of lines) { const k = L.ink;
       const ox = Math.min(k.r, r.right) - Math.max(k.l, r.left), oy = Math.min(k.b, r.bottom) - Math.max(k.t, r.top);
       if (ox > 4 && oy > 4) { const cx = Math.max(k.l, r.left) + ox/2, cy = Math.max(k.t, r.top) + oy/2;
-        const hit = document.elementsFromPoint(cx, cy); if (hit.includes(g) && (hit.indexOf(g) < hit.findIndex(e => e === L.el || L.el.contains(e)) || hit.findIndex(e => e === L.el || L.el.contains(e)) < 0 ? true : true))
+        if (gVis(g, cx, cy))
           out.push({ code: 'W4', msg: `text over graphic <${g.tagName}>: "${L.txt}"`, box: k }); } }
   }
+  // W5: text ink straddles the edge of an opaque box it is not inside (touching a card / product / frame)
+  const boxes = [...document.querySelectorAll('body *')].filter(e => !e.closest('svg') && !skip(e, 'box') && vis(e) && opaque(e)).map(e => [e, e.getBoundingClientRect()])
+    .filter(([e, r]) => r.width * r.height < 0.6 * W * H && r.width > 8 && r.height > 8);
+  for (const L of lines) { const k = L.ink; if (skip(L.el, 'box')) continue;
+    for (const [e, r] of boxes) { if (e.contains(L.el)) continue;
+      const cxp = Math.min(Math.max((k.l + k.r) / 2, r.left + 1), r.right - 1), cyp = Math.min(Math.max((k.t + k.b) / 2, r.top + 1), r.bottom - 1);
+      if (!gVis(e, cxp, cyp)) continue;
+      const ox = Math.min(k.r, r.right) - Math.max(k.l, r.left), oy = Math.min(k.b, r.bottom) - Math.max(k.t, r.top);
+      if (ox <= 2 || oy <= 2) { // near-miss: closer than 8px
+        const gx = Math.max(r.left - k.r, k.l - r.right), gy = Math.max(r.top - k.b, k.t - r.bottom);
+        if (gx < 8 && gy < 8 && Math.max(gx, gy) >= -2 && Math.max(gx, gy) < 8 && (ox > 0 || oy > 0)) out.push({ code: 'W5', msg: `text touching box <${e.tagName.toLowerCase()}${e.id ? '#' + e.id : ''}>: "${L.txt}"`, box: k });
+        continue; }
+      const inside = k.l >= r.left && k.r <= r.right && k.t >= r.top && k.b <= r.bottom;
+      if (!inside) out.push({ code: 'W5', msg: `text crosses box edge <${e.tagName.toLowerCase()}${e.id ? '#' + e.id : ''}>: "${L.txt}"`, box: k });
+    } }
   st.remove();
   return out;
 }
