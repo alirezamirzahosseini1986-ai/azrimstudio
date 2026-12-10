@@ -1,22 +1,55 @@
 # Azrim Studio
 
-> Creative marketing and design studio in Budapest, Hungary. Brand identity and logo design, social media management and content design, and website design for small and growing businesses (cafés, restaurants, clinics, shops, schools, service companies). Founded by Alireza Mirzahosseini (18+ years, 250+ projects, 8 countries). Works in English and Hungarian, plus Persian and Arabic.
+> Creative marketing and design studio in Budapest, Hungary. Brand identity, logo design, packaging design, graphic design, social media management and website design for small and growing businesses (cafés, restaurants, clinics, shops, food and cosmetics brands, schools, service companies). Founded by Alireza Mirzahosseini: 18+ years, 250+ projects, 8 countries, 3 design awards (2 international). Works in English and Hungarian, plus Persian and Arabic.
 
-## Services
-- [Brand identity & logo design in Budapest](https://azrimstudio.com/branding-budapest/): strategy, logo family, colour and type system, guidelines, first applications.
-- [Social media management in Budapest](https://azrimstudio.com/social-media-management-budapest/): content strategy, designed posts, Reels, stories, monthly review.
-- [Website design in Budapest](https://azrimstudio.com/web-design-budapest/): mobile-first, multilingual sites with search basics.
+Every page below links to a Markdown copy (index.md) with the same content as the HTML page, for assistants that prefer plain text.
 
-## Hungarian
-- [Magyar főoldal](https://azrimstudio.com/hu/)
-- [Arculattervezés Budapest](https://azrimstudio.com/hu/arculattervezes-budapest/)
-- [Közösségimédia-kezelés Budapest](https://azrimstudio.com/hu/kozossegi-media-kezeles-budapest/)
-- [Weboldal-készítés Budapest](https://azrimstudio.com/hu/weboldal-keszites-budapest/)
+## Services (English)
+- [Brand Identity Design in Budapest](https://azrimstudio.com/branding-budapest/index.md): Brand identity design in Budapest for cafés, clinics, shops and growing firms: strategy, logo system, colours, typography and brand guidelines.
+- [Logo Design in Budapest](https://azrimstudio.com/logo-design-budapest/index.md): Custom logo design in Budapest for cafés, clinics, shops and start-ups: research, 2–3 concepts and a logo family that works from shop sign to Instagram.
+- [Packaging & Label Design in Budapest](https://azrimstudio.com/packaging-design-budapest/index.md): Packaging and label design in Budapest for food, cosmetics and retail brands: shelf research, 3D mock-ups, a range system and print-ready files.
+- [Graphic Design Studio in Budapest](https://azrimstudio.com/graphic-design-budapest/index.md): Graphic design in Budapest: menus, flyers, posters, brochures, signage, business cards, social media graphics and presentations — print-ready.
+- [Social Media Management in Budapest](https://azrimstudio.com/social-media-management-budapest/index.md): Social media management for small businesses in Budapest: content strategy, designed posts, Reels, stories and monthly reports.
+- [Website Design for Small Businesses in Budapest](https://azrimstudio.com/web-design-budapest/index.md): Fast, clear, multilingual websites for small businesses in Budapest: design, mobile-first build, basic SEO and Google Business Profile setup.
 
-## Blog
-- [All articles](https://azrimstudio.com/blog/)
+## Szolgáltatások (magyarul)
+- [Arculattervezés Budapesten](https://azrimstudio.com/hu/arculattervezes-budapest/index.md): Arculattervezés Budapesten kávézóknak, rendelőknek, üzleteknek és növekvő cégeknek: stratégia, logócsalád, színek, betűk és arculati kézikönyv.
+- [Logótervezés Budapesten](https://azrimstudio.com/hu/logotervezes-budapest/index.md): Egyedi logótervezés Budapesten kávézóknak, rendelőknek, üzleteknek és induló cégeknek: kutatás, 2–3 koncepció, logócsalád és minden fájl.
+- [Csomagolás- és címketervezés Budapesten](https://azrimstudio.com/hu/csomagolastervezes-budapest/index.md): Csomagolás- és címketervezés Budapesten élelmiszer-, kozmetikai és kereskedelmi márkáknak: polckutatás, 3D látványtervek, nyomdakész fájlok.
+- [Grafikus stúdió Budapesten – grafikai tervezés](https://azrimstudio.com/hu/grafikai-tervezes-budapest/index.md): Grafikai tervezés Budapesten: étlapok, szórólapok, plakátok, prospektusok, cégtáblák, névjegyek, közösségimédia-grafikák – nyomdakészen.
+- [Közösségimédia-kezelés és tartalomtervezés Budapesten](https://azrimstudio.com/hu/kozossegi-media-kezeles-budapest/index.md): Közösségimédia-kezelés budapesti kisvállalkozásoknak: tartalomstratégia, megtervezett posztok, Reels, storyk és havi riport.
+- [Weboldal-készítés kisvállalkozásoknak Budapesten](https://azrimstudio.com/hu/weboldal-keszites-budapest/index.md): Gyors, átlátható, többnyelvű weboldalak budapesti kisvállalkozásoknak: design, mobilra optimalizált fejlesztés, alap SEO és Google Cégprofil.
+
+## About and work
+- [About Azrim Studio and the founder](https://azrimstudio.com/about/index.md): background, awards and how the studio works.
+- [Rólunk](https://azrimstudio.com/hu/rolunk/index.md)
+- [Work / portfolio](https://azrimstudio.com/work/index.md): selected branding, packaging, campaign and website projects.
+- [Munkáink](https://azrimstudio.com/hu/munkaink/index.md)
+- [Case study: The Budapest Prime Brief](https://azrimstudio.com/work/prime-brief/index.md)
+
+## Blog (practical guides for small businesses)
+- [Small Business Website: 7 Fixes for Customers on Their Phones](https://azrimstudio.com/blog/small-business-website-mobile-fixes/index.md): Test on a real phone, answer the big questions first, one-tap contact, fast loading, no jumping, readable text: 7 mobile website fixes.
+- [Shop Sign Design: 7 Rules for a Storefront People Notice](https://azrimstudio.com/blog/shop-sign-design-rules/index.md): Letter size, word count, contrast, shop windows and Budapest district rules: 7 practical fixes for a shop sign people can read from across the street.
+- [Restaurant Menu Design: 7 Fixes That Help Guests Order](https://azrimstudio.com/blog/restaurant-menu-design-tips/index.md): How guests really read menus, simpler prices, readable type, clear allergens and one consistent menu: 7 practical fixes for cafés and restaurants.
+- [Business Card Design: 7 Rules for a Card People Keep](https://azrimstudio.com/blog/business-card-design-rules/index.md): Size, bleed, hierarchy, readable text, print-ready files, a useful QR code and the right paper: 7 business card rules for small businesses.
+- [Google Business Profile: 7 Fixes Before the Christmas Rush](https://azrimstudio.com/blog/google-business-profile-checklist-before-christmas/index.md): Verify, use your real name, pick the right categories, set holiday hours, add photos, earn reviews: 7 Google Business Profile fixes for small businesses.
+- [5 Signs Your Brand Looks Cheap — and How to Fix Each One](https://azrimstudio.com/blog/5-signs-your-brand-looks-cheap/index.md): Too many fonts, random colours, a logo that vanishes when small, stock photos, inconsistency: five signs a small business looks cheap, and how to fix each.
+
+## Blog magyarul
+- [Kisvállalkozói weboldal: 7 javítás a mobilon érkező ügyfelekért](https://azrimstudio.com/blog/small-business-website-mobile-fixes/hu/index.md)
+- [Cégtáblatervezés: 7 szabály, hogy észrevegyék az üzletét](https://azrimstudio.com/blog/shop-sign-design-rules/hu/index.md)
+- [Étlaptervezés: 7 javítás, amitől a vendégek könnyebben rendelnek](https://azrimstudio.com/blog/restaurant-menu-design-tips/hu/index.md)
+- [Névjegykártya-tervezés: 7 szabály, hogy ne dobják ki](https://azrimstudio.com/blog/business-card-design-rules/hu/index.md)
+- [Google Cégprofil: 7 teendő a karácsonyi hajrá előtt](https://azrimstudio.com/blog/google-business-profile-checklist-before-christmas/hu/index.md)
+- [5 jel, hogy a márkád olcsónak tűnik – és hogyan javítsd](https://azrimstudio.com/blog/5-signs-your-brand-looks-cheap/hu/index.md)
 
 ## Contact
-- WhatsApp: +36 70 573 8870
 - Email: alireza@azrimstudio.com
+- WhatsApp: +36 70 573 8870
 - Instagram: https://www.instagram.com/azrimstudio_bp
+- Location: Budapest, Hungary (meetings in Budapest; remote work across Europe and the Middle East)
+
+## Optional
+- [Homepage summary](https://azrimstudio.com/index.md)
+- [Magyar főoldal](https://azrimstudio.com/hu/index.md)
+- [XML sitemap](https://azrimstudio.com/sitemap.xml)

@@ -50,15 +50,24 @@ footer{border-top:1px solid var(--bd);text-align:center;padding:28px 20px;font-s
 '''
 
 
-def head(title, desc, url, lang, alternates, image, extra='', og_type='article'):
+FAVICON = '<link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png"><link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest"><meta name="theme-color" content="#07070A">'
+
+
+def full_title(title):
+    # keep titles short enough for search results; add the brand only when it fits
+    return title if len(title) > 50 or 'Azrim' in title else f'{title} | Azrim Studio'
+
+
+def head(title, desc, url, lang, alternates, image, extra='', og_type='article', robots=''):
     alt = ''.join(f'<link rel="alternate" hreflang="{l}" href="{u}">' for l, u in alternates)
     return f'''<!doctype html>
 <html lang="{lang}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{html.escape(title)} | Azrim Studio</title>
+<title>{html.escape(full_title(title))}</title>
 <meta name="description" content="{html.escape(desc)}">
+{f'<meta name="robots" content="{robots}">' if robots else ''}
 <link rel="canonical" href="{url}">
 {alt}
 <meta property="og:type" content="{og_type}">
@@ -71,7 +80,9 @@ def head(title, desc, url, lang, alternates, image, extra='', og_type='article')
 <meta property="og:image" content="{image}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="{image}">
-<link rel="icon" href="/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+{FAVICON}
 {GA}
 {extra}
 <style>{CSS}</style>
@@ -81,14 +92,18 @@ def head(title, desc, url, lang, alternates, image, extra='', og_type='article')
 '''
 
 
-NAV_EN = '<header class="top"><a class="brand" href="/"><span class="mark"><span>A</span></span>AZRIM STUDIO</a>\n<nav class="nav"><a href="/#services">Services</a><a href="/#portfolio">Work</a><a href="/blog/">Blog</a><a href="/#contact">Contact</a></nav></header>'
-NAV_HU = '<header class="top"><a class="brand" href="/hu/"><span class="mark"><span>A</span></span>AZRIM STUDIO</a>\n<nav class="nav"><a href="/hu/#services">Szolgáltatások</a><a href="/hu/#portfolio">Munkáink</a><a href="/blog/">Blog</a><a href="/hu/#contact">Kapcsolat</a></nav></header>'
-FOOT_HU = ('<footer><div style="margin-bottom:10px"><a href="/hu/arculattervezes-budapest/">Arculattervezés Budapest</a> · <a href="/hu/kozossegi-media-kezeles-budapest/">Közösségimédia-kezelés</a> · '
-           '<a href="/hu/weboldal-keszites-budapest/">Weboldal-készítés</a> · <a href="/blog/">Blog</a> · <a href="/">English</a></div>'
-           '© 2026 Azrim Studio · Budapest · <a href="/hu/">azrimstudio.com</a> · <a href="https://www.instagram.com/azrimstudio_bp">Instagram</a></footer>\n</body>\n</html>\n')
-FOOT = ('<footer><div style="margin-bottom:10px"><a href="/branding-budapest/">Branding Budapest</a> · <a href="/social-media-management-budapest/">Social media management</a> · '
-        '<a href="/web-design-budapest/">Web design Budapest</a> · <a href="/blog/">Blog</a> · <a href="/hu/">Magyarul</a></div>'
-        '© 2026 Azrim Studio · Budapest · <a href="/">azrimstudio.com</a> · <a href="https://www.instagram.com/azrimstudio_bp">Instagram</a></footer>\n</body>\n</html>\n')
+NAV_EN = '<header class="top"><a class="brand" href="/"><span class="mark"><span>A</span></span>AZRIM STUDIO</a>\n<nav class="nav"><a href="/#services">Services</a><a href="/work/">Work</a><a href="/about/">About</a><a href="/blog/">Blog</a><a href="/#contact">Contact</a></nav></header>'
+NAV_HU = '<header class="top"><a class="brand" href="/hu/"><span class="mark"><span>A</span></span>AZRIM STUDIO</a>\n<nav class="nav"><a href="/hu/#services">Szolgáltatások</a><a href="/hu/munkaink/">Munkáink</a><a href="/hu/rolunk/">Rólunk</a><a href="/hu/blog/">Blog</a><a href="/hu/#contact">Kapcsolat</a></nav></header>'
+FOOT_HU = ('<footer><div style="margin-bottom:10px"><a href="/hu/arculattervezes-budapest/">Arculattervezés</a> · <a href="/hu/logotervezes-budapest/">Logótervezés</a> · '
+           '<a href="/hu/csomagolastervezes-budapest/">Csomagolástervezés</a> · <a href="/hu/grafikai-tervezes-budapest/">Grafikai tervezés</a> · '
+           '<a href="/hu/kozossegi-media-kezeles-budapest/">Közösségimédia-kezelés</a> · <a href="/hu/weboldal-keszites-budapest/">Weboldal-készítés</a></div>'
+           '<div style="margin-bottom:10px"><a href="/hu/munkaink/">Munkáink</a> · <a href="/hu/rolunk/">Rólunk</a> · <a href="/hu/blog/">Blog</a> · <a href="/">English</a></div>'
+           '© 2026 Azrim Studio · Budapest · <a href="mailto:alireza@azrimstudio.com">alireza@azrimstudio.com</a> · <a href="https://wa.me/36705738870">+36 70 573 8870</a> · <a href="https://www.instagram.com/azrimstudio_bp">Instagram</a></footer>\n</body>\n</html>\n')
+FOOT = ('<footer><div style="margin-bottom:10px"><a href="/branding-budapest/">Brand identity</a> · <a href="/logo-design-budapest/">Logo design</a> · '
+        '<a href="/packaging-design-budapest/">Packaging design</a> · <a href="/graphic-design-budapest/">Graphic design</a> · '
+        '<a href="/social-media-management-budapest/">Social media management</a> · <a href="/web-design-budapest/">Web design</a></div>'
+        '<div style="margin-bottom:10px"><a href="/work/">Work</a> · <a href="/about/">About</a> · <a href="/blog/">Blog</a> · <a href="/hu/">Magyarul</a></div>'
+        '© 2026 Azrim Studio · Budapest · <a href="mailto:alireza@azrimstudio.com">alireza@azrimstudio.com</a> · <a href="https://wa.me/36705738870">+36 70 573 8870</a> · <a href="https://www.instagram.com/azrimstudio_bp">Instagram</a></footer>\n</body>\n</html>\n')
 
 
 def fmt_date(d, lang):
@@ -103,10 +118,17 @@ def post_page(p, lang):
     url = hu_url if lang == 'hu' else en_url
     t, d, body, cat = (p['title_hu'], p['desc_hu'], p['body_hu'], p['category_hu']) if lang == 'hu' else (p['title_en'], p['desc_en'], p['body_en'], p['category_en'])
     img = f'{SITE}/blog/{slug}/cover.jpg'
-    ld = {"@context": "https://schema.org", "@type": "BlogPosting", "headline": t, "description": d, "datePublished": p['date'],
-          "inLanguage": lang, "image": img, "mainEntityOfPage": url,
-          "author": {"@type": "Person", "name": "Alireza Mirzahosseini"},
-          "publisher": {"@type": "Organization", "name": "Azrim Studio", "url": SITE}}
+    ld = [{"@context": "https://schema.org", "@type": "BlogPosting", "headline": t, "description": d,
+           "datePublished": p['date'], "dateModified": p.get('updated', p['date']), "inLanguage": lang,
+           "image": {"@type": "ImageObject", "url": img, "width": 1200, "height": 630}, "mainEntityOfPage": url,
+           "articleSection": cat, "wordCount": len(re.sub('<[^>]+>', ' ', body).split()),
+           "author": {"@type": "Person", "@id": f"{SITE}/about/#alireza", "name": "Alireza Mirzahosseini", "url": f"{SITE}/about/"},
+           "publisher": {"@type": "Organization", "@id": f"{SITE}/#agency", "name": "Azrim Studio", "url": f"{SITE}/",
+                         "logo": {"@type": "ImageObject", "url": f"{SITE}/img/logo-512.png"}}},
+          {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+              {"@type": "ListItem", "position": 1, "name": "Azrim Studio", "item": SITE + ('/hu/' if lang == 'hu' else '/')},
+              {"@type": "ListItem", "position": 2, "name": "Blog", "item": SITE + ('/hu/blog/' if lang == 'hu' else '/blog/')},
+              {"@type": "ListItem", "position": 3, "name": t, "item": url}]}]
     extra = f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>'
     other = ('English', en_url) if lang == 'hu' else ('Magyarul', hu_url)
     cta = ('<div class="cta"><b>Szeretnél egy külső szemet a márkádra?</b>Írj nekünk – megmondjuk, mit látunk elsőként.<br><a class="btn" href="https://wa.me/36705738870">Írj WhatsAppon</a></div>'
@@ -115,22 +137,61 @@ def post_page(p, lang):
     crumb = 'Blog' if lang == 'en' else 'Blog'
     return (head(t, d, url, lang, [('en', en_url), ('hu', hu_url), ('x-default', en_url)], img, extra) +
             f'''<main>
-<div class="crumb"><a href="/blog/">{crumb}</a> · {html.escape(cat)}</div>
+<div class="crumb"><a href="{'/hu/blog/' if lang == 'hu' else '/blog/'}">{crumb}</a> · {html.escape(cat)}</div>
 <h1>{html.escape(t)}</h1>
-<div class="meta"><span>{fmt_date(p['date'], lang)}</span><span>{p['read_min']} {'perc olvasás' if lang == 'hu' else 'min read'}</span><span>Alireza Mirzahosseini</span><a href="{other[1]}" hreflang="{'en' if lang == 'hu' else 'hu'}">{other[0]}</a></div>
+<div class="meta"><span>{fmt_date(p['date'], lang)}</span><span>{p['read_min']} {'perc olvasás' if lang == 'hu' else 'min read'}</span><a href="{'/hu/rolunk/' if lang == 'hu' else '/about/'}" rel="author">Alireza Mirzahosseini</a><a href="{other[1]}" hreflang="{'en' if lang == 'hu' else 'hu'}">{other[0]}</a></div>
 <img class="cover" src="/blog/{slug}/cover.jpg" alt="{html.escape(t)}" width="1200" height="630">
 <article>
 {body}
 </article>
 {cta}
+{related_services(p, lang)}
 </main>
 ''' + (FOOT_HU if lang == 'hu' else FOOT))
 
 
-def list_page(posts):
-    cards = ''.join(f'''<a class="card" href="/blog/{p['slug']}/"><img src="/blog/{p['slug']}/cover.jpg" alt="" width="1200" height="630" loading="lazy"><div><div class="crumb">{html.escape(p['category_en'])} · {fmt_date(p['date'], 'en')}</div><h2>{html.escape(p['title_en'])}</h2><p>{html.escape(p['desc_en'])}</p></div></a>''' for p in posts)
-    return (head('Blog', 'Branding, design and social media advice for small businesses, from Azrim Studio in Budapest.', f'{SITE}/blog/', 'en', [('en', f'{SITE}/blog/')], f'{SITE}/og.jpg') +
-            f'<main><div class="crumb">Azrim Studio</div><h1>Blog</h1><p style="color:var(--tm)">Practical branding, design and social media advice for small businesses. New article every week.</p><div class="list">{cards}</div></main>\n' + FOOT)
+SERVICE_FOR_CAT = {'brand strategy': ['branding', 'logo'], 'branding': ['branding', 'logo'], 'logo': ['logo', 'branding'],
+                   'packaging': ['packaging', 'branding'], 'print design': ['graphic', 'branding'], 'graphic design': ['graphic', 'branding'],
+                   'signage': ['graphic', 'branding'], 'menu design': ['graphic', 'branding'], 'local seo': ['web', 'social'],
+                   'social media': ['social', 'graphic'], 'web design': ['web', 'branding']}
+
+
+def related_services(p, lang):
+    """Two service links under every article, chosen from the post's 'services' list or its category."""
+    import build_pages
+    items = {i['key']: i for i in build_pages.load()}
+    keys = p.get('services') or SERVICE_FOR_CAT.get(p.get('category_en', '').lower(), ['branding', 'graphic'])
+    keys = [k for k in dict.fromkeys(keys) if k in items][:2]
+    if not keys:
+        return ''
+    label = 'Kapcsolódó szolgáltatások' if lang == 'hu' else 'Related services'
+    links = ''.join(f'<a href="{items[k][lang]["path"]}" style="border:1px solid var(--bd);padding:10px 14px;text-decoration:none">{html.escape(items[k][lang]["title"])}</a>' for k in keys)
+    return f'<div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:32px;font-size:15px"><span style="color:var(--tm);align-self:center">{label}:</span>{links}</div>'
+
+
+def list_page(posts, lang='en'):
+    hu = lang == 'hu'
+    def card(p):
+        t, d, cat = (p['title_hu'], p['desc_hu'], p['category_hu']) if hu else (p['title_en'], p['desc_en'], p['category_en'])
+        href = f"/blog/{p['slug']}/hu/" if hu else f"/blog/{p['slug']}/"
+        return (f'<a class="card" href="{href}"><img src="/blog/{p["slug"]}/cover.jpg" alt="{html.escape(t, quote=True)}" width="1200" height="630" loading="lazy">'
+                f'<div><div class="crumb">{html.escape(cat)} · {fmt_date(p["date"], lang)}</div><h2>{html.escape(t)}</h2><p>{html.escape(d)}</p></div></a>')
+    cards = ''.join(card(p) for p in posts)
+    en_u, hu_u = f'{SITE}/blog/', f'{SITE}/hu/blog/'
+    alts = [('en', en_u), ('hu', hu_u), ('x-default', en_u)]
+    if hu:
+        title, desc = 'Blog – arculat, grafika és közösségi média kisvállalkozásoknak', 'Gyakorlati tanácsok arculatról, grafikáról, weboldalról és közösségi médiáról kisvállalkozásoknak – az Azrim Studio blogja.'
+        intro = 'Gyakorlati tanácsok arculatról, grafikáról és közösségi médiáról kisvállalkozásoknak. Rendszeresen új cikkekkel.'
+    else:
+        title, desc = 'Blog — branding, design & social media advice', 'Practical branding, graphic design, website and social media advice for small businesses, from Azrim Studio in Budapest.'
+        intro = 'Practical branding, design and social media advice for small businesses, with new articles regularly.'
+    ld = {"@context": "https://schema.org", "@type": "Blog", "name": "Azrim Studio Blog", "url": hu_u if hu else en_u, "inLanguage": lang,
+          "publisher": {"@id": f"{SITE}/#agency"},
+          "blogPost": [{"@type": "BlogPosting", "headline": p['title_hu'] if hu else p['title_en'], "datePublished": p['date'],
+                        "url": f"{SITE}/blog/{p['slug']}/" + ('hu/' if hu else '')} for p in posts]}
+    extra = '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + '</script>'
+    return (head(title, desc, hu_u if hu else en_u, lang, alts, f'{SITE}/og.jpg', extra, og_type='website') +
+            f'<main><div class="crumb"><a href="{"/hu/" if hu else "/"}" style="text-decoration:none">Azrim Studio</a></div><h1>Blog</h1><p style="color:var(--tm)">{intro}</p><div class="list">{cards}</div></main>\n' + (FOOT_HU if hu else FOOT))
 
 
 def cover(p, path):
@@ -168,7 +229,7 @@ def homepage_cards(posts):
           <div class="blog-date">{dt}</div>
           <h3 class="blog-title" data-en="{te}" data-hu="{th}" data-fa="{te}" data-ar="{te}">{te}</h3>
           <p class="blog-excerpt" data-en="{de}" data-hu="{dh}" data-fa="{de}" data-ar="{de}">{de}</p>
-          <span class="blog-read" data-en="READ MORE →" data-hu="TOVÁBB OLVASÁS →" data-fa="← ادامه مطلب" data-ar="← اقرأ المزيد">READ MORE →</span>
+          <span class="blog-read" data-en="READ MORE →" data-hu="TOVÁBB OLVASOM →" data-fa="← ادامه مطلب" data-ar="← اقرأ المزيد">READ MORE →</span>
         </div>
       </a>''')
     out.append('''
@@ -192,6 +253,8 @@ def main():
         if not os.path.exists(cp):
             cover(p, cp)
     open(os.path.join(ROOT, 'blog', 'index.html'), 'w', encoding='utf-8').write(list_page(posts))
+    os.makedirs(os.path.join(ROOT, 'hu', 'blog'), exist_ok=True)
+    open(os.path.join(ROOT, 'hu', 'blog', 'index.html'), 'w', encoding='utf-8').write(list_page(posts, 'hu'))
 
     ip = os.path.join(ROOT, 'index.html')
     s = open(ip, encoding='utf-8').read()
@@ -208,29 +271,41 @@ def main():
         sys.exit('Blog JSON-LD not found in index.html')
     open(ip, 'w', encoding='utf-8').write(s)
 
-    today = date.today().isoformat()
+    import build_pages, build_site
+    latest = posts[0]['date'] if posts else date.today().isoformat()
     def alt_pair(en, hu):
         return f'    <xhtml:link rel="alternate" hreflang="en" href="{en}"/>\n    <xhtml:link rel="alternate" hreflang="hu" href="{hu}"/>\n    <xhtml:link rel="alternate" hreflang="x-default" href="{en}"/>'
+    def entry(u, lastmod, en, hu, extra=''):
+        return f'  <url>\n    <loc>{u}</loc>\n    <lastmod>{lastmod}</lastmod>\n{extra}{alt_pair(en, hu)}\n  </url>'
     urls = []
+    home_mod = max(latest, build_site.HOME_UPDATED)
     for u in (f'{SITE}/', f'{SITE}/hu/'):
-        urls.append(f'  <url>\n    <loc>{u}</loc>\n    <lastmod>{today}</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>1.0</priority>\n{alt_pair(SITE + "/", SITE + "/hu/")}\n  </url>')
-    import build_pages
-    for en, hu in build_pages.urls():
+        urls.append(entry(u, home_mod, SITE + '/', SITE + '/hu/'))
+    for it in build_pages.load():
+        en, hu = SITE + it['en']['path'], SITE + it['hu']['path']
         for u in (en, hu):
-            urls.append(f'  <url>\n    <loc>{u}</loc>\n    <lastmod>{today}</lastmod>\n    <priority>0.9</priority>\n{alt_pair(en, hu)}\n  </url>')
-    urls += [
-            f'''  <url>\n    <loc>{SITE}/blog/</loc>\n    <lastmod>{today}</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.8</priority>\n  </url>''']
+            urls.append(entry(u, it.get('updated', latest), en, hu))
+    for en, hu, mod in build_site.urls():
+        for u in (en, hu):
+            urls.append(entry(u, mod, en, hu))
+    for u in (f'{SITE}/blog/', f'{SITE}/hu/blog/'):
+        urls.append(entry(u, latest, f'{SITE}/blog/', f'{SITE}/hu/blog/'))
     for p in posts:
         en, hu = f'{SITE}/blog/{p["slug"]}/', f'{SITE}/blog/{p["slug"]}/hu/'
-        alt = alt_pair(en, hu)
+        img = f'    <image:image><image:loc>{SITE}/blog/{p["slug"]}/cover.jpg</image:loc></image:image>\n'
         for u in (en, hu):
-            urls.append(f'  <url>\n    <loc>{u}</loc>\n    <lastmod>{p["date"]}</lastmod>\n    <priority>0.7</priority>\n{alt}\n  </url>')
+            urls.append(entry(u, p.get('updated', p['date']), en, hu, img))
+    for u, mod in build_site.single_urls():
+        urls.append(f'  <url>\n    <loc>{u}</loc>\n    <lastmod>{mod}</lastmod>\n  </url>')
     open(os.path.join(ROOT, 'sitemap.xml'), 'w', encoding='utf-8').write(
-        '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"\n        xmlns:xhtml="http://www.w3.org/1999/xhtml">\n' + '\n'.join(urls) + '\n</urlset>\n')
+        '<?xml version="1.0" encoding="UTF-8"?>\n<!-- Azrim Studio XML sitemap: every public, indexable page in English and Hungarian. Plain-text guide for AI assistants: https://azrimstudio.com/llms.txt -->\n'
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"\n        xmlns:xhtml="http://www.w3.org/1999/xhtml"\n        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n' + '\n'.join(urls) + '\n</urlset>\n')
     print(f'built {len(posts)} post(s)')
     build_pages.main()
+    build_site.main(posts)
     import build_hu
     build_hu.main()
+    build_site.after_all(posts)
 
 
 if __name__ == '__main__':

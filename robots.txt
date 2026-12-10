@@ -1,3 +1,7 @@
+# Azrim Studio — azrimstudio.com
+# All search engines and AI assistants may crawl the public site.
+# Plain-text guide to the site for AI assistants: https://azrimstudio.com/llms.txt
+# Every public page also has a Markdown copy at <page>/index.md
 User-agent: *
 Allow: /
 Disallow: /social/

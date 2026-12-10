@@ -1,0 +1,29 @@
+name: IndexNow ping
+# Tells Bing, Yandex, Seznam and other IndexNow search engines which pages changed after each deploy.
+# Google does not use IndexNow; it reads sitemap.xml (submit it once in Google Search Console).
+on:
+  push:
+    branches: [main]
+    paths: ['**.html', 'sitemap.xml']
+  workflow_dispatch:
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - name: Wait for GitHub Pages to publish
+        run: sleep 90
+      - name: Submit changed URLs
+        run: |
+          KEY=e3a209bf33c24d46a93464555adbc623
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            URLS=$(grep -o '<loc>[^<]*' sitemap.xml | sed 's/<loc>//')
+          else
+            URLS=$(git diff --name-only HEAD~1 HEAD -- '*.html' | grep -v -E '^(social|arspersica|sampel)/|^404.html$|^google' | sed -E 's#index\.html$##; s#^#https://azrimstudio.com/#')
+          fi
+          [ -z "$URLS" ] && { echo "nothing to submit"; exit 0; }
+          JSON=$(printf '%s\n' $URLS | head -10000 | jq -R . | jq -s --arg k "$KEY" '{host:"azrimstudio.com",key:$k,keyLocation:("https://azrimstudio.com/"+$k+".txt"),urlList:.}')
+          echo "$JSON" | jq '.urlList | length'
+          curl -sS -o /dev/null -w 'IndexNow HTTP %{http_code}\n' -X POST https://api.indexnow.org/indexnow -H 'Content-Type: application/json; charset=utf-8' -d "$JSON"
