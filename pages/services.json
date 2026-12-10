@@ -3,23 +3,318 @@
   "key": "branding",
   "en": {
    "path": "/branding-budapest/",
-   "title": "Brand Identity & Logo Design in Budapest",
-   "desc": "Logo design and complete brand identity for cafés, clinics, shops and growing companies in Budapest: strategy, logo system, colours, typography and guidelines.",
+   "title": "Brand Identity Design in Budapest",
+   "desc": "Brand identity design in Budapest for cafés, clinics, shops and growing firms: strategy, logo system, colours, typography and brand guidelines.",
    "kicker": "Service · Branding",
    "lead": "A logo is a picture. A brand is a system your customers recognise everywhere — on the sign, the menu, the website and Instagram. We design both, so every new piece looks like it belongs to you.",
-   "body": "<h2>What you get</h2><ul><li><strong>Short strategy workshop</strong> — who you serve, what makes you different, how you want to sound.</li><li><strong>Logo family</strong> — main logo, a simplified mark for small sizes (profile pictures, favicons) and a one-colour version.</li><li><strong>Colour and type system</strong> — exact colour codes for screen and print, and fonts with clear rules for use.</li><li><strong>Brand guidelines</strong> — a practical document your team, printer and web developer can follow.</li><li><strong>First applications</strong> — business cards, social media templates, signage or packaging, depending on what you need first.</li></ul><h2>Who it is for</h2><p>Cafés and restaurants, dental and medical clinics, shops and fashion labels, schools and service businesses that want to look as good as the work they do — whether you are opening, rebranding, or entering a new market.</p><h2>How we work</h2><p><strong>1. Listen</strong> — a call or meeting in Budapest to understand your business and customers. <strong>2. Direction</strong> — two or three clearly different concepts. <strong>3. Refine</strong> — we develop the chosen direction with your feedback. <strong>4. Deliver</strong> — all files in the formats you need, plus the guidelines.</p><h2>Work we have done</h2><p>Recent design, branding and social media projects include Violindent and Rad Dent (dental clinics), Arádi Market (supermarket), Turanna Fashion, New Way Group and Avicenna International College. You can see them in <a href=\"/#portfolio\">our portfolio</a>.</p><h2>Languages</h2><p>We work in English and Hungarian, and can also prepare materials in Persian and Arabic for brands that speak to international audiences.</p>",
-   "faq": [["How long does a brand identity take?", "Most small-business identities take three to six weeks, depending on how many applications you need and how quickly feedback comes back."], ["Can you redesign my existing logo instead of starting from zero?", "Yes. Often the best result keeps what customers already recognise and fixes what doesn’t work — legibility, colours or consistency."], ["Do I own the files?", "Yes. After final payment you receive the final and source files and an unlimited licence to use them for your business. Third-party fonts or stock images may need their own licence."]],
+   "body": "<h2>What you get</h2><ul><li><strong>Short strategy workshop</strong> — who you serve, what makes you different, how you want to sound.</li><li><strong>Logo family</strong> — main logo, a simplified mark for small sizes (profile pictures, favicons) and a one-colour version.</li><li><strong>Colour and type system</strong> — exact colour codes for screen and print, and fonts with clear rules for use.</li><li><strong>Brand guidelines</strong> — a practical document your team, printer and web developer can follow.</li><li><strong>First applications</strong> — business cards, social media templates, signage or packaging, depending on what you need first.</li></ul><h2>Who it is for</h2><p>Cafés and restaurants, dental and medical clinics, shops and fashion labels, schools and service businesses that want to look as good as the work they do — whether you are opening, rebranding, or entering a new market.</p><h2>How we work</h2><p><strong>1. Listen</strong> — a call or meeting in Budapest to understand your business and customers. <strong>2. Direction</strong> — two or three clearly different concepts. <strong>3. Refine</strong> — we develop the chosen direction with your feedback. <strong>4. Deliver</strong> — all files in the formats you need, plus the guidelines.</p><h2>Work we have done</h2><p>Design, branding and social media projects led by our founder include Violindent and Rad Dent (dental clinics), Arádi Market (supermarket), Turanna Fashion, New Way Group and Avicenna International College. You can see them in <a href=\"/#portfolio\">our portfolio</a>.</p><p>Need only a mark, without the full system? See <a href=\"/logo-design-budapest/\">logo design</a>.</p><h2>Languages</h2><p>We work in English and Hungarian, and can also prepare materials in Persian and Arabic for brands that speak to international audiences.</p><h2>What affects the price</h2><p>Every project is quoted individually after a short call. The main factors are:</p><ul><li>how many applications you need now (cards, signage, packaging, social templates, website);</li><li>whether you need naming or a strategy workshop first;</li><li>how detailed the brand guidelines should be;</li><li>print and production coordination.</li></ul><p>You receive a written quote with the scope, timeline and number of revision rounds before any work starts.</p><h2>Why Azrim Studio</h2><ul><li><strong>18+ years of design and marketing experience</strong> across Europe, the Middle East and Central Asia, with more than 250 projects in 8 countries.</li><li><strong>Award-winning work</strong> — Best Graphic Designer of the Year (national competition, Iran, 2009), and two international awards: 1st place for creative packaging (Malaysia, 2012) and 2nd place for graphic design and creativity in advertising, for organic food branding (Dubai, 2014).</li><li><strong>One senior lead</strong> — you work directly with the founder, Alireza Mirzahosseini, supported by a network of specialists when a project needs them.</li><li><strong>Four working languages</strong> — English, Hungarian, Persian and Arabic.</li></ul>",
+   "faq": [
+    [
+     "How long does a brand identity take?",
+     "Most small-business identities take three to six weeks, depending on how many applications you need and how quickly feedback comes back."
+    ],
+    [
+     "Can you redesign my existing logo instead of starting from zero?",
+     "Yes. Often the best result keeps what customers already recognise and fixes what doesn’t work — legibility, colours or consistency."
+    ],
+    [
+     "Do I own the files?",
+     "Yes. After final payment you receive the final and source files and an unlimited licence to use them for your business. Third-party fonts or stock images may need their own licence."
+    ],
+    [
+     "Do you work with businesses outside Budapest?",
+     "Yes. We meet Budapest clients in person when it helps, and work remotely with clients elsewhere in Hungary, Europe and the Middle East."
+    ]
+   ],
    "cta": "Tell us about your brand"
   },
   "hu": {
    "path": "/hu/arculattervezes-budapest/",
-   "title": "Arculattervezés és logótervezés Budapesten",
-   "desc": "Logótervezés és teljes arculat kávézóknak, rendelőknek, üzleteknek és növekvő cégeknek Budapesten: stratégia, logócsalád, színek, betűtípusok és arculati kézikönyv.",
+   "title": "Arculattervezés Budapesten",
+   "desc": "Arculattervezés Budapesten kávézóknak, rendelőknek, üzleteknek és növekvő cégeknek: stratégia, logócsalád, színek, betűk és arculati kézikönyv.",
    "kicker": "Szolgáltatás · Arculat",
    "lead": "A logó egy kép. A márka egy rendszer, amelyet a vásárlók mindenhol felismernek – a cégtáblán, a menün, a weboldalon és az Instagramon. Mi mindkettőt megtervezzük, hogy minden új anyagról első ránézésre látsszon: a tiéd.",
-   "body": "<h2>Mit kapsz?</h2><ul><li><strong>Rövid stratégiai workshop</strong> – kiket szolgálsz ki, miben vagy más, hogyan szeretnél megszólalni.</li><li><strong>Logócsalád</strong> – fő logó, egyszerűsített jel kis méretekhez (profilkép, favicon) és egyszínű változat.</li><li><strong>Szín- és betűrendszer</strong> – pontos színkódok képernyőre és nyomtatásra, valamint betűtípusok egyértelmű szabályokkal.</li><li><strong>Arculati kézikönyv</strong> – gyakorlati útmutató, amelyet a csapatod, a nyomda és a webfejlesztő is követni tud.</li><li><strong>Első arculati elemek</strong> – névjegykártya, közösségimédia-sablonok, cégtábla vagy csomagolás, attól függően, mire van először szükséged.</li></ul><h2>Kiknek szól?</h2><p>Kávézóknak és éttermeknek, fogászati és egészségügyi rendelőknek, üzleteknek és divatmárkáknak, iskoláknak és szolgáltatóknak, amelyek ugyanolyan jól szeretnének kinézni, mint amilyen jó munkát végeznek – akár most nyitnak, akár megújulnak, akár új piacra lépnek.</p><h2>Hogyan dolgozunk?</h2><p><strong>1. Meghallgatunk</strong> – egy hívás vagy személyes találkozó Budapesten, hogy megértsük a vállalkozásodat és a vásárlóidat. <strong>2. Irány</strong> – két-három jól elkülönülő koncepció. <strong>3. Finomítás</strong> – a választott irányt a visszajelzéseid alapján fejlesztjük tovább. <strong>4. Átadás</strong> – minden fájl a szükséges formátumokban, a kézikönyvvel együtt.</p><h2>Korábbi munkáink</h2><p>Friss arculati, grafikai és közösségimédia-projektjeink között van a Violindent és a Rad Dent (fogászati rendelők), az Arádi Market (szupermarket), a Turanna Fashion, a New Way Group és az Avicenna International College. Megnézheted őket a <a href=\"/hu/#portfolio\">portfóliónkban</a>.</p><h2>Nyelvek</h2><p>Magyarul és angolul dolgozunk, és nemzetközi közönséghez szóló márkáknak perzsa és arab nyelvű anyagokat is készítünk.</p>",
-   "faq": [["Mennyi ideig tart egy arculat elkészítése?", "Egy kisvállalkozás arculatának elkészítése általában három–hat hetet vesz igénybe, attól függően, hány arculati elemre van szükség, és milyen gyorsan érkeznek a visszajelzések."], ["Újratervezhetitek a meglévő logómat ahelyett, hogy elölről kezdenénk?", "Igen. Gyakran az a legjobb megoldás, ha megtartjuk, amit a vásárlók már felismernek, és kijavítjuk, ami nem működik – az olvashatóságot, a színeket vagy a következetességet."], ["A fájlok az enyémek lesznek?", "Igen. A végső fizetés után megkapod a végleges és a forrásfájlokat, valamint korlátlan felhasználási jogot a vállalkozásodhoz. A külső betűtípusokhoz és stockfotókhoz saját licenc kellhet."]],
+   "body": "<h2>Mit kapsz?</h2><ul><li><strong>Rövid stratégiai workshop</strong> – kiket szolgálsz ki, miben vagy más, hogyan szeretnél megszólalni.</li><li><strong>Logócsalád</strong> – fő logó, egyszerűsített jel kis méretekhez (profilkép, favicon) és egyszínű változat.</li><li><strong>Szín- és betűrendszer</strong> – pontos színkódok képernyőre és nyomtatásra, valamint betűtípusok egyértelmű szabályokkal.</li><li><strong>Arculati kézikönyv</strong> – gyakorlati útmutató, amelyet a csapatod, a nyomda és a webfejlesztő is követni tud.</li><li><strong>Első arculati elemek</strong> – névjegykártya, közösségimédia-sablonok, cégtábla vagy csomagolás, attól függően, mire van először szükséged.</li></ul><h2>Kiknek szól?</h2><p>Kávézóknak és éttermeknek, fogászati és egészségügyi rendelőknek, üzleteknek és divatmárkáknak, iskoláknak és szolgáltatóknak, amelyek ugyanolyan jól szeretnének kinézni, mint amilyen jó munkát végeznek – akár most nyitnak, akár megújulnak, akár új piacra lépnek.</p><h2>Hogyan dolgozunk?</h2><p><strong>1. Meghallgatunk</strong> – egy hívás vagy személyes találkozó Budapesten, hogy megértsük a vállalkozásodat és a vásárlóidat. <strong>2. Irány</strong> – két-három jól elkülönülő koncepció. <strong>3. Finomítás</strong> – a választott irányt a visszajelzéseid alapján fejlesztjük tovább. <strong>4. Átadás</strong> – minden fájl a szükséges formátumokban, a kézikönyvvel együtt.</p><h2>Korábbi munkáink</h2><p>Alapítónk arculati, grafikai és közösségimédia-projektjei között van a Violindent és a Rad Dent (fogászati rendelők), az Arádi Market (szupermarket), a Turanna Fashion, a New Way Group és az Avicenna International College. Megnézheted őket a <a href=\"/hu/#portfolio\">portfóliónkban</a>.</p><p>Csak logóra van szükséged, teljes rendszer nélkül? Nézd meg a <a href=\"/hu/logotervezes-budapest/\">logótervezést</a>.</p><h2>Nyelvek</h2><p>Magyarul és angolul dolgozunk, és nemzetközi közönséghez szóló márkáknak perzsa és arab nyelvű anyagokat is készítünk.</p><h2>Mitől függ az ár?</h2><p>Minden projektre egy rövid egyeztetés után adunk egyedi árajánlatot. A legfontosabb tényezők:</p><ul><li>hány arculati elemre van most szükséged (névjegy, cégtábla, csomagolás, közösségimédia-sablonok, weboldal);</li><li>kell-e előtte névadás vagy stratégiai workshop;</li><li>mennyire részletes arculati kézikönyv kell;</li><li>nyomdai és gyártási koordináció.</li></ul><p>A munka megkezdése előtt írásos ajánlatot kapsz a tartalommal, a határidővel és a javítási körök számával.</p><h2>Miért az Azrim Studio?</h2><ul><li><strong>Több mint 18 év tervezői és marketingtapasztalat</strong> Európában, a Közel-Keleten és Közép-Ázsiában, több mint 250 projekt 8 országban.</li><li><strong>Díjnyertes munkák</strong> – az év grafikusa (országos verseny, Irán, 2009), valamint két nemzetközi díj: 1. hely kreatív csomagolásért (Malajzia, 2012) és 2. hely grafikai tervezésért és kreativitásért a reklámban, bioélelmiszer-márkázásért (Dubaj, 2014).</li><li><strong>Egy vezető tervező</strong> – közvetlenül az alapítóval, Alireza Mirzahosseinivel dolgozol, akit szükség esetén szakértői hálózat segít.</li><li><strong>Négy munkanyelv</strong> – magyar, angol, perzsa és arab.</li></ul>",
+   "faq": [
+    [
+     "Mennyi ideig tart egy arculat elkészítése?",
+     "Egy kisvállalkozás arculatának elkészítése általában három-hat hetet vesz igénybe, attól függően, hány arculati elemre van szükség, és milyen gyorsan érkeznek a visszajelzések."
+    ],
+    [
+     "Újratervezhetitek a meglévő logómat ahelyett, hogy elölről kezdenénk?",
+     "Igen. Gyakran az a legjobb megoldás, ha megtartjuk, amit a vásárlók már felismernek, és kijavítjuk, ami nem működik – az olvashatóságot, a színeket vagy a következetességet."
+    ],
+    [
+     "A fájlok az enyémek lesznek?",
+     "Igen. A végső fizetés után megkapod a végleges és a forrásfájlokat, valamint korlátlan felhasználási jogot a vállalkozásodhoz. A külső betűtípusokhoz és stockfotókhoz saját licenc kellhet."
+    ],
+    [
+     "Budapesten kívüli vállalkozásokkal is dolgoztok?",
+     "Igen. A budapesti ügyfelekkel szükség esetén személyesen is találkozunk, Magyarország más részein, Európában és a Közel-Keleten pedig online dolgozunk."
+    ]
+   ],
    "cta": "Mesélj a márkádról"
+  },
+  "gallery": [
+   [
+    "1IH4KTEUbDfRFr_7o5sWucNozpPfmJiHM",
+    "Turanna Fashion luxury brand campaign",
+    "A Turanna Fashion luxusmárka kampánya"
+   ],
+   [
+    "1KwB6F32k2BfAmWq0VDXbIwj2xM47GzCJ",
+    "Avicenna International College campaign design",
+    "Az Avicenna International College kampányanyaga"
+   ],
+   [
+    "15495c3O94U2kJw3HJ8p7sGDnrBBArSVD",
+    "Arya art supplies packaging",
+    "Arya írószer- és művészellátó csomagolás"
+   ],
+   [
+    "1ttPw3Fy_w6771AL3TowLb9VnqS4MFYKP",
+    "Dunakeszi Violin Fogászat logo",
+    "A Dunakeszi Violin Fogászat logója"
+   ]
+  ],
+  "posts": [
+   "5-signs-your-brand-looks-cheap",
+   "business-card-design-rules",
+   "shop-sign-design-rules"
+  ],
+  "updated": "2026-12-10"
+ },
+ {
+  "key": "logo",
+  "updated": "2026-12-10",
+  "gallery": [
+   [
+    "1ttPw3Fy_w6771AL3TowLb9VnqS4MFYKP",
+    "Dunakeszi Violin Fogászat logo",
+    "A Dunakeszi Violin Fogászat logója"
+   ],
+   [
+    "1R3RdLM0R9VxRIAHxk6uo_a-8KBWfaUob",
+    "Turanna Fashion logo, gold on black",
+    "Turanna Fashion logó, arany fekete alapon"
+   ],
+   [
+    "1dev5n-Ms7FERhAVsDIGHSJTkqaZkBGof",
+    "Carino logo for New Way Group",
+    "Carino logó a New Way Group számára"
+   ],
+   [
+    "1PIkDNL9mEP51JsdMWcVObXjodGiD26Gt",
+    "Jimbo toy car packaging for Fekrazin Toys",
+    "Jimbo játékautó-csomagolás a Fekrazin Toys számára"
+   ]
+  ],
+  "posts": [
+   "5-signs-your-brand-looks-cheap",
+   "business-card-design-rules",
+   "shop-sign-design-rules"
+  ],
+  "en": {
+   "path": "/logo-design-budapest/",
+   "title": "Logo Design in Budapest",
+   "desc": "Custom logo design in Budapest for cafés, clinics, shops and start-ups: research, 2–3 concepts and a logo family that works from shop sign to Instagram.",
+   "kicker": "Service · Logo design",
+   "lead": "Your logo is seen before anything else — on a sign across the street, a 40-pixel profile picture, a coffee cup. We design logos that stay clear and recognisable at every one of those sizes.",
+   "body": "<h2>What you get</h2><ul><li><strong>Market and competitor research</strong> — we look at how your category looks, so your logo stands apart from it.</li><li><strong>Two or three distinct concepts</strong> — each shown in real use: on a sign, a business card and an Instagram profile.</li><li><strong>A logo family</strong> — main logo, compact mark for small sizes, one-colour and reversed versions.</li><li><strong>Final files</strong> — SVG, PDF and PNG for print and screen, with a one-page usage sheet.</li><li><strong>Exclusive, unlimited usage rights</strong> to the final logo after final payment.</li></ul><h2>What makes a logo work</h2><p>A good logo is simple enough to draw from memory, readable at small sizes, distinctive in its own category and not built on a single trend. We test every concept small, in one colour and next to your competitors before we show it to you.</p><h2>Logo or full brand identity?</h2><p>If you need a mark quickly — for a new shop, a product or a sub-brand — a logo project is enough. If you also need colours, typography, templates and guidelines so that everything you publish looks consistent, choose <a href=\"/branding-budapest/\">brand identity design</a>.</p><h2>Experience</h2><p>Logo and identity projects led by our founder include Turanna Fashion, the Jimbo toy brand for Fekrazin Toys, Arya art supplies and New Way Group’s organic range; we also design for dental clinics (Violindent, Rad Dent), retail (Arádi Market) and education (Avicenna International College). Our founder, Alireza Mirzahosseini, has more than 18 years of design experience — read <a href=\"/about/\">about the studio</a>.</p><h2>What affects the price</h2><p>Every project is quoted individually after a short call. The main factors are:</p><ul><li>whether you need a new logo or a refresh of an existing one;</li><li>how many concepts and revision rounds;</li><li>extra versions such as a sub-brand, icon set or animated logo;</li><li>urgency of the deadline.</li></ul><p>You receive a written quote with the scope, timeline and number of revision rounds before any work starts.</p><h2>Why Azrim Studio</h2><ul><li><strong>18+ years of design and marketing experience</strong> across Europe, the Middle East and Central Asia, with more than 250 projects in 8 countries.</li><li><strong>Award-winning work</strong> — Best Graphic Designer of the Year (national competition, Iran, 2009), and two international awards: 1st place for creative packaging (Malaysia, 2012) and 2nd place for graphic design and creativity in advertising, for organic food branding (Dubai, 2014).</li><li><strong>One senior lead</strong> — you work directly with the founder, Alireza Mirzahosseini, supported by a network of specialists when a project needs them.</li><li><strong>Four working languages</strong> — English, Hungarian, Persian and Arabic.</li></ul>",
+   "faq": [
+    [
+     "How long does logo design take?",
+     "Usually two to four weeks from the first meeting to final files, depending on how quickly feedback comes back."
+    ],
+    [
+     "How many concepts will I see?",
+     "Two or three clearly different directions. We then refine the one you choose."
+    ],
+    [
+     "Can you refresh my existing logo?",
+     "Yes. Often the best result keeps what customers already recognise and fixes what does not work — legibility, colour or proportions."
+    ],
+    [
+     "Do I get the rights to the logo?",
+     "Yes. After final payment you receive the final and source files and an exclusive, unlimited licence to use the logo for your business."
+    ]
+   ],
+   "cta": "Tell us about your logo"
+  },
+  "hu": {
+   "path": "/hu/logotervezes-budapest/",
+   "title": "Logótervezés Budapesten",
+   "desc": "Egyedi logótervezés Budapesten kávézóknak, rendelőknek, üzleteknek és induló cégeknek: kutatás, 2–3 koncepció, logócsalád és minden fájl.",
+   "kicker": "Szolgáltatás · Logótervezés",
+   "lead": "A logódat mindennél előbb látják – egy cégtáblán az utca túloldaláról, egy 40 pixeles profilképen, egy kávéspoháron. Olyan logót tervezünk, amely mindegyik méretben tiszta és felismerhető marad.",
+   "body": "<h2>Mit kapsz?</h2><ul><li><strong>Piac- és versenytárskutatás</strong> – megnézzük, hogyan néznek ki a szakmád szereplői, hogy a logód kitűnjön közülük.</li><li><strong>Két-három eltérő koncepció</strong> – mindegyiket valós környezetben mutatjuk be: cégtáblán, névjegykártyán és Instagram-profilon.</li><li><strong>Logócsalád</strong> – fő logó, kompakt jel kis méretekhez, egyszínű és negatív változat.</li><li><strong>Végleges fájlok</strong> – SVG, PDF és PNG nyomtatáshoz és képernyőre, egyoldalas használati útmutatóval.</li><li><strong>Kizárólagos, korlátlan felhasználási jog</strong> a végleges logóhoz a végső fizetés után.</li></ul><h2>Mitől jó egy logó?</h2><p>A jó logó elég egyszerű ahhoz, hogy emlékezetből le lehessen rajzolni, kis méretben is olvasható, a saját kategóriájában megkülönböztethető, és nem egyetlen divathullámra épül. Minden koncepciót kicsiben, egy színben és a versenytársak mellett is kipróbálunk, mielőtt megmutatjuk neked.</p><h2>Logó vagy teljes arculat?</h2><p>Ha gyorsan kell egy jel – új üzlethez, termékhez vagy almárkához –, elég a logótervezés. Ha színekre, betűtípusokra, sablonokra és kézikönyvre is szükséged van, hogy minden anyagod egységes legyen, válaszd az <a href=\"/hu/arculattervezes-budapest/\">arculattervezést</a>.</p><h2>Tapasztalat</h2><p>Alapítónk logó- és arculati projektjei között van a Turanna Fashion, a Fekrazin Toys Jimbo játékmárkája, az Arya művészellátó termékei és a New Way Group bioélelmiszer-családja; emellett dolgozunk fogászati rendelőknek (Violindent, Rad Dent), kiskereskedelmi cégnek (Arádi Market) és oktatási intézménynek (Avicenna International College). Alapítónk, Alireza Mirzahosseini több mint 18 éve dolgozik tervezőként – <a href=\"/hu/rolunk/\">rólunk bővebben</a>.</p><h2>Mitől függ az ár?</h2><p>Minden projektre egy rövid egyeztetés után adunk egyedi árajánlatot. A legfontosabb tényezők:</p><ul><li>új logóra van szükséged, vagy egy meglévő megújítására;</li><li>hány koncepció és hány javítási kör kell;</li><li>további változatok, például almárka, ikonkészlet vagy animált logó;</li><li>mennyire sürgős a határidő.</li></ul><p>A munka megkezdése előtt írásos ajánlatot kapsz a tartalommal, a határidővel és a javítási körök számával.</p><h2>Miért az Azrim Studio?</h2><ul><li><strong>Több mint 18 év tervezői és marketingtapasztalat</strong> Európában, a Közel-Keleten és Közép-Ázsiában, több mint 250 projekt 8 országban.</li><li><strong>Díjnyertes munkák</strong> – az év grafikusa (országos verseny, Irán, 2009), valamint két nemzetközi díj: 1. hely kreatív csomagolásért (Malajzia, 2012) és 2. hely grafikai tervezésért és kreativitásért a reklámban, bioélelmiszer-márkázásért (Dubaj, 2014).</li><li><strong>Egy vezető tervező</strong> – közvetlenül az alapítóval, Alireza Mirzahosseinivel dolgozol, akit szükség esetén szakértői hálózat segít.</li><li><strong>Négy munkanyelv</strong> – magyar, angol, perzsa és arab.</li></ul>",
+   "faq": [
+    [
+     "Mennyi ideig tart a logótervezés?",
+     "Általában két-négy hét az első egyeztetéstől a végleges fájlokig, attól függően, milyen gyorsan érkeznek a visszajelzések."
+    ],
+    [
+     "Hány koncepciót kapok?",
+     "Két-három jól elkülönülő irányt. Ezután a választottat finomítjuk."
+    ],
+    [
+     "Meg tudjátok újítani a meglévő logómat?",
+     "Igen. Gyakran az a legjobb, ha megtartjuk, amit a vásárlók már felismernek, és csak azt javítjuk, ami nem működik – az olvashatóságot, a színeket vagy az arányokat."
+    ],
+    [
+     "Az enyém lesz a logó?",
+     "A végső fizetés után megkapod a végleges és a forrásfájlokat, valamint kizárólagos, korlátlan felhasználási jogot a logóhoz a vállalkozásodban."
+    ]
+   ],
+   "cta": "Mesélj a logódról"
+  }
+ },
+ {
+  "key": "packaging",
+  "updated": "2026-12-10",
+  "gallery": [
+   [
+    "1lC3rrKiIECE0PUguiW79o7gvyqYg3V0k",
+    "Organic dates seed powder packaging for New Way Group",
+    "Bio datolyamag-por csomagolása a New Way Group számára"
+   ],
+   [
+    "1PIkDNL9mEP51JsdMWcVObXjodGiD26Gt",
+    "Jimbo toy car packaging for Fekrazin Toys",
+    "Jimbo játékautó-csomagolás a Fekrazin Toys számára"
+   ],
+   [
+    "15495c3O94U2kJw3HJ8p7sGDnrBBArSVD",
+    "Arya art supplies packaging",
+    "Arya írószer- és művészellátó csomagolás"
+   ]
+  ],
+  "posts": [
+   "5-signs-your-brand-looks-cheap",
+   "shop-sign-design-rules"
+  ],
+  "en": {
+   "path": "/packaging-design-budapest/",
+   "title": "Packaging & Label Design in Budapest",
+   "desc": "Packaging and label design in Budapest for food, cosmetics and retail brands: shelf research, 3D mock-ups, a range system and print-ready files.",
+   "kicker": "Service · Packaging design",
+   "lead": "On the shelf you have about three seconds. Packaging has to be seen, understood and chosen in that time — and still look good on the kitchen table at home.",
+   "body": "<h2>What you get</h2><ul><li><strong>Shelf and competitor check</strong> — where your product will stand and what it stands next to.</li><li><strong>Two or three concepts</strong> — shown as realistic 3D mock-ups, not flat drawings.</li><li><strong>Graphic design</strong> for boxes, bags, jars, bottles, labels and gift packs — or a full product range.</li><li><strong>Layout of your product information</strong> — ingredients, nutrition table, barcode and symbols, using the texts you supply.</li><li><strong>Print-ready files</strong> prepared for your printer or packaging supplier, with a proof check before production.</li></ul><h2>Packaging is where we started</h2><p>Our founder won <strong>1st place for creative packaging</strong> at the Malaysia Packaging Exhibition in 2012 (stationery products) and 2nd place for graphic design and creativity in advertising in Dubai in 2014 (organic food branding). Projects he has led include the Jimbo toy car packaging for Fekrazin Toys, Arya art supplies (a 36-colour pencil set and modelling clay) and the organic product line for New Way Group’s EU launch — 17 products prepared for France, Germany and Sweden.</p><h2>Who it is for</h2><p>Food and drink producers, cosmetics and wellness brands, retail and e-commerce businesses, and anyone preparing a gift, seasonal or limited edition.</p><h2>A system, not a single box</h2><p>When you have several flavours, sizes or variants, we design a system: each variant is easy to tell apart, while the range is still recognisable from across the aisle.</p><h2>What affects the price</h2><p>Every project is quoted individually after a short call. The main factors are:</p><ul><li>the number of products and variants;</li><li>whether you need a new structure or graphics for a standard format;</li><li>3D mock-ups and photography for your shop or e-commerce;</li><li>printer coordination and proof checks.</li></ul><p>You receive a written quote with the scope, timeline and number of revision rounds before any work starts.</p><h2>Why Azrim Studio</h2><ul><li><strong>18+ years of design and marketing experience</strong> across Europe, the Middle East and Central Asia, with more than 250 projects in 8 countries.</li><li><strong>Award-winning work</strong> — Best Graphic Designer of the Year (national competition, Iran, 2009), and two international awards: 1st place for creative packaging (Malaysia, 2012) and 2nd place for graphic design and creativity in advertising, for organic food branding (Dubai, 2014).</li><li><strong>One senior lead</strong> — you work directly with the founder, Alireza Mirzahosseini, supported by a network of specialists when a project needs them.</li><li><strong>Four working languages</strong> — English, Hungarian, Persian and Arabic.</li></ul>",
+   "faq": [
+    [
+     "Do you design the box structure too?",
+     "We design graphics for standard boxes, bags, jars and labels and work from the die-line provided by your printer or packaging supplier. Special structural engineering is done together with the manufacturer."
+    ],
+    [
+     "Can you check the legal label information?",
+     "We lay out and proofread the information you supply, but the legal content must be approved by you or your food-safety or regulatory adviser."
+    ],
+    [
+     "Can you design a whole product range?",
+     "Yes. We create a range system so each variant is different but the products look like one family on the shelf."
+    ]
+   ],
+   "cta": "Tell us about your product"
+  },
+  "hu": {
+   "path": "/hu/csomagolastervezes-budapest/",
+   "title": "Csomagolás- és címketervezés Budapesten",
+   "desc": "Csomagolás- és címketervezés Budapesten élelmiszer-, kozmetikai és kereskedelmi márkáknak: polckutatás, 3D látványtervek, nyomdakész fájlok.",
+   "kicker": "Szolgáltatás · Csomagolástervezés",
+   "lead": "A polcon nagyjából három másodperced van. A csomagolásnak ennyi idő alatt kell feltűnnie, érthetőnek lennie és meggyőznie – és otthon, a konyhaasztalon is jól kell mutatnia.",
+   "body": "<h2>Mit kapsz?</h2><ul><li><strong>Polc- és versenytárselemzés</strong> – hová kerül a terméked, és mi áll majd mellette.</li><li><strong>Két-három koncepció</strong> – valósághű 3D látványterveken, nem lapos rajzokon.</li><li><strong>Grafikai tervezés</strong> dobozra, tasakra, üvegre, palackra, címkére és ajándékcsomagra – vagy egy teljes termékcsaládra.</li><li><strong>A termékinformációk tördelése</strong> – összetevők, tápértéktáblázat, vonalkód és jelölések, az általad megadott szövegekből.</li><li><strong>Nyomdakész fájlok</strong> a nyomdának vagy a csomagolásgyártónak, a gyártás előtti próbanyomat ellenőrzésével.</li></ul><h2>A csomagolástervezésből indultunk</h2><p>Alapítónk 2012-ben <strong>1. helyezést ért el kreatív csomagolásért</strong> a malajziai csomagolási kiállításon (írószerek kategória), 2014-ben pedig 2. helyezést Dubajban grafikai tervezésért és kreativitásért a reklámban (bioélelmiszer-márkázás). Az általa vezetett projektek között van a Fekrazin Toys Jimbo játékautó-csomagolása, az Arya művészellátó termékei (36 színű színesceruza-készlet és gyurma), valamint a New Way Group bioélelmiszer-termékcsaládja az uniós piacra lépéshez – 17 termék Franciaországba, Németországba és Svédországba.</p><h2>Kiknek szól?</h2><p>Élelmiszer- és italgyártóknak, kozmetikai és wellnessmárkáknak, kiskereskedelmi és webáruházas vállalkozásoknak, valamint mindenkinek, aki ajándék-, szezonális vagy limitált kiadást készít.</p><h2>Rendszer, nem egyetlen doboz</h2><p>Ha több ízed, kiszerelésed vagy változatod van, rendszert tervezünk: minden változat könnyen megkülönböztethető, a termékcsalád pedig a sor másik végéről is felismerhető marad.</p><h2>Mitől függ az ár?</h2><p>Minden projektre egy rövid egyeztetés után adunk egyedi árajánlatot. A legfontosabb tényezők:</p><ul><li>a termékek és változatok száma;</li><li>új szerkezet kell, vagy szabványos formátumra készül a grafika;</li><li>3D látványtervek és fotók a boltba vagy a webáruházba;</li><li>nyomdai egyeztetés és próbanyomat-ellenőrzés.</li></ul><p>A munka megkezdése előtt írásos ajánlatot kapsz a tartalommal, a határidővel és a javítási körök számával.</p><h2>Miért az Azrim Studio?</h2><ul><li><strong>Több mint 18 év tervezői és marketingtapasztalat</strong> Európában, a Közel-Keleten és Közép-Ázsiában, több mint 250 projekt 8 országban.</li><li><strong>Díjnyertes munkák</strong> – az év grafikusa (országos verseny, Irán, 2009), valamint két nemzetközi díj: 1. hely kreatív csomagolásért (Malajzia, 2012) és 2. hely grafikai tervezésért és kreativitásért a reklámban, bioélelmiszer-márkázásért (Dubaj, 2014).</li><li><strong>Egy vezető tervező</strong> – közvetlenül az alapítóval, Alireza Mirzahosseinivel dolgozol, akit szükség esetén szakértői hálózat segít.</li><li><strong>Négy munkanyelv</strong> – magyar, angol, perzsa és arab.</li></ul>",
+   "faq": [
+    [
+     "A doboz szerkezetét is megtervezitek?",
+     "Szabványos dobozokra, tasakokra, üvegekre és címkékre tervezünk grafikát, a nyomda vagy a csomagolásgyártó által adott kiterített rajz (stancrajz) alapján. Egyedi szerkezeti fejlesztést a gyártóval közösen végzünk."
+    ],
+    [
+     "Ellenőrzitek a kötelező címkeinformációkat?",
+     "Az általad megadott információkat tördeljük és korrektúrázzuk, de a jogi tartalmat neked vagy élelmiszer-biztonsági, illetve szabályozási tanácsadódnak kell jóváhagynia."
+    ],
+    [
+     "Egy teljes termékcsaládot is megterveztek?",
+     "Igen. Olyan rendszert hozunk létre, amelyben minden változat más, de a polcon a termékek egy családnak látszanak."
+    ]
+   ],
+   "cta": "Mesélj a termékedről"
+  }
+ },
+ {
+  "key": "graphic",
+  "updated": "2026-12-10",
+  "gallery": [
+   [
+    "1zsPvIaHVDWI5hvJk_5-eJ-qYuMIGQt-L",
+    "Arádi Market, Budapest — marketing and web",
+    "Arádi Market, Budapest – marketing és web"
+   ],
+   [
+    "1KwB6F32k2BfAmWq0VDXbIwj2xM47GzCJ",
+    "Avicenna International College campaign design",
+    "Az Avicenna International College kampányanyaga"
+   ],
+   [
+    "1UXy97ohNVk8o_I5ZmQS83Csr1VibkceW",
+    "Violindent social media design",
+    "Violindent közösségimédia-grafika"
+   ],
+   [
+    "153oAaG_MjfkVvO5UtEnMmQD-FL2dMkuR",
+    "Rad Dent dental clinic, Budapest — website and video",
+    "Rad Dent fogászat, Budapest – weboldal és videó"
+   ]
+  ],
+  "posts": [
+   "restaurant-menu-design-tips",
+   "business-card-design-rules",
+   "shop-sign-design-rules"
+  ],
+  "en": {
+   "path": "/graphic-design-budapest/",
+   "title": "Graphic Design Studio in Budapest",
+   "desc": "Graphic design in Budapest: menus, flyers, posters, brochures, signage, business cards, social media graphics and presentations — print-ready.",
+   "kicker": "Service · Graphic design",
+   "lead": "Everything your customers hold, read or scroll past is graphic design. We make sure every piece looks like it comes from the same professional brand — and is easy to read.",
+   "body": "<h2>What we design</h2><ul><li><strong>Menus and price lists</strong> for cafés, restaurants and salons.</li><li><strong>Flyers, posters and brochures</strong> for campaigns, events and openings.</li><li><strong>Shop signs, window graphics and roll-ups</strong> that work from across the street.</li><li><strong>Business cards and stationery</strong>.</li><li><strong>Social media templates and ad creatives</strong> in your brand style.</li><li><strong>Presentations, company profiles and exhibition booths</strong>.</li></ul><h2>How we work</h2><p><strong>1. Brief</strong> — what the piece must achieve, where it will be used and by when. <strong>2. First design</strong> — on your brand system, or on a quick style direction if you do not have one yet. <strong>3. Revisions</strong> — agreed rounds of changes. <strong>4. Final files</strong> — print-ready PDF with bleed, and screen versions for web and social media.</p><h2>Regular design work</h2><p>If you need new pieces every month — seasonal menus, campaign posters, social posts — we can agree a monthly design package, so you always have a designer who already knows your brand.</p><h2>Experience</h2><p>Our founder led graphic design and advertising for Avicenna International College, a school with students from more than 30 countries, including multi-country campaigns and exhibition booths, and has designed for retail, dental clinics, food brands and fashion. Read our practical guides on <a href=\"/blog/restaurant-menu-design-tips/\">menu design</a>, <a href=\"/blog/shop-sign-design-rules/\">shop signs</a> and <a href=\"/blog/business-card-design-rules/\">business cards</a>.</p><h2>What affects the price</h2><p>Every project is quoted individually after a short call. The main factors are:</p><ul><li>the type and number of pieces;</li><li>whether a brand system already exists;</li><li>sizes and language versions;</li><li>deadline and print coordination.</li></ul><p>You receive a written quote with the scope, timeline and number of revision rounds before any work starts.</p><h2>Why Azrim Studio</h2><ul><li><strong>18+ years of design and marketing experience</strong> across Europe, the Middle East and Central Asia, with more than 250 projects in 8 countries.</li><li><strong>Award-winning work</strong> — Best Graphic Designer of the Year (national competition, Iran, 2009), and two international awards: 1st place for creative packaging (Malaysia, 2012) and 2nd place for graphic design and creativity in advertising, for organic food branding (Dubai, 2014).</li><li><strong>One senior lead</strong> — you work directly with the founder, Alireza Mirzahosseini, supported by a network of specialists when a project needs them.</li><li><strong>Four working languages</strong> — English, Hungarian, Persian and Arabic.</li></ul>",
+   "faq": [
+    [
+     "Do you also arrange printing?",
+     "We prepare print-ready files to your printer’s specification and can brief the printer for you. Printing itself is invoiced by the printer."
+    ],
+    [
+     "How fast can you deliver a flyer or a menu?",
+     "Small pieces usually take a few working days, depending on how quickly texts, photos and feedback arrive."
+    ],
+    [
+     "Can you work in Hungarian?",
+     "Yes. We design in Hungarian and English, and also in Persian and Arabic."
+    ]
+   ],
+   "cta": "Tell us what you need designed"
+  },
+  "hu": {
+   "path": "/hu/grafikai-tervezes-budapest/",
+   "title": "Grafikus stúdió Budapesten – grafikai tervezés",
+   "desc": "Grafikai tervezés Budapesten: étlapok, szórólapok, plakátok, prospektusok, cégtáblák, névjegyek, közösségimédia-grafikák – nyomdakészen.",
+   "kicker": "Szolgáltatás · Grafikai tervezés",
+   "lead": "Minden, amit a vásárlóid a kezükbe vesznek, elolvasnak vagy görgetés közben látnak, grafikai tervezés. Mi gondoskodunk róla, hogy minden darab egyazon profi márka része legyen – és könnyen olvasható.",
+   "body": "<h2>Mit tervezünk?</h2><ul><li><strong>Étlapok és árlisták</strong> kávézóknak, éttermeknek és szalonoknak.</li><li><strong>Szórólapok, plakátok és prospektusok</strong> kampányokhoz, eseményekhez és nyitásokhoz.</li><li><strong>Cégtáblák, kirakatgrafikák és roll-upok</strong>, amelyek az utca túloldaláról is működnek.</li><li><strong>Névjegykártyák és levélpapírok</strong>.</li><li><strong>Közösségimédia-sablonok és hirdetési kreatívok</strong> a saját arculatodban.</li><li><strong>Prezentációk, cégbemutatók és kiállítási standok</strong>.</li></ul><h2>Hogyan dolgozunk?</h2><p><strong>1. Brief</strong> – mit kell elérnie az anyagnak, hol fogják használni, és mikorra kell. <strong>2. Első terv</strong> – a meglévő arculatodra építve, vagy ha még nincs, egy gyors stílusirány alapján. <strong>3. Javítások</strong> – előre egyeztetett javítási körök. <strong>4. Végleges fájlok</strong> – kifutóval ellátott, nyomdakész PDF, valamint képernyős változatok webre és közösségi médiára.</p><h2>Rendszeres grafikai munka</h2><p>Ha havonta van szükséged új anyagokra – szezonális étlapokra, kampányplakátokra, közösségimédia-posztokra –, havi grafikai csomagban is megállapodhatunk, így mindig olyan grafikusod lesz, aki már ismeri a márkádat.</p><h2>Tapasztalat</h2><p>Alapítónk vezette a grafikai tervezést és a reklámot az Avicenna International College-nál, ahol több mint 30 ország diákjai tanulnak – többországos kampányokkal és kiállítási standokkal együtt –, emellett dolgozott kiskereskedelmi cégeknek, fogászati rendelőknek, élelmiszer- és divatmárkáknak. Olvasd el gyakorlati útmutatóinkat az <a href=\"/blog/restaurant-menu-design-tips/hu/\">étlaptervezésről</a>, a <a href=\"/blog/shop-sign-design-rules/hu/\">cégtáblákról</a> és a <a href=\"/blog/business-card-design-rules/hu/\">névjegykártyákról</a>.</p><h2>Mitől függ az ár?</h2><p>Minden projektre egy rövid egyeztetés után adunk egyedi árajánlatot. A legfontosabb tényezők:</p><ul><li>az anyagok típusa és száma;</li><li>van-e már kész arculat;</li><li>méretek és nyelvi változatok;</li><li>határidő és nyomdai egyeztetés.</li></ul><p>A munka megkezdése előtt írásos ajánlatot kapsz a tartalommal, a határidővel és a javítási körök számával.</p><h2>Miért az Azrim Studio?</h2><ul><li><strong>Több mint 18 év tervezői és marketingtapasztalat</strong> Európában, a Közel-Keleten és Közép-Ázsiában, több mint 250 projekt 8 országban.</li><li><strong>Díjnyertes munkák</strong> – az év grafikusa (országos verseny, Irán, 2009), valamint két nemzetközi díj: 1. hely kreatív csomagolásért (Malajzia, 2012) és 2. hely grafikai tervezésért és kreativitásért a reklámban, bioélelmiszer-márkázásért (Dubaj, 2014).</li><li><strong>Egy vezető tervező</strong> – közvetlenül az alapítóval, Alireza Mirzahosseinivel dolgozol, akit szükség esetén szakértői hálózat segít.</li><li><strong>Négy munkanyelv</strong> – magyar, angol, perzsa és arab.</li></ul>",
+   "faq": [
+    [
+     "A nyomtatást is intézitek?",
+     "A nyomda előírásai szerint nyomdakész fájlokat készítünk, és a nyomdával is egyeztetünk helyetted. Magát a nyomtatást a nyomda számlázza."
+    ],
+    [
+     "Milyen gyorsan készül el egy szórólap vagy egy étlap?",
+     "A kisebb anyagok általában néhány munkanap alatt elkészülnek, attól függően, milyen gyorsan érkeznek a szövegek, a fotók és a visszajelzések."
+    ],
+    [
+     "Magyarul is dolgoztok?",
+     "Igen. Magyarul és angolul tervezünk, valamint perzsa és arab nyelven is."
+    ]
+   ],
+   "cta": "Írd meg, mit tervezzünk"
   }
  },
  {
@@ -27,45 +322,136 @@
   "en": {
    "path": "/social-media-management-budapest/",
    "title": "Social Media Management in Budapest",
-   "desc": "Social media management for small businesses in Budapest: content strategy, designed posts, Reels, stories and monthly reporting for Instagram, Facebook and TikTok.",
+   "desc": "Social media management for small businesses in Budapest: content strategy, designed posts, Reels, stories and monthly reports.",
    "kicker": "Service · Social media",
    "lead": "Posting every day is easy. Posting things people stop for, save and send to a friend is the work. We plan, design and publish social media that looks like a real brand — not like a template.",
-   "body": "<h2>What you get</h2><ul><li><strong>Content strategy</strong> — your content pillars, posting rhythm and the formats that suit your audience.</li><li><strong>Designed posts and carousels</strong> — built on your brand system, so your feed is recognisable at a glance.</li><li><strong>Reels and stories</strong> — short-form video ideas with a strong hook, script and call to action.</li><li><strong>Captions in English and Hungarian</strong> — written for your audience, with relevant keywords instead of hashtag spam.</li><li><strong>Monthly review</strong> — what worked, what didn’t, and what we change next month.</li></ul><h2>Who it is for</h2><p>Businesses that know social media matters but don’t have the time or the design team to do it well: cafés, restaurants, clinics, shops, schools and local service companies.</p><h2>How we work</h2><p><strong>1. Audit</strong> — we look at your current profiles and competitors. <strong>2. Plan</strong> — a monthly calendar you approve before anything is posted. <strong>3. Create</strong> — designs, videos and captions. <strong>4. Publish and review</strong> — scheduled posting and a monthly report based on your real Insights data.</p><h2>Platforms</h2><p>Instagram, Facebook and TikTok, with LinkedIn for B2B companies.</p>",
-   "faq": [["Do I need to post every day?", "Not necessarily. Consistency matters more than volume — three strong posts a week usually beat seven rushed ones."], ["Will you reply to comments and messages?", "We can include community management in the plan, or set up a simple routine your team can follow."], ["Do you run paid ads?", "Yes, we can plan and run Meta ads alongside organic content. The advertising budget is paid directly to the platform."]],
+   "body": "<h2>What you get</h2><ul><li><strong>Content strategy</strong> — your content pillars, posting rhythm and the formats that suit your audience.</li><li><strong>Designed posts and carousels</strong> — built on your brand system, so your feed is recognisable at a glance.</li><li><strong>Reels and stories</strong> — short-form video ideas with a strong hook, script and call to action.</li><li><strong>Captions in English and Hungarian</strong> — written for your audience, with relevant keywords instead of hashtag spam.</li><li><strong>Monthly review</strong> — what worked, what didn’t, and what we change next month.</li></ul><h2>Who it is for</h2><p>Businesses that know social media matters but don’t have the time or the design team to do it well: cafés, restaurants, clinics, shops, schools and local service companies.</p><h2>How we work</h2><p><strong>1. Audit</strong> — we look at your current profiles and competitors. <strong>2. Plan</strong> — a monthly calendar you approve before anything is posted. <strong>3. Create</strong> — designs, videos and captions. <strong>4. Publish and review</strong> — scheduled posting and a monthly report based on your real Insights data.</p><h2>Platforms</h2><p>Instagram, Facebook and TikTok, with LinkedIn for B2B companies.</p><h2>What affects the price</h2><p>Every project is quoted individually after a short call. The main factors are:</p><ul><li>how many posts, Reels and stories per month;</li><li>whether video needs filming on location or is made from existing material;</li><li>how many platforms and languages;</li><li>whether you need community management or paid ads on top.</li></ul><p>You receive a written quote with the scope, timeline and number of revision rounds before any work starts.</p><h2>Why Azrim Studio</h2><ul><li><strong>18+ years of design and marketing experience</strong> across Europe, the Middle East and Central Asia, with more than 250 projects in 8 countries.</li><li><strong>Award-winning work</strong> — Best Graphic Designer of the Year (national competition, Iran, 2009), and two international awards: 1st place for creative packaging (Malaysia, 2012) and 2nd place for graphic design and creativity in advertising, for organic food branding (Dubai, 2014).</li><li><strong>One senior lead</strong> — you work directly with the founder, Alireza Mirzahosseini, supported by a network of specialists when a project needs them.</li><li><strong>Four working languages</strong> — English, Hungarian, Persian and Arabic.</li></ul>",
+   "faq": [
+    [
+     "Do I need to post every day?",
+     "Not necessarily. Consistency matters more than volume — three strong posts a week usually beat seven rushed ones."
+    ],
+    [
+     "Will you reply to comments and messages?",
+     "We can include community management in the plan, or set up a simple routine your team can follow."
+    ],
+    [
+     "Do you run paid ads?",
+     "Yes, we can plan and run Meta ads alongside organic content. The advertising budget is paid directly to the platform."
+    ]
+   ],
    "cta": "Plan your social media with us"
   },
   "hu": {
    "path": "/hu/kozossegi-media-kezeles-budapest/",
    "title": "Közösségimédia-kezelés és tartalomtervezés Budapesten",
-   "desc": "Közösségimédia-kezelés kisvállalkozásoknak Budapesten: tartalomstratégia, megtervezett posztok, Reels, storyk és havi riport Instagramra, Facebookra és TikTokra.",
+   "desc": "Közösségimédia-kezelés budapesti kisvállalkozásoknak: tartalomstratégia, megtervezett posztok, Reels, storyk és havi riport.",
    "kicker": "Szolgáltatás · Közösségi média",
    "lead": "Minden nap posztolni könnyű. Olyat posztolni, aminél megállnak, elmentik és elküldik egy barátjuknak – az a valódi munka. Mi úgy tervezzük, készítjük és tesszük közzé a tartalmaidat, hogy igazi márkának tűnj, ne sablonnak.",
-   "body": "<h2>Mit kapsz?</h2><ul><li><strong>Tartalomstratégia</strong> – a fő témáid, a posztolási ritmus és a közönségedhez illő formátumok.</li><li><strong>Megtervezett posztok és karusszelek</strong> – a saját arculatodra építve, hogy a profilod első ránézésre felismerhető legyen.</li><li><strong>Reels és storyk</strong> – rövid videós ötletek erős nyitással, forgatókönyvvel és cselekvésre ösztönzéssel.</li><li><strong>Szövegek magyarul és angolul</strong> – a közönségednek írva, releváns kulcsszavakkal, hashtag-áradat helyett.</li><li><strong>Havi értékelés</strong> – mi működött, mi nem, és mit változtatunk a következő hónapban.</li></ul><h2>Kiknek szól?</h2><p>Azoknak a vállalkozásoknak, amelyek tudják, hogy a közösségi média fontos, de nincs idejük vagy grafikus csapatuk jól csinálni: kávézóknak, éttermeknek, rendelőknek, üzleteknek, iskoláknak és helyi szolgáltatóknak.</p><h2>Hogyan dolgozunk?</h2><p><strong>1. Átvilágítás</strong> – megnézzük a jelenlegi profiljaidat és a versenytársaidat. <strong>2. Terv</strong> – havi naptár, amelyet te hagysz jóvá, mielőtt bármi megjelenik. <strong>3. Készítés</strong> – grafikák, videók és szövegek. <strong>4. Közzététel és értékelés</strong> – ütemezett posztolás és havi riport a valódi Insights-adataid alapján.</p><h2>Platformok</h2><p>Instagram, Facebook és TikTok, B2B cégeknek LinkedIn is.</p>",
-   "faq": [["Minden nap posztolnom kell?", "Nem feltétlenül. A rendszeresség fontosabb a mennyiségnél – heti három erős poszt általában többet ér hét elkapkodottnál."], ["Válaszoltok a kommentekre és az üzenetekre?", "A közösségkezelést beépíthetjük a csomagba, vagy kialakítunk egy egyszerű rutint, amelyet a csapatod követni tud."], ["Fizetett hirdetéseket is kezeltek?", "Igen, az organikus tartalom mellett Meta-hirdetéseket is tervezünk és futtatunk. A hirdetési keretet közvetlenül a platformnak fizeted."]],
+   "body": "<h2>Mit kapsz?</h2><ul><li><strong>Tartalomstratégia</strong> – a fő témáid, a posztolási ritmus és a közönségedhez illő formátumok.</li><li><strong>Megtervezett posztok és karusszelek</strong> – a saját arculatodra építve, hogy a profilod első ránézésre felismerhető legyen.</li><li><strong>Reels és storyk</strong> – rövid videós ötletek erős nyitással, forgatókönyvvel és cselekvésre ösztönzéssel.</li><li><strong>Szövegek magyarul és angolul</strong> – a közönségednek írva, releváns kulcsszavakkal, hashtag-áradat helyett.</li><li><strong>Havi értékelés</strong> – mi működött, mi nem, és mit változtatunk a következő hónapban.</li></ul><h2>Kiknek szól?</h2><p>Azoknak a vállalkozásoknak, amelyek tudják, hogy a közösségi média fontos, de nincs idejük vagy grafikus csapatuk jól csinálni: kávézóknak, éttermeknek, rendelőknek, üzleteknek, iskoláknak és helyi szolgáltatóknak.</p><h2>Hogyan dolgozunk?</h2><p><strong>1. Átvilágítás</strong> – megnézzük a jelenlegi profiljaidat és a versenytársaidat. <strong>2. Terv</strong> – havi naptár, amelyet te hagysz jóvá, mielőtt bármi megjelenik. <strong>3. Készítés</strong> – grafikák, videók és szövegek. <strong>4. Közzététel és értékelés</strong> – ütemezett posztolás és havi riport a valódi Insights-adataid alapján.</p><h2>Platformok</h2><p>Instagram, Facebook és TikTok, B2B-cégeknek LinkedIn is.</p><h2>Mitől függ az ár?</h2><p>Minden projektre egy rövid egyeztetés után adunk egyedi árajánlatot. A legfontosabb tényezők:</p><ul><li>havonta hány poszt, Reels és story készül;</li><li>kell-e helyszíni forgatás, vagy meglévő anyagból dolgozunk;</li><li>hány platformon és hány nyelven;</li><li>kell-e mellé közösségkezelés vagy fizetett hirdetés.</li></ul><p>A munka megkezdése előtt írásos ajánlatot kapsz a tartalommal, a határidővel és a javítási körök számával.</p><h2>Miért az Azrim Studio?</h2><ul><li><strong>Több mint 18 év tervezői és marketingtapasztalat</strong> Európában, a Közel-Keleten és Közép-Ázsiában, több mint 250 projekt 8 országban.</li><li><strong>Díjnyertes munkák</strong> – az év grafikusa (országos verseny, Irán, 2009), valamint két nemzetközi díj: 1. hely kreatív csomagolásért (Malajzia, 2012) és 2. hely grafikai tervezésért és kreativitásért a reklámban, bioélelmiszer-márkázásért (Dubaj, 2014).</li><li><strong>Egy vezető tervező</strong> – közvetlenül az alapítóval, Alireza Mirzahosseinivel dolgozol, akit szükség esetén szakértői hálózat segít.</li><li><strong>Négy munkanyelv</strong> – magyar, angol, perzsa és arab.</li></ul>",
+   "faq": [
+    [
+     "Mindennap posztolnom kell?",
+     "Nem feltétlenül. A rendszeresség fontosabb a mennyiségnél – heti három erős poszt általában többet ér hét elkapkodottnál."
+    ],
+    [
+     "Válaszoltok a kommentekre és az üzenetekre?",
+     "A közösségkezelést beépíthetjük a csomagba, vagy kialakítunk egy egyszerű rutint, amelyet a csapatod követni tud."
+    ],
+    [
+     "Fizetett hirdetéseket is kezeltek?",
+     "Igen, az organikus tartalom mellett Meta-hirdetéseket is tervezünk és futtatunk. A hirdetési keretet közvetlenül a platformnak fizeted."
+    ]
+   ],
    "cta": "Tervezzük meg együtt"
-  }
+  },
+  "gallery": [
+   [
+    "1UXy97ohNVk8o_I5ZmQS83Csr1VibkceW",
+    "Violindent social media design",
+    "Violindent közösségimédia-grafika"
+   ],
+   [
+    "1zsPvIaHVDWI5hvJk_5-eJ-qYuMIGQt-L",
+    "Arádi Market, Budapest — marketing and web",
+    "Arádi Market, Budapest – marketing és web"
+   ],
+   [
+    "1IH4KTEUbDfRFr_7o5sWucNozpPfmJiHM",
+    "Turanna Fashion luxury brand campaign",
+    "A Turanna Fashion luxusmárka kampánya"
+   ]
+  ],
+  "posts": [
+   "google-business-profile-checklist-before-christmas",
+   "5-signs-your-brand-looks-cheap"
+  ],
+  "updated": "2026-12-10"
  },
  {
   "key": "web",
   "en": {
    "path": "/web-design-budapest/",
    "title": "Website Design for Small Businesses in Budapest",
-   "desc": "Fast, clear, multilingual websites for small businesses in Budapest: design, copy structure, mobile-first build, basic SEO and Google Business Profile setup.",
+   "desc": "Fast, clear, multilingual websites for small businesses in Budapest: design, mobile-first build, basic SEO and Google Business Profile setup.",
    "kicker": "Service · Websites",
    "lead": "Your website has one job: help the right visitor understand what you do and take the next step — call, book, order or visit. We design sites that are fast on a phone, clear in the first five seconds and easy for you to keep up to date.",
-   "body": "<h2>What you get</h2><ul><li><strong>Structure and messaging</strong> — one clear message per page and an obvious next step.</li><li><strong>Design that matches your brand</strong> — not a theme that a thousand other businesses also use.</li><li><strong>Mobile-first build</strong> — fast loading, light images and clean code.</li><li><strong>Multilingual pages</strong> — English and Hungarian, with other languages on request, set up correctly for search engines.</li><li><strong>Search basics</strong> — page titles, descriptions, structured data, sitemap, and help connecting Google Search Console and your Google Business Profile.</li></ul><h2>Who it is for</h2><p>Clinics, restaurants, shops, schools and service companies that need a professional site without an oversized budget or a complicated system to maintain.</p><h2>How we work</h2><p><strong>1. Plan</strong> — pages, content and goals. <strong>2. Design</strong> — the key pages for your approval. <strong>3. Build</strong> — the full site, tested on phones and computers. <strong>4. Launch</strong> — domain, analytics and search setup, plus a short handover.</p><h2>Recent work</h2><p>Examples include the Rad Dent clinic website and our own multilingual studio site. More projects are in <a href=\"/#portfolio\">our portfolio</a>.</p>",
-   "faq": [["Can I edit the website myself?", "Yes. We choose the setup based on how often you need to change things, and show you how to update the essentials."], ["Will my website appear on Google?", "We set up the technical foundations correctly. Ranking also depends on your content, reviews and competition, so we will give you a clear plan rather than a guarantee."], ["Do you also host the website?", "We can recommend and set up reliable hosting, or work with what you already have."]],
+   "body": "<h2>What you get</h2><ul><li><strong>Structure and messaging</strong> — one clear message per page and an obvious next step.</li><li><strong>Design that matches your brand</strong> — not a theme that a thousand other businesses also use.</li><li><strong>Mobile-first build</strong> — fast loading, light images and clean code.</li><li><strong>Multilingual pages</strong> — English and Hungarian, with other languages on request, set up correctly for search engines.</li><li><strong>Search basics</strong> — page titles, descriptions, structured data, sitemap, and help connecting Google Search Console and your Google Business Profile.</li></ul><h2>Who it is for</h2><p>Clinics, restaurants, shops, schools and service companies that need a professional site without an oversized budget or a complicated system to maintain.</p><h2>How we work</h2><p><strong>1. Plan</strong> — pages, content and goals. <strong>2. Design</strong> — the key pages for your approval. <strong>3. Build</strong> — the full site, tested on phones and computers. <strong>4. Launch</strong> — domain, analytics and search setup, plus a short handover.</p><h2>Recent work</h2><p>Examples include the Rad Dent clinic website and our own multilingual studio site. More projects are in <a href=\"/#portfolio\">our portfolio</a>.</p><h2>What affects the price</h2><p>Every project is quoted individually after a short call. The main factors are:</p><ul><li>the number of pages and languages;</li><li>whether texts and photos are ready or need to be created;</li><li>features such as booking, forms or a simple shop;</li><li>search setup and ongoing updates after launch.</li></ul><p>You receive a written quote with the scope, timeline and number of revision rounds before any work starts.</p><h2>Why Azrim Studio</h2><ul><li><strong>18+ years of design and marketing experience</strong> across Europe, the Middle East and Central Asia, with more than 250 projects in 8 countries.</li><li><strong>Award-winning work</strong> — Best Graphic Designer of the Year (national competition, Iran, 2009), and two international awards: 1st place for creative packaging (Malaysia, 2012) and 2nd place for graphic design and creativity in advertising, for organic food branding (Dubai, 2014).</li><li><strong>One senior lead</strong> — you work directly with the founder, Alireza Mirzahosseini, supported by a network of specialists when a project needs them.</li><li><strong>Four working languages</strong> — English, Hungarian, Persian and Arabic.</li></ul>",
+   "faq": [
+    [
+     "Can I edit the website myself?",
+     "Yes. We choose the setup based on how often you need to change things, and show you how to update the essentials."
+    ],
+    [
+     "Will my website appear on Google?",
+     "We set up the technical foundations correctly. Ranking also depends on your content, reviews and competition, so we will give you a clear plan rather than a guarantee."
+    ],
+    [
+     "Do you also host the website?",
+     "We can recommend and set up reliable hosting, or work with what you already have."
+    ]
+   ],
    "cta": "Start your website"
   },
   "hu": {
    "path": "/hu/weboldal-keszites-budapest/",
    "title": "Weboldal-készítés kisvállalkozásoknak Budapesten",
-   "desc": "Gyors, átlátható, többnyelvű weboldalak budapesti kisvállalkozásoknak: design, mobilra optimalizált fejlesztés, alap SEO és a Google Cégprofil beállítása.",
+   "desc": "Gyors, átlátható, többnyelvű weboldalak budapesti kisvállalkozásoknak: design, mobilra optimalizált fejlesztés, alap SEO és Google Cégprofil.",
    "kicker": "Szolgáltatás · Weboldal",
    "lead": "A weboldaladnak egyetlen feladata van: hogy a megfelelő látogató megértse, mivel foglalkozol, és megtegye a következő lépést – felhívjon, foglaljon, rendeljen vagy betérjen. Olyan oldalakat tervezünk, amelyek telefonon is gyorsak, az első öt másodpercben érthetők, és könnyen naprakészen tarthatók.",
-   "body": "<h2>Mit kapsz?</h2><ul><li><strong>Szerkezet és üzenet</strong> – oldalanként egy világos üzenet és egy egyértelmű következő lépés.</li><li><strong>Arculathoz illő design</strong> – nem egy olyan sablon, amelyet ezer másik vállalkozás is használ.</li><li><strong>Mobilra optimalizált fejlesztés</strong> – gyors betöltés, kis méretű képek és tiszta kód.</li><li><strong>Többnyelvű oldalak</strong> – magyarul és angolul, igény szerint más nyelveken is, a keresőmotorok számára helyesen beállítva.</li><li><strong>Keresőoptimalizálási alapok</strong> – oldalcímek, leírások, strukturált adatok, oldaltérkép, valamint segítség a Google Search Console és a Google Cégprofil összekapcsolásában.</li></ul><h2>Kiknek szól?</h2><p>Rendelőknek, éttermeknek, üzleteknek, iskoláknak és szolgáltatóknak, akiknek professzionális weboldalra van szükségük túlméretezett költségvetés és bonyolult rendszer nélkül.</p><h2>Hogyan dolgozunk?</h2><p><strong>1. Tervezés</strong> – oldalak, tartalom és célok. <strong>2. Design</strong> – a fő oldalak jóváhagyásra. <strong>3. Fejlesztés</strong> – a teljes oldal, telefonon és számítógépen tesztelve. <strong>4. Élesítés</strong> – domain, analitika és keresőbeállítások, rövid betanítással.</p><h2>Friss munkáink</h2><p>Például a Rad Dent rendelő weboldala és a saját, többnyelvű stúdióoldalunk. További projektek a <a href=\"/hu/#portfolio\">portfóliónkban</a>.</p>",
-   "faq": [["Szerkeszthetem magam a weboldalt?", "Igen. A megoldást aszerint választjuk, milyen gyakran kell módosítanod, és megmutatjuk, hogyan frissítheted a legfontosabb részeket."], ["Megjelenik majd a weboldalam a Google-ben?", "A technikai alapokat helyesen állítjuk be. A helyezés a tartalmadtól, az értékelésektől és a versenytől is függ, ezért garancia helyett világos tervet adunk."], ["A tárhelyet is intézitek?", "Megbízható tárhelyet ajánlunk és beállítunk, vagy dolgozunk a meglévővel."]],
+   "body": "<h2>Mit kapsz?</h2><ul><li><strong>Szerkezet és üzenet</strong> – oldalanként egy világos üzenet és egy egyértelmű következő lépés.</li><li><strong>Arculathoz illő design</strong> – nem egy olyan sablon, amelyet ezer másik vállalkozás is használ.</li><li><strong>Mobilra optimalizált fejlesztés</strong> – gyors betöltés, kis méretű képek és tiszta kód.</li><li><strong>Többnyelvű oldalak</strong> – magyarul és angolul, igény szerint más nyelveken is, a keresőmotorok számára helyesen beállítva.</li><li><strong>Keresőoptimalizálási alapok</strong> – oldalcímek, leírások, strukturált adatok, oldaltérkép, valamint segítség a Google Search Console és a Google Cégprofil összekapcsolásában.</li></ul><h2>Kiknek szól?</h2><p>Rendelőknek, éttermeknek, üzleteknek, iskoláknak és szolgáltatóknak, amelyeknek professzionális weboldalra van szükségük túlméretezett költségvetés és bonyolult rendszer nélkül.</p><h2>Hogyan dolgozunk?</h2><p><strong>1. Tervezés</strong> – oldalak, tartalom és célok. <strong>2. Design</strong> – a fő oldalak jóváhagyásra. <strong>3. Fejlesztés</strong> – a teljes oldal, telefonon és számítógépen tesztelve. <strong>4. Élesítés</strong> – domain, analitika és keresőbeállítások, rövid betanítással.</p><h2>Friss munkáink</h2><p>Például a Rad Dent rendelő weboldala és a saját, többnyelvű stúdióoldalunk. További projektek a <a href=\"/hu/#portfolio\">portfóliónkban</a>.</p><h2>Mitől függ az ár?</h2><p>Minden projektre egy rövid egyeztetés után adunk egyedi árajánlatot. A legfontosabb tényezők:</p><ul><li>az oldalak és a nyelvek száma;</li><li>készen vannak-e a szövegek és a fotók, vagy nekünk kell elkészíteni őket;</li><li>funkciók, például időpontfoglalás, űrlapok vagy egyszerű webshop;</li><li>keresőbeállítás és frissítések az élesítés után.</li></ul><p>A munka megkezdése előtt írásos ajánlatot kapsz a tartalommal, a határidővel és a javítási körök számával.</p><h2>Miért az Azrim Studio?</h2><ul><li><strong>Több mint 18 év tervezői és marketingtapasztalat</strong> Európában, a Közel-Keleten és Közép-Ázsiában, több mint 250 projekt 8 országban.</li><li><strong>Díjnyertes munkák</strong> – az év grafikusa (országos verseny, Irán, 2009), valamint két nemzetközi díj: 1. hely kreatív csomagolásért (Malajzia, 2012) és 2. hely grafikai tervezésért és kreativitásért a reklámban, bioélelmiszer-márkázásért (Dubaj, 2014).</li><li><strong>Egy vezető tervező</strong> – közvetlenül az alapítóval, Alireza Mirzahosseinivel dolgozol, akit szükség esetén szakértői hálózat segít.</li><li><strong>Négy munkanyelv</strong> – magyar, angol, perzsa és arab.</li></ul>",
+   "faq": [
+    [
+     "Szerkeszthetem magam a weboldalt?",
+     "Igen. A megoldást aszerint választjuk, milyen gyakran kell módosítanod, és megmutatjuk, hogyan frissítheted a legfontosabb részeket."
+    ],
+    [
+     "Megjelenik majd a weboldalam a Google-ben?",
+     "A technikai alapokat helyesen állítjuk be. A helyezés a tartalmadtól, az értékelésektől és a versenytől is függ, ezért garancia helyett világos tervet adunk."
+    ],
+    [
+     "A tárhelyet is intézitek?",
+     "Megbízható tárhelyet ajánlunk és beállítunk, vagy dolgozunk a meglévővel."
+    ]
+   ],
    "cta": "Kezdjük el a weboldaladat"
-  }
+  },
+  "gallery": [
+   [
+    "153oAaG_MjfkVvO5UtEnMmQD-FL2dMkuR",
+    "Rad Dent dental clinic, Budapest — website and video",
+    "Rad Dent fogászat, Budapest – weboldal és videó"
+   ],
+   [
+    "1zsPvIaHVDWI5hvJk_5-eJ-qYuMIGQt-L",
+    "Arádi Market, Budapest — marketing and web",
+    "Arádi Market, Budapest – marketing és web"
+   ]
+  ],
+  "posts": [
+   "small-business-website-mobile-fixes",
+   "google-business-profile-checklist-before-christmas"
+  ],
+  "updated": "2026-12-10"
  }
 ]

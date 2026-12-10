@@ -1,82 +1,152 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!-- Azrim Studio XML sitemap: every public, indexable page in English and Hungarian. Plain-text guide for AI assistants: https://azrimstudio.com/llms.txt -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+        xmlns:xhtml="http://www.w3.org/1999/xhtml"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://azrimstudio.com/</loc>
-    <lastmod>2026-12-08</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
+    <lastmod>2026-12-10</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://azrimstudio.com/"/>
     <xhtml:link rel="alternate" hreflang="hu" href="https://azrimstudio.com/hu/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://azrimstudio.com/"/>
   </url>
   <url>
     <loc>https://azrimstudio.com/hu/</loc>
-    <lastmod>2026-12-08</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
+    <lastmod>2026-12-10</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://azrimstudio.com/"/>
     <xhtml:link rel="alternate" hreflang="hu" href="https://azrimstudio.com/hu/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://azrimstudio.com/"/>
   </url>
   <url>
     <loc>https://azrimstudio.com/branding-budapest/</loc>
-    <lastmod>2026-12-08</lastmod>
-    <priority>0.9</priority>
+    <lastmod>2026-12-10</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://azrimstudio.com/branding-budapest/"/>
     <xhtml:link rel="alternate" hreflang="hu" href="https://azrimstudio.com/hu/arculattervezes-budapest/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://azrimstudio.com/branding-budapest/"/>
   </url>
   <url>
     <loc>https://azrimstudio.com/hu/arculattervezes-budapest/</loc>
-    <lastmod>2026-12-08</lastmod>
-    <priority>0.9</priority>
+    <lastmod>2026-12-10</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://azrimstudio.com/branding-budapest/"/>
     <xhtml:link rel="alternate" hreflang="hu" href="https://azrimstudio.com/hu/arculattervezes-budapest/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://azrimstudio.com/branding-budapest/"/>
   </url>
   <url>
+    <loc>https://azrimstudio.com/logo-design-budapest/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://azrimstudio.com/logo-design-budapest/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://azrimstudio.com/hu/logotervezes-budapest/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://azrimstudio.com/logo-design-budapest/"/>
+  </url>
+  <url>
+    <loc>https://azrimstudio.com/hu/logotervezes-budapest/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://azrimstudio.com/logo-design-budapest/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://azrimstudio.com/hu/logotervezes-budapest/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://azrimstudio.com/logo-design-budapest/"/>
+  </url>
+  <url>
+    <loc>https://azrimstudio.com/packaging-design-budapest/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://azrimstudio.com/packaging-design-budapest/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://azrimstudio.com/hu/csomagolastervezes-budapest/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://azrimstudio.com/packaging-design-budapest/"/>
+  </url>
+  <url>
+    <loc>https://azrimstudio.com/hu/csomagolastervezes-budapest/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://azrimstudio.com/packaging-design-budapest/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://azrimstudio.com/hu/csomagolastervezes-budapest/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://azrimstudio.com/packaging-design-budapest/"/>
+  </url>
+  <url>
+    <loc>https://azrimstudio.com/graphic-design-budapest/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://azrimstudio.com/graphic-design-budapest/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://azrimstudio.com/hu/grafikai-tervezes-budapest/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://azrimstudio.com/graphic-design-budapest/"/>
+  </url>
+  <url>
+    <loc>https://azrimstudio.com/hu/grafikai-tervezes-budapest/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://azrimstudio.com/graphic-design-budapest/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://azrimstudio.com/hu/grafikai-tervezes-budapest/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://azrimstudio.com/graphic-design-budapest/"/>
+  </url>
+  <url>
     <loc>https://azrimstudio.com/social-media-management-budapest/</loc>
-    <lastmod>2026-12-08</lastmod>
-    <priority>0.9</priority>
+    <lastmod>2026-12-10</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://azrimstudio.com/social-media-management-budapest/"/>
     <xhtml:link rel="alternate" hreflang="hu" href="https://azrimstudio.com/hu/kozossegi-media-kezeles-budapest/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://azrimstudio.com/social-media-management-budapest/"/>
   </url>
   <url>
     <loc>https://azrimstudio.com/hu/kozossegi-media-kezeles-budapest/</loc>
-    <lastmod>2026-12-08</lastmod>
-    <priority>0.9</priority>
+    <lastmod>2026-12-10</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://azrimstudio.com/social-media-management-budapest/"/>
     <xhtml:link rel="alternate" hreflang="hu" href="https://azrimstudio.com/hu/kozossegi-media-kezeles-budapest/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://azrimstudio.com/social-media-management-budapest/"/>
   </url>
   <url>
     <loc>https://azrimstudio.com/web-design-budapest/</loc>
-    <lastmod>2026-12-08</lastmod>
-    <priority>0.9</priority>
+    <lastmod>2026-12-10</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://azrimstudio.com/web-design-budapest/"/>
     <xhtml:link rel="alternate" hreflang="hu" href="https://azrimstudio.com/hu/weboldal-keszites-budapest/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://azrimstudio.com/web-design-budapest/"/>
   </url>
   <url>
     <loc>https://azrimstudio.com/hu/weboldal-keszites-budapest/</loc>
-    <lastmod>2026-12-08</lastmod>
-    <priority>0.9</priority>
+    <lastmod>2026-12-10</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://azrimstudio.com/web-design-budapest/"/>
     <xhtml:link rel="alternate" hreflang="hu" href="https://azrimstudio.com/hu/weboldal-keszites-budapest/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://azrimstudio.com/web-design-budapest/"/>
   </url>
   <url>
+    <loc>https://azrimstudio.com/about/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://azrimstudio.com/about/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://azrimstudio.com/hu/rolunk/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://azrimstudio.com/about/"/>
+  </url>
+  <url>
+    <loc>https://azrimstudio.com/hu/rolunk/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://azrimstudio.com/about/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://azrimstudio.com/hu/rolunk/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://azrimstudio.com/about/"/>
+  </url>
+  <url>
+    <loc>https://azrimstudio.com/work/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://azrimstudio.com/work/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://azrimstudio.com/hu/munkaink/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://azrimstudio.com/work/"/>
+  </url>
+  <url>
+    <loc>https://azrimstudio.com/hu/munkaink/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://azrimstudio.com/work/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://azrimstudio.com/hu/munkaink/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://azrimstudio.com/work/"/>
+  </url>
+  <url>
     <loc>https://azrimstudio.com/blog/</loc>
     <lastmod>2026-12-08</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://azrimstudio.com/blog/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://azrimstudio.com/hu/blog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://azrimstudio.com/blog/"/>
+  </url>
+  <url>
+    <loc>https://azrimstudio.com/hu/blog/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://azrimstudio.com/blog/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://azrimstudio.com/hu/blog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://azrimstudio.com/blog/"/>
   </url>
   <url>
     <loc>https://azrimstudio.com/blog/small-business-website-mobile-fixes/</loc>
     <lastmod>2026-12-08</lastmod>
-    <priority>0.7</priority>
+    <image:image><image:loc>https://azrimstudio.com/blog/small-business-website-mobile-fixes/cover.jpg</image:loc></image:image>
     <xhtml:link rel="alternate" hreflang="en" href="https://azrimstudio.com/blog/small-business-website-mobile-fixes/"/>
     <xhtml:link rel="alternate" hreflang="hu" href="https://azrimstudio.com/blog/small-business-website-mobile-fixes/hu/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://azrimstudio.com/blog/small-business-website-mobile-fixes/"/>
@@ -84,7 +154,7 @@
   <url>
     <loc>https://azrimstudio.com/blog/small-business-website-mobile-fixes/hu/</loc>
     <lastmod>2026-12-08</lastmod>
-    <priority>0.7</priority>
+    <image:image><image:loc>https://azrimstudio.com/blog/small-business-website-mobile-fixes/cover.jpg</image:loc></image:image>
     <xhtml:link rel="alternate" hreflang="en" href="https://azrimstudio.com/blog/small-business-website-mobile-fixes/"/>
     <xhtml:link rel="alternate" hreflang="hu" href="https://azrimstudio.com/blog/small-business-website-mobile-fixes/hu/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://azrimstudio.com/blog/small-business-website-mobile-fixes/"/>
@@ -92,7 +162,7 @@
   <url>
     <loc>https://azrimstudio.com/blog/shop-sign-design-rules/</loc>
     <lastmod>2026-12-01</lastmod>
-    <priority>0.7</priority>
+    <image:image><image:loc>https://azrimstudio.com/blog/shop-sign-design-rules/cover.jpg</image:loc></image:image>
     <xhtml:link rel="alternate" hreflang="en" href="https://azrimstudio.com/blog/shop-sign-design-rules/"/>
     <xhtml:link rel="alternate" hreflang="hu" href="https://azrimstudio.com/blog/shop-sign-design-rules/hu/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://azrimstudio.com/blog/shop-sign-design-rules/"/>
@@ -100,7 +170,7 @@
   <url>
     <loc>https://azrimstudio.com/blog/shop-sign-design-rules/hu/</loc>
     <lastmod>2026-12-01</lastmod>
-    <priority>0.7</priority>
+    <image:image><image:loc>https://azrimstudio.com/blog/shop-sign-design-rules/cover.jpg</image:loc></image:image>
     <xhtml:link rel="alternate" hreflang="en" href="https://azrimstudio.com/blog/shop-sign-design-rules/"/>
     <xhtml:link rel="alternate" hreflang="hu" href="https://azrimstudio.com/blog/shop-sign-design-rules/hu/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://azrimstudio.com/blog/shop-sign-design-rules/"/>
@@ -108,7 +178,7 @@
   <url>
     <loc>https://azrimstudio.com/blog/restaurant-menu-design-tips/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
+    <image:image><image:loc>https://azrimstudio.com/blog/restaurant-menu-design-tips/cover.jpg</image:loc></image:image>
     <xhtml:link rel="alternate" hreflang="en" href="https://azrimstudio.com/blog/restaurant-menu-design-tips/"/>
     <xhtml:link rel="alternate" hreflang="hu" href="https://azrimstudio.com/blog/restaurant-menu-design-tips/hu/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://azrimstudio.com/blog/restaurant-menu-design-tips/"/>
@@ -116,7 +186,7 @@
   <url>
     <loc>https://azrimstudio.com/blog/restaurant-menu-design-tips/hu/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
+    <image:image><image:loc>https://azrimstudio.com/blog/restaurant-menu-design-tips/cover.jpg</image:loc></image:image>
     <xhtml:link rel="alternate" hreflang="en" href="https://azrimstudio.com/blog/restaurant-menu-design-tips/"/>
     <xhtml:link rel="alternate" hreflang="hu" href="https://azrimstudio.com/blog/restaurant-menu-design-tips/hu/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://azrimstudio.com/blog/restaurant-menu-design-tips/"/>
@@ -124,7 +194,7 @@
   <url>
     <loc>https://azrimstudio.com/blog/business-card-design-rules/</loc>
     <lastmod>2026-11-17</lastmod>
-    <priority>0.7</priority>
+    <image:image><image:loc>https://azrimstudio.com/blog/business-card-design-rules/cover.jpg</image:loc></image:image>
     <xhtml:link rel="alternate" hreflang="en" href="https://azrimstudio.com/blog/business-card-design-rules/"/>
     <xhtml:link rel="alternate" hreflang="hu" href="https://azrimstudio.com/blog/business-card-design-rules/hu/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://azrimstudio.com/blog/business-card-design-rules/"/>
@@ -132,7 +202,7 @@
   <url>
     <loc>https://azrimstudio.com/blog/business-card-design-rules/hu/</loc>
     <lastmod>2026-11-17</lastmod>
-    <priority>0.7</priority>
+    <image:image><image:loc>https://azrimstudio.com/blog/business-card-design-rules/cover.jpg</image:loc></image:image>
     <xhtml:link rel="alternate" hreflang="en" href="https://azrimstudio.com/blog/business-card-design-rules/"/>
     <xhtml:link rel="alternate" hreflang="hu" href="https://azrimstudio.com/blog/business-card-design-rules/hu/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://azrimstudio.com/blog/business-card-design-rules/"/>
@@ -140,7 +210,7 @@
   <url>
     <loc>https://azrimstudio.com/blog/google-business-profile-checklist-before-christmas/</loc>
     <lastmod>2026-11-03</lastmod>
-    <priority>0.7</priority>
+    <image:image><image:loc>https://azrimstudio.com/blog/google-business-profile-checklist-before-christmas/cover.jpg</image:loc></image:image>
     <xhtml:link rel="alternate" hreflang="en" href="https://azrimstudio.com/blog/google-business-profile-checklist-before-christmas/"/>
     <xhtml:link rel="alternate" hreflang="hu" href="https://azrimstudio.com/blog/google-business-profile-checklist-before-christmas/hu/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://azrimstudio.com/blog/google-business-profile-checklist-before-christmas/"/>
@@ -148,7 +218,7 @@
   <url>
     <loc>https://azrimstudio.com/blog/google-business-profile-checklist-before-christmas/hu/</loc>
     <lastmod>2026-11-03</lastmod>
-    <priority>0.7</priority>
+    <image:image><image:loc>https://azrimstudio.com/blog/google-business-profile-checklist-before-christmas/cover.jpg</image:loc></image:image>
     <xhtml:link rel="alternate" hreflang="en" href="https://azrimstudio.com/blog/google-business-profile-checklist-before-christmas/"/>
     <xhtml:link rel="alternate" hreflang="hu" href="https://azrimstudio.com/blog/google-business-profile-checklist-before-christmas/hu/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://azrimstudio.com/blog/google-business-profile-checklist-before-christmas/"/>
@@ -156,7 +226,7 @@
   <url>
     <loc>https://azrimstudio.com/blog/5-signs-your-brand-looks-cheap/</loc>
     <lastmod>2026-10-27</lastmod>
-    <priority>0.7</priority>
+    <image:image><image:loc>https://azrimstudio.com/blog/5-signs-your-brand-looks-cheap/cover.jpg</image:loc></image:image>
     <xhtml:link rel="alternate" hreflang="en" href="https://azrimstudio.com/blog/5-signs-your-brand-looks-cheap/"/>
     <xhtml:link rel="alternate" hreflang="hu" href="https://azrimstudio.com/blog/5-signs-your-brand-looks-cheap/hu/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://azrimstudio.com/blog/5-signs-your-brand-looks-cheap/"/>
@@ -164,9 +234,13 @@
   <url>
     <loc>https://azrimstudio.com/blog/5-signs-your-brand-looks-cheap/hu/</loc>
     <lastmod>2026-10-27</lastmod>
-    <priority>0.7</priority>
+    <image:image><image:loc>https://azrimstudio.com/blog/5-signs-your-brand-looks-cheap/cover.jpg</image:loc></image:image>
     <xhtml:link rel="alternate" hreflang="en" href="https://azrimstudio.com/blog/5-signs-your-brand-looks-cheap/"/>
     <xhtml:link rel="alternate" hreflang="hu" href="https://azrimstudio.com/blog/5-signs-your-brand-looks-cheap/hu/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://azrimstudio.com/blog/5-signs-your-brand-looks-cheap/"/>
+  </url>
+  <url>
+    <loc>https://azrimstudio.com/work/prime-brief/</loc>
+    <lastmod>2026-12-10</lastmod>
   </url>
 </urlset>

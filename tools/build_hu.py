@@ -12,8 +12,8 @@ from bs4 import BeautifulSoup
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = 'https://azrimstudio.com'
 
-HU_TITLE = 'Azrim Studio | Arculat, social media és weboldal Budapesten'
-HU_DESC = 'Kreatív marketingstúdió Budapesten: arculat- és logótervezés, közösségimédia-kezelés és weboldal-készítés kis- és középvállalkozásoknak.'
+HU_TITLE = 'Azrim Studio | Kreatív marketing- és tervezőstúdió Budapesten'
+HU_DESC = 'Kreatív marketing- és tervezőstúdió Budapesten: arculat, logó, csomagolás, grafika, közösségimédia-kezelés és weboldal-készítés kis- és középvállalkozásoknak.'
 HTML_TAGS = {'div', 'h1', 'h2', 'h3', 'p', 'span', 'button', 'a'}
 
 
@@ -57,11 +57,12 @@ def main():
     import json
     sp = os.path.join(ROOT, 'pages', 'services.json')
     m = {i['en']['path']: i['hu']['path'] for i in json.load(open(sp, encoding='utf-8'))} if os.path.exists(sp) else {}
+    m.update({'/about/': '/hu/rolunk/', '/work/': '/hu/munkaink/', '/blog/': '/hu/blog/'})
     for t in soup.find_all('a', href=True):
         hr = t['href']
         if hr in m:
             t['href'] = m[hr]
-        elif re.match(r'^/blog/[^/]+/$', hr):
+        elif re.match(r'^/blog/[^/]+/$', hr) and hr != '/blog/':
             t['href'] = hr + 'hu/'
         elif hr in ('/#contact', '/#portfolio', '/#services'):
             t['href'] = '/hu/' + hr[1:]
