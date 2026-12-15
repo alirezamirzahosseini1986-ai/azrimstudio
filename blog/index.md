@@ -8,6 +8,10 @@ description: "Practical branding, graphic design, website and social media advic
 
 Practical branding, design and social media advice for small businesses, with new articles regularly.
 
+## Instagram Profile for Local Business: 7 Fixes That Bring Customers
+
+A searchable name, a clear bio, contact buttons, one main link, a readable photo, pinned posts and the taller grid: 7 Instagram profile fixes.
+
 ## Small Business Website: 7 Fixes for Customers on Their Phones
 
 Test on a real phone, answer the big questions first, one-tap contact, fast loading, no jumping, readable text: 7 mobile website fixes.

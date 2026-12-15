@@ -8,6 +8,10 @@ description: "Gyakorlati tanácsok arculatról, grafikáról, weboldalról és k
 
 Gyakorlati tanácsok arculatról, grafikáról és közösségi médiáról kisvállalkozásoknak. Rendszeresen új cikkekkel.
 
+## Instagram-profil helyi vállalkozásoknak: 7 javítás, amely ügyfelet hoz
+
+Kereshető név, világos bio, kapcsolatfelvételi gombok, egy fő link, jól olvasható profilkép, kitűzött posztok és a magasabb rács: 7 javítás.
+
 ## Kisvállalkozói weboldal: 7 javítás a mobilon érkező ügyfelekért
 
 Valódi telefonos teszt, világos első képernyő, egyérintéses kapcsolatfelvétel, gyors és stabil betöltés, olvasható szöveg: 7 mobilos javítás.
