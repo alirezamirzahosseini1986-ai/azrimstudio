@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>azartz system demo</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="claude:search" content="An overview page for the azartz demo system, showing how the website, the online shop and the point-of-sale share one live inventory. Visitors see live stock, orders and sales numbers, follow a short test of the integration and open each part. Cream and walnut brand page for a Persian rug and handicraft business in Budapest.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&family=Vazirmatn:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f4ecdf,#22160f);--bg2:light-dark(#ece1cf,#2c1d14);--card:light-dark(#fbf7f0,#2f2017);--ink:light-dark(#3a2519,#f4ecdf);--ink2:light-dark(rgba(58,37,25,.72),rgba(244,236,223,.72));--line:light-dark(rgba(58,37,25,.16),rgba(244,236,223,.16));--walnut:#3a2519;--cream:#f4ecdf;--copper:light-dark(#a8592e,#e09660);--turq:light-dark(#1f7a78,#6cc6c1);--fd:'Cormorant Garamond',Georgia,serif;--fb:Inter,system-ui,sans-serif}
+[lang=fa]{--fd:Vazirmatn,Tahoma,sans-serif;--fb:Vazirmatn,Tahoma,sans-serif}
+*{box-sizing:border-box;min-width:0}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--fb);overflow-x:clip}
+h1,h2,h3{font-family:var(--fd);font-weight:600;line-height:1.06;margin:0}[lang=fa] h1,[lang=fa] h2,[lang=fa] h3{font-weight:700;line-height:1.4}
+a{color:inherit}img{display:block;max-width:100%}.wrap{width:min(1240px,100% - 32px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border:1px solid var(--ink);background:var(--ink);color:var(--bg);border-radius:999px;font-weight:600;text-decoration:none;cursor:pointer;font:inherit;font-weight:600}.btn.g{background:transparent;color:var(--ink)}
+:focus-visible{outline:2px solid var(--copper);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.top{border-bottom:1px solid var(--line)}.tb{display:flex;align-items:center;gap:20px;min-height:68px;flex-wrap:wrap}
+.logo{font:600 32px/1 'Cormorant Garamond',Georgia,serif;text-decoration:none;display:flex;align-items:center;gap:8px}.logo i{width:9px;height:9px;background:var(--copper);transform:rotate(45deg)}
+.tb nav{display:flex;gap:18px;flex-wrap:wrap}.tb nav a{text-decoration:none;font-weight:500;font-size:15px;min-height:44px;display:inline-flex;align-items:center}
+.lang{display:flex;gap:2px;margin-inline-start:auto;border:1px solid var(--line);border-radius:999px;padding:3px}.lang button{border:0;background:none;min-width:44px;min-height:38px;border-radius:999px;cursor:pointer;font-size:14px;font-weight:600}.lang button.on{background:var(--ink);color:var(--bg)}
+.ribbon{background:var(--walnut);color:var(--cream);font-size:13px;text-align:center;padding:7px 16px}
+</style>
+<div class="ribbon" data-t="ribbon">Demo system · sample data · noindex preview</div>
+<header class="top"><div class="wrap tb"><a class="logo" href="./"><i></i>azartz</a><nav><a href="https://www.azrimstudio.com/arspersica/" target="_blank" rel="noopener" data-t="n_site">Website</a><a href="shop/" data-t="n_shop">Online shop</a><a href="pos/" data-t="n_pos">POS</a></nav><div class="lang" id="lang"><button data-l="en">EN</button><button data-l="hu">HU</button><button data-l="fa">فا</button></div></div></header>
+
+<style>
+.hero{background:var(--bg2);padding-block:48px}.hg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:40px;align-items:center}@media(max-width:900px){.hg{grid-template-columns:minmax(0,1fr)}}
+.hero h1{font-size:clamp(36px,5vw,58px)}.lead{font-size:17px;color:var(--ink2);max-width:54ch;margin:18px 0 26px}.cta{display:flex;gap:10px;flex-wrap:wrap}
+.map{position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:auto auto auto;gap:14px;align-items:center}
+.node{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px;text-decoration:none;display:grid;gap:4px;box-shadow:0 1px 0 var(--line)}.node b{font:600 26px/1.1 var(--fd)}[lang=fa] .node b{font-size:20px}.node span{font-size:13px;color:var(--ink2)}.node .n{font:600 30px/1 var(--fd);color:var(--copper)}
+.db{grid-column:1/-1;background:var(--walnut);color:var(--cream);border-radius:18px;padding:18px;text-align:center}.db b{font:600 26px/1.1 var(--fd)}[lang=fa] .db b{font-size:20px}.db p{margin:4px 0 0;opacity:.8;font-size:14px}
+.flow{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;text-align:center;font-size:13px;color:var(--ink2)}.flow span::before{content:"↕";display:block;font-size:22px;color:var(--copper)}
+@media(max-width:560px){.map,.flow{grid-template-columns:minmax(0,1fr)}.flow{display:none}}
+</style>
+<section class="hero"><div class="wrap hg"><div><h1 data-t="h_t">One inventory for the website, the online shop and the shop floor</h1><p class="lead" data-t="h_s"></p><div class="cta"><a class="btn" href="pos/" data-t="open_pos">Open the POS</a><a class="btn g" href="shop/" data-t="open_shop">Open the online shop</a></div></div>
+<div class="map" id="map"></div></div></section>
+
+<style>
+.sec{padding-block:48px}.sec h2{font-size:clamp(30px,3.6vw,42px);margin-bottom:8px}.sub{color:var(--ink2);max-width:70ch;margin:0 0 24px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(250px,100%),1fr));gap:16px;counter-reset:s}.step{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}.step h3{font-size:24px;margin-bottom:6px}[lang=fa] .step h3{font-size:19px}.step p{margin:0;color:var(--ink2);font-size:15px}.step b{color:var(--copper)}
+.feat{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:16px}.fcol{border-top:3px solid var(--walnut);padding-top:14px}.fcol.c{border-color:var(--copper)}.fcol h3{font-size:26px;margin-bottom:10px}[lang=fa] .fcol h3{font-size:20px}.fcol ul{margin:0;padding-inline-start:18px;display:grid;gap:6px}
+.strip{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(200px,100%),1fr));gap:18px}.pc{text-decoration:none}.pc img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:14px;background:var(--bg2)}.pc h3{font-size:22px;margin-top:10px}[lang=fa] .pc h3{font-size:17px}.pc p{margin:2px 0;color:var(--ink2);font-size:14px}.pc .pr{color:var(--ink);font-weight:600}
+.dark{background:var(--walnut);color:var(--cream)}.dark .sub{color:rgba(244,236,223,.78)}
+footer{padding-block:28px;border-top:1px solid var(--line);font-size:14px;color:var(--ink2)}footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center}footer button{border:1px solid var(--line);background:none;border-radius:999px;min-height:40px;padding:0 16px;cursor:pointer;color:var(--ink)}
+</style>
+<section class="sec"><div class="wrap"><h2 data-t="try_t">Try it in two minutes</h2><p class="sub" data-t="try_s"></p><div class="steps" id="steps"></div></div></section>
+<section class="sec" style="background:var(--bg2)"><div class="wrap"><h2 data-t="web_t">On the website, from the same stock</h2><p class="sub" data-t="web_s"></p><div class="strip" id="strip"></div></div></section>
+<section class="sec"><div class="wrap"><h2 data-t="feat_t">What the POS does</h2><p class="sub" data-t="feat_s"></p><div class="feat" id="feat"></div></div></section>
+<section class="sec dark"><div class="wrap"><h2 data-t="prod_t">From demo to live</h2><p class="sub" data-t="prod_s"></p></div></section>
+<footer><div class="wrap"><span data-t="foot">azartz demo system by Azrim Studio. Sample products, customers and figures.</span><button id="reset" data-t="reset">Reset demo data</button></div></footer>
+
+<script src="assets/data.js"></script>
+<script>
+{
+const T={
+en:{ribbon:"Demo system · sample data · preview, not indexed",n_site:"Website",n_shop:"Online shop",n_pos:"POS",h_t:"One inventory for the website, the online shop and the shop floor",h_s:"azartz runs on one shared database. A rug sold at the showroom disappears from the online shop at once; an order placed online rings in the POS. Customers, points, discount codes and reports are the same everywhere.",open_pos:"Open the POS",open_shop:"Open the online shop",
+m_site:"Website",m_site_s:"Collection pages read live stock",m_shop:"Online shop",m_shop_s:"online orders to handle",m_pos:"POS",m_pos_s:"sales this month at the showroom",m_db:"One shared database",m_db_s:"{p} pieces in stock · {u} one-of-a-kind · {c} customers · {r} open reservations",f1:"stock and prices",f2:"orders and customers",f3:"sales and stock",
+try_t:"Try it in two minutes",try_s:"Open the POS and the online shop side by side in two browser tabs. Everything below happens live.",
+s1:"<b>1.</b> Sign in to the POS",s1p:"PIN 1234 (Ali, manager). Sales staff use 0000 and do not see costs or reports.",s2:"<b>2.</b> Sell the Qashqai kilim",s2p:"Scan or type AZ-KIL-0001 and pay. In the shop tab the kilim switches to Sold.",s3:"<b>3.</b> Order online",s3p:"Add the copper set in the shop and check out with code WELCOME10. The POS plays a sound and shows the order.",s4:"<b>4.</b> Handle it",s4p:"Mark the order paid and shipped, check the customer’s new points and see both channels in Reports.",
+web_t:"On the website, from the same stock",web_s:"These pieces are read live from the shared inventory, the way the azartz website collection pages will be. Sell one in the POS and it changes here too.",sold:"Sold",unique:"One of a kind",
+feat_t:"What the POS does",feat_s:"Everything the Arádi Market POS has, plus what a rug and handicraft business needs.",
+fa_t:"From the Arádi POS",fa:["Barcode and SKU scanning, product tiles and search","Line discounts, discount codes, loyalty points","Customer club with history, notes and WhatsApp","Cash in EUR or HUF with change, card, Revolut, Wise, transfer","Reservations and hold orders","Online order inbox with sound alert and status flow","Gift cards, refunds, expenses","Reports by period, channel, category and payment, CSV export"],
+fb_t:"Added for rugs and handicrafts",fb:["One-of-a-kind pieces that can only be sold once","Labels with Code128 barcode and a QR code to the shop page","Certificate of authenticity printed at the sale","Rug details: size, knot density, year, technique","Home trial (on approval) with deposit and due date","Consignment stock with the amount owed to the supplier","Stock by location: showroom, warehouse, exhibition","Cost, margin and stock value for the manager only"],
+prod_t:"From demo to live",prod_s:"In this demo the shared database lives in your browser, so the integration works between tabs on one device. For launch it moves to Supabase, exactly like Arádi Market: every device and staff member sees the same stock, Stripe or Barion takes real payments, and email, WhatsApp or Telegram alerts go out automatically.",
+foot:"azartz demo system by Azrim Studio. Sample products, customers and figures.",reset:"Reset demo data"},
+hu:{ribbon:"Demó rendszer · mintaadatok · előnézet, nem indexelt",n_site:"Weboldal",n_shop:"Webshop",n_pos:"Pénztár",h_t:"Egy készlet a weboldalnak, a webshopnak és az üzletnek",h_s:"Az azartz egy közös adatbázison fut. A bemutatóteremben eladott szőnyeg azonnal eltűnik a webshopból; az online rendelés megszólal a pénztárban. Vásárlók, pontok, kedvezménykódok és riportok mindenhol ugyanazok.",open_pos:"Pénztár megnyitása",open_shop:"Webshop megnyitása",
+m_site:"Weboldal",m_site_s:"A kollekció oldalai élő készletből olvasnak",m_shop:"Webshop",m_shop_s:"kezelendő online rendelés",m_pos:"Pénztár",m_pos_s:"eladás ebben a hónapban az üzletben",m_db:"Egy közös adatbázis",m_db_s:"{p} darab raktáron · {u} egyedi · {c} vásárló · {r} nyitott foglalás",f1:"készlet és árak",f2:"rendelések és vásárlók",f3:"eladások és készlet",
+try_t:"Próbálja ki két perc alatt",try_s:"Nyissa meg a pénztárt és a webshopot egymás mellett két böngészőlapon. Minden élőben történik.",
+s1:"<b>1.</b> Belépés a pénztárba",s1p:"PIN 1234 (Ali, vezető). Az eladók 0000-val lépnek be, és nem látják a beszerzési árakat és riportokat.",s2:"<b>2.</b> Adja el a kaskai kilimet",s2p:"Olvassa be vagy írja be: AZ-KIL-0001, és fizessen. A webshop lapon a kilim Elkelt lesz.",s3:"<b>3.</b> Rendeljen online",s3p:"Tegye kosárba a rézkészletet, és fizessen a WELCOME10 kóddal. A pénztár hangjelzéssel mutatja a rendelést.",s4:"<b>4.</b> Kezelje",s4p:"Jelölje fizetettnek és feladottnak, nézze meg a vásárló új pontjait és a két csatornát a riportokban.",
+web_t:"A weboldalon, ugyanabból a készletből",web_s:"Ezek a darabok élőben jönnek a közös készletből, ahogy majd az azartz weboldal kollekcióoldalai. Adjon el egyet a pénztárban, és itt is változik.",sold:"Elkelt",unique:"Egyedi darab",
+feat_t:"Mit tud a pénztár",feat_s:"Mindent, amit az Arádi Market pénztára, és amit egy szőnyeg- és kézműves üzlet igényel.",
+fa_t:"Az Arádi pénztárból",fa:["Vonalkód és cikkszám beolvasása, termékcsempék, keresés","Tételkedvezmény, kedvezménykódok, hűségpontok","Vásárlói klub előzményekkel, megjegyzésekkel, WhatsAppal","Készpénz euróban vagy forintban visszajáróval, kártya, Revolut, Wise, átutalás","Foglalások és félretett rendelések","Online rendelések hangjelzéssel és állapotokkal","Ajándékkártyák, visszáru, költségek","Riportok időszak, csatorna, kategória és fizetési mód szerint, CSV export"],
+fb_t:"Szőnyegekhez és kézművességhez",fb:["Egyedi darabok, amelyek csak egyszer adhatók el","Címke Code128 vonalkóddal és QR-kóddal a webshop oldalára","Eredetiségi tanúsítvány nyomtatása eladáskor","Szőnyegadatok: méret, csomósűrűség, év, technika","Otthoni kipróbálás előleggel és határidővel","Bizományi készlet a beszállítónak fizetendő összeggel","Készlet helyenként: bemutatóterem, raktár, kiállítás","Beszerzési ár, árrés és készletérték csak a vezetőnek"],
+prod_t:"A demótól az élesig",prod_s:"Ebben a demóban a közös adatbázis a böngészőben van, így az összekapcsolás egy eszközön, lapok között működik. Indulásra Supabase-re kerül, pontosan mint az Arádi Market: minden eszköz és munkatárs ugyanazt a készletet látja, a Stripe vagy a Barion valódi fizetést fogad, az e-mail, WhatsApp vagy Telegram értesítések automatikusak.",
+foot:"Az azartz demó rendszere – Azrim Studio. Minta termékek, vásárlók és adatok.",reset:"Demó adatok visszaállítása"},
+fa:{ribbon:"سیستم آزمایشی · داده‌های نمونه · پیش‌نمایش بدون ایندکس",n_site:"وبسایت",n_shop:"فروشگاه آنلاین",n_pos:"صندوق",h_t:"یک انبار برای وبسایت، فروشگاه آنلاین و فروش حضوری",h_s:"azartz روی یک دیتابیس مشترک کار می‌کند. فرشی که در شوروم فروخته شود همان لحظه از فروشگاه آنلاین برداشته می‌شود و سفارش آنلاین با صدای هشدار در صندوق ظاهر می‌شود. مشتریان، امتیازها، کدهای تخفیف و گزارش‌ها همه‌جا یکی‌اند.",open_pos:"باز کردن صندوق",open_shop:"باز کردن فروشگاه آنلاین",
+m_site:"وبسایت",m_site_s:"صفحه‌های مجموعه از موجودی زنده می‌خوانند",m_shop:"فروشگاه آنلاین",m_shop_s:"سفارش آنلاین در دست اقدام",m_pos:"صندوق",m_pos_s:"فروش حضوری در این ماه",m_db:"یک دیتابیس مشترک",m_db_s:"{p} قطعه موجود · {u} تک‌نسخه · {c} مشتری · {r} رزرو باز",f1:"موجودی و قیمت",f2:"سفارش و مشتری",f3:"فروش و موجودی",
+try_t:"در دو دقیقه امتحان کنید",try_s:"صندوق و فروشگاه آنلاین را در دو تب کنار هم باز کنید. همه‌چیز زنده اتفاق می‌افتد.",
+s1:"<b>۱.</b> ورود به صندوق",s1p:"رمز ۱۲۳۴ (علی، مدیر). فروشنده با ۰۰۰۰ وارد می‌شود و قیمت خرید و گزارش‌ها را نمی‌بیند.",s2:"<b>۲.</b> گلیم قشقایی را بفروشید",s2p:"کد AZ-KIL-0001 را اسکن یا تایپ کنید و پرداخت را ثبت کنید. در تب فروشگاه گلیم «فروخته شد» می‌شود.",s3:"<b>۳.</b> آنلاین سفارش دهید",s3p:"سرویس مس را در فروشگاه به سبد اضافه کنید و با کد WELCOME10 پرداخت کنید. صندوق با صدا سفارش را نشان می‌دهد.",s4:"<b>۴.</b> پیگیری کنید",s4p:"سفارش را پرداخت‌شده و ارسال‌شده کنید، امتیاز تازه‌ی مشتری را ببینید و هر دو کانال را در گزارش‌ها.",
+web_t:"در وبسایت، از همان انبار",web_s:"این قطعه‌ها زنده از انبار مشترک خوانده می‌شوند، همان‌طور که صفحه‌های مجموعه‌ی وبسایت azartz خواهند بود. یکی را در صندوق بفروشید تا اینجا هم تغییر کند.",sold:"فروخته شد",unique:"تک‌نسخه",
+feat_t:"صندوق چه می‌کند",feat_s:"همه‌ی امکانات صندوق آرادی مارکت، به‌علاوه‌ی آنچه کسب‌وکار فرش و صنایع دستی لازم دارد.",
+fa_t:"از صندوق آرادی",fa:["اسکن بارکد و کد کالا، کاشی محصولات و جستجو","تخفیف روی هر قلم، کد تخفیف، امتیاز وفاداری","باشگاه مشتریان با سابقه، یادداشت و واتس‌اپ","نقدی به یورو یا فورینت با محاسبه‌ی باقی‌مانده، کارت، Revolut، Wise، انتقال","رزرو و سفارش‌های نگه‌داشته","صندوق سفارش آنلاین با هشدار صوتی و مراحل","کارت هدیه، مرجوعی، هزینه‌ها","گزارش بر اساس دوره، کانال، دسته و روش پرداخت، خروجی CSV"],
+fb_t:"اضافه‌شده برای فرش و صنایع دستی",fb:["قطعه‌های تک‌نسخه که فقط یک بار فروخته می‌شوند","برچسب با بارکد Code128 و QR به صفحه‌ی فروشگاه","چاپ شناسنامه‌ی اصالت هنگام فروش","مشخصات فرش: ابعاد، تراکم گره، سال، روش بافت","امانت برای امتحان در منزل با بیعانه و سررسید","کالای امانی با مبلغ بدهی به تأمین‌کننده","موجودی بر اساس محل: شوروم، انبار، نمایشگاه","قیمت خرید، سود و ارزش انبار فقط برای مدیر"],
+prod_t:"از نسخه‌ی آزمایشی تا نسخه‌ی واقعی",prod_s:"در این نسخه دیتابیس مشترک داخل مرورگر شماست، پس اتصال بین تب‌های یک دستگاه کار می‌کند. برای راه‌اندازی، مثل آرادی مارکت به Supabase منتقل می‌شود: همه‌ی دستگاه‌ها و کارمندان یک موجودی را می‌بینند، Stripe یا Barion پرداخت واقعی می‌گیرد و هشدارهای ایمیل، واتس‌اپ یا تلگرام خودکار ارسال می‌شوند.",
+foot:"سیستم آزمایشی azartz، ساخت Azrim Studio. محصولات، مشتریان و ارقام نمونه‌اند.",reset:"بازنشانی داده‌های نمونه"}};
+const LOC={en:"en-GB",hu:"hu-HU",fa:"fa-IR"};
+let S=AZ.load();
+const L=()=>T[S.lang]?S.lang:"en",t=k=>T[L()][k]??T.en[k],h=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const num=n=>new Intl.NumberFormat(LOC[L()]).format(n),eur=n=>new Intl.NumberFormat(LOC[L()],{style:"currency",currency:"EUR",currencyDisplay:"narrowSymbol",maximumFractionDigits:0}).format(n);
+const tx=o=>o?(o[L()]||o.en):"";const img=p=>p.img.replace("../","");
+function draw(){const l=L();document.documentElement.lang=l;document.documentElement.dir=l==="fa"?"rtl":"ltr";
+document.querySelectorAll("[data-t]").forEach(e=>{const v=t(e.dataset.t);if(typeof v==="string")e.textContent=v});
+document.querySelectorAll("#lang button").forEach(b=>b.classList.toggle("on",b.dataset.l===l));
+const m0=new Date();m0.setDate(1);m0.setHours(0,0,0,0);
+const pcs=S.products.reduce((a,p)=>a+p.stock,0),uq=S.products.filter(p=>p.unique&&p.stock>0).length,open=S.orders.filter(o=>!["done","cancelled"].includes(o.status)).length,ms=S.pos.sales.filter(s=>!s.refunded&&s.date>=m0.getTime()),rh=S.pos.holds.filter(x=>x.status==="open").length;
+document.getElementById("map").innerHTML=`<a class="node" href="https://www.azrimstudio.com/arspersica/" target="_blank" rel="noopener"><b>${t("m_site")}</b><span class="n">${num(S.products.filter(p=>p.vis!==false&&p.stock>0).length)}</span><span>${t("m_site_s")}</span></a><a class="node" href="shop/"><b>${t("m_shop")}</b><span class="n">${num(open)}</span><span>${t("m_shop_s")}</span></a><a class="node" href="pos/"><b>${t("m_pos")}</b><span class="n">${eur(ms.reduce((a,s)=>a+(s.rev??s.total),0))}</span><span>${num(ms.length)} · ${t("m_pos_s")}</span></a>
+<div class="flow"><span>${t("f1")}</span><span>${t("f2")}</span><span>${t("f3")}</span></div><div class="db"><b>${t("m_db")}</b><p>${h(t("m_db_s").replace("{p}",num(pcs)).replace("{u}",num(uq)).replace("{c}",num(S.pos.customers.length)).replace("{r}",num(rh)))}</p></div>`;
+document.getElementById("steps").innerHTML=[1,2,3,4].map(i=>`<div class="step"><h3>${t("s"+i)}</h3><p>${h(t("s"+i+"p"))}</p></div>`).join("");
+document.getElementById("strip").innerHTML=S.products.filter(p=>p.vis!==false).slice(0,8).map(p=>`<a class="pc" href="shop/#p-${h(p.id)}"><img src="${h(img(p))}" alt="${h(tx(p.name))}" loading="lazy"><h3>${h(tx(p.name))}</h3><p>${h(tx(p.orig))} · ${h(p.size)}</p><p class="pr">${p.stock<1?t("sold"):eur(p.price)+(p.unique?" · "+t("unique"):"")}</p></a>`).join("");
+document.getElementById("feat").innerHTML=`<div class="fcol"><h3>${t("fa_t")}</h3><ul>${t("fa").map(x=>`<li>${h(x)}</li>`).join("")}</ul></div><div class="fcol c"><h3>${t("fb_t")}</h3><ul>${t("fb").map(x=>`<li>${h(x)}</li>`).join("")}</ul></div>`}
+document.getElementById("lang").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;S.lang=b.dataset.l;AZ.save(S);draw()});
+document.getElementById("reset").addEventListener("click",()=>{const l=S.lang;S=AZ.reset();S.lang=l;AZ.save(S);draw()});
+addEventListener("storage",e=>{if(e.key===AZ.KEY){S=AZ.load();draw()}});
+draw();
+}
+</script>
+</body>
+</html>

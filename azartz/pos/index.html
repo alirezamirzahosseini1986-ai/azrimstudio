@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>azartz POS demo</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="claude:search" content="A point-of-sale and back-office demo for azartz, a Persian rug and handicraft seller in Budapest. Staff sign in with a PIN, scan or tap pieces, add customers and loyalty points, apply discount codes and gift cards, take cash or card, print receipts, labels and certificates of authenticity, reserve pieces, handle online orders and read sales reports. It shares one live inventory with the online shop.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=Inter:wght@400;500;600&family=Vazirmatn:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f4ecdf,#1f140e);--bg2:light-dark(#ece1cf,#2a1b13);--card:light-dark(#fbf7f0,#2f2017);--ink:light-dark(#3a2519,#f4ecdf);--ink2:light-dark(rgba(58,37,25,.7),rgba(244,236,223,.7));--line:light-dark(rgba(58,37,25,.15),rgba(244,236,223,.15));--walnut:#3a2519;--cream:#f4ecdf;--copper:light-dark(#a8592e,#e09660);--turq:light-dark(#1f7a78,#6cc6c1);--red:light-dark(#a8332b,#ef8a80);--gold:light-dark(#9a6b12,#e2b456);--fd:'Cormorant Garamond',Georgia,serif;--fb:Inter,system-ui,-apple-system,'Segoe UI',sans-serif}
+[lang=fa]{--fd:Vazirmatn,Tahoma,sans-serif;--fb:Vazirmatn,Tahoma,sans-serif}
+*{box-sizing:border-box;min-width:0}html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 var(--fb);overflow-x:clip}
+h1,h2,h3{font-family:var(--fd);font-weight:600;line-height:1.1;margin:0}[lang=fa] h1,[lang=fa] h2,[lang=fa] h3{font-weight:700;line-height:1.4}
+button,input,select,textarea{font:inherit;color:inherit}a{color:inherit}img{display:block;max-width:100%}
+input,select,textarea{width:100%;min-height:44px;padding:8px 12px;font-size:16px;background:var(--card);border:1px solid var(--line);border-radius:10px}textarea{min-height:80px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;padding:0 18px;border:1px solid var(--ink);background:var(--ink);color:var(--bg);border-radius:12px;font-weight:600;cursor:pointer;text-decoration:none;white-space:nowrap}.btn.g{background:transparent;color:var(--ink)}.btn.c{background:var(--copper);border-color:var(--copper);color:#fff}.btn.r{background:transparent;color:var(--red);border-color:var(--red)}.btn.s{min-height:36px;padding:0 12px;font-size:14px;border-radius:10px}.btn:disabled{opacity:.4;cursor:not-allowed}
+:focus-visible{outline:2px solid var(--copper);outline-offset:2px}
+.muted{color:var(--ink2)}.small{font-size:13px}.pill{display:inline-block;padding:2px 10px;border-radius:999px;font-size:12px;font-weight:600;background:var(--bg2);white-space:nowrap}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+#print{display:none}@media print{body>*:not(#print){display:none!important}#print{display:block!important;color:#000;background:#fff}@page{margin:10mm}}
+</style>
+</head>
+<body>
+
+<style>
+.top{display:flex;align-items:center;gap:14px;flex-wrap:wrap;min-height:58px;padding:6px 16px;background:var(--walnut);color:var(--cream)}
+.brand{font:600 26px/1 'Cormorant Garamond',Georgia,serif;display:flex;align-items:center;gap:8px;text-decoration:none}.brand i{width:8px;height:8px;background:#e09660;transform:rotate(45deg)}.brand small{font:500 12px var(--fb);opacity:.7;letter-spacing:0}
+.top select{width:auto;min-height:36px;background:rgba(255,255,255,.08);color:var(--cream);border-color:rgba(255,255,255,.25)}.top select option{color:#3a2519}
+.top .sp{flex:1}.top a,.top .who{font-size:14px;opacity:.9}.top a{text-decoration:none;min-height:36px;display:inline-flex;align-items:center}.top a:hover{opacity:1;text-decoration:underline}
+.lang{display:flex;border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:2px}.lang button{border:0;background:none;color:var(--cream);min-width:40px;min-height:32px;border-radius:999px;cursor:pointer;font-size:13px;font-weight:600}.lang button.on{background:var(--cream);color:var(--walnut)}
+.lo{border:1px solid rgba(255,255,255,.3);background:none;color:var(--cream);border-radius:10px;min-height:36px;padding:0 12px;cursor:pointer}
+#clock{font-variant-numeric:tabular-nums;opacity:.8;font-size:14px}
+.demo{background:var(--bg2);font-size:13px;padding:6px 16px;color:var(--ink2)}
+</style>
+<header class="top" id="top" hidden>
+<a class="brand" href="#"><i></i>azartz <small>POS</small></a>
+<select id="loc" aria-label="Location"></select>
+<span class="who" id="who"></span><span id="clock"></span>
+<span class="sp"></span>
+<a href="../shop/" target="_blank" data-t="shop_link">Online shop</a><a href="../" target="_blank" data-t="sys">System</a>
+<div class="lang" id="lang"><button data-l="en">EN</button><button data-l="hu">HU</button><button data-l="fa">فا</button></div>
+<button class="lo" data-a="logout" data-t="logout">Log out</button>
+</header>
+<div class="demo" id="demo" hidden data-t="sync_note"></div>
+
+<style>
+.app{display:grid;grid-template-columns:210px minmax(0,1fr);min-height:calc(100vh - 92px)}
+nav.side{background:var(--bg2);padding:14px 10px;display:flex;flex-direction:column;gap:4px;border-inline-end:1px solid var(--line)}
+nav.side button{display:flex;align-items:center;justify-content:space-between;gap:8px;text-align:start;border:0;background:none;min-height:46px;padding:0 14px;border-radius:12px;cursor:pointer;font-weight:500}nav.side button.on{background:var(--ink);color:var(--bg)}nav.side button b{background:var(--copper);color:#fff;border-radius:999px;min-width:22px;height:22px;display:grid;place-items:center;font-size:12px;padding:0 6px}
+main{padding:18px;min-width:0}
+@media(max-width:900px){.app{grid-template-columns:minmax(0,1fr)}nav.side{flex-direction:row;overflow-x:auto;padding:8px;border:0;border-bottom:1px solid var(--line)}nav.side button{flex:none}}
+.h1{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-bottom:16px}.h1 h1{font-size:34px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(170px,100%),1fr));gap:12px;margin-bottom:18px}.kpi b{display:block;font:600 30px/1.15 var(--fd)}[lang=fa] .kpi b{font-size:24px}.kpi span{color:var(--ink2);font-size:13px}
+table{width:100%;border-collapse:collapse;font-size:14px}th,td{padding:9px 8px;border-bottom:1px solid var(--line);text-align:start;vertical-align:middle}th{font-size:12px;color:var(--ink2);font-weight:500;white-space:nowrap}td img{width:44px;height:54px;object-fit:cover;border-radius:6px}td input,td select{min-height:36px;padding:4px 8px;font-size:14px}td input[type=number]{width:84px}td input[type=checkbox]{width:20px;min-height:20px;accent-color:var(--copper)}
+.scroll{overflow-x:auto}.row2{display:flex;gap:10px;flex-wrap:wrap;align-items:center}.row2>*{flex:1 1 160px}
+.chips{display:flex;gap:6px;flex-wrap:wrap}.chip{border:1px solid var(--line);background:var(--card);min-height:38px;padding:0 14px;border-radius:999px;cursor:pointer;font-size:14px}.chip.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.st-paid,.st-done,.st-open{background:color-mix(in srgb,var(--turq) 20%,transparent)}.st-cancelled,.st-refunded,.st-overdue{background:color-mix(in srgb,var(--red) 18%,transparent)}.st-shipped,.st-ready{background:color-mix(in srgb,var(--copper) 22%,transparent)}.st-awaiting,.st-pending{background:color-mix(in srgb,var(--gold) 22%,transparent)}
+</style>
+<div class="app" id="appw" hidden><nav class="side" id="nav"></nav><main id="main"></main></div>
+
+<style>
+.login{max-width:420px;margin:8vh auto;padding:28px;display:grid;gap:12px}.login .brand{color:var(--ink);font-size:40px}.login .st{display:grid;grid-template-columns:1fr 1fr;gap:8px}.login .st button{border:1px solid var(--line);background:var(--bg);border-radius:12px;min-height:56px;cursor:pointer;font-weight:600}.login .st button.on{border-color:var(--copper);box-shadow:0 0 0 1px var(--copper)}
+.pad{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.pad button{min-height:54px;border:1px solid var(--line);background:var(--bg);border-radius:12px;font-size:20px;cursor:pointer}
+.dots{display:flex;gap:10px;justify-content:center;min-height:20px}.dots i{width:14px;height:14px;border-radius:50%;border:2px solid var(--ink)}.dots i.f{background:var(--ink)}
+.err{color:var(--red);font-weight:500;min-height:1.3em;margin:0}
+</style>
+<div id="login" hidden></div>
+
+<style>
+.sell{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,400px);gap:18px;align-items:start}@media(max-width:1100px){.sell{grid-template-columns:minmax(0,1fr)}}
+.scan{display:flex;gap:8px;margin-bottom:12px}.scan input{font-size:17px;min-height:50px;border-width:2px;border-color:var(--copper)}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(150px,100%),1fr));gap:12px;margin-top:12px}
+.tile{border:1px solid var(--line);background:var(--card);border-radius:14px;padding:8px;text-align:start;cursor:pointer;display:grid;gap:4px;position:relative}.tile img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:10px}.tile b{font-size:14px;line-height:1.3}.tile .pr{font-weight:600}.tile.out{opacity:.45;cursor:not-allowed}.tile .bd{position:absolute;inset-block-start:12px;inset-inline-start:12px;background:var(--cream);color:var(--walnut);font-size:11px;font-weight:600;padding:2px 8px;border-radius:999px}
+.cart{position:sticky;top:12px;display:grid;gap:12px}
+.cl{display:grid;grid-template-columns:48px minmax(0,1fr) auto;gap:10px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line)}.cl img{width:48px;height:58px;object-fit:cover;border-radius:8px}.cl .nm{font-weight:600;font-size:14px;line-height:1.3}.cl.gone{background:color-mix(in srgb,var(--red) 12%,transparent);border-radius:8px}
+.qty{display:inline-flex;align-items:center;border:1px solid var(--line);border-radius:999px}.qty button{border:0;background:none;width:34px;height:34px;cursor:pointer;font-size:17px}
+.mini{display:flex;gap:6px;align-items:center;margin-top:4px;font-size:13px}.mini input{width:64px;min-height:32px;padding:2px 6px;font-size:14px}
+.x{border:0;background:none;color:var(--ink2);cursor:pointer;min-height:32px;text-decoration:underline;font-size:13px;padding:0}
+.tot .r{display:flex;justify-content:space-between;gap:10px;padding:3px 0}.tot .big{font-size:24px;font-weight:600;border-top:1px solid var(--line);padding-top:8px;margin-top:4px}
+.acts{display:grid;grid-template-columns:2fr 1fr 1fr;gap:8px}.acts .btn{min-height:54px}
+.custbox{display:flex;gap:8px;align-items:center;justify-content:space-between}
+.sug{border:1px solid var(--line);border-radius:10px;margin-top:4px;background:var(--bg);max-height:220px;overflow:auto}.sug button{display:block;width:100%;text-align:start;border:0;background:none;padding:8px 12px;cursor:pointer;min-height:40px}.sug button:hover{background:var(--bg2)}
+</style>
+
+<style>
+#modal{position:fixed;inset:0;background:rgba(30,18,10,.55);display:none;place-items:center;z-index:50;padding:12px}#modal.on{display:grid}
+.mbox{background:var(--bg);border-radius:18px;padding:22px;width:min(560px,100%);max-height:92vh;overflow:auto}.mbox.w{width:min(920px,100%)}.mbox h2{font-size:28px;margin-bottom:12px}.mact{display:flex;gap:8px;justify-content:flex-end;flex-wrap:wrap;margin-top:16px}
+.pms{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:8px}.pms button{min-height:60px;border:1px solid var(--line);background:var(--card);border-radius:12px;cursor:pointer;font-weight:600}.pms button.on{border-color:var(--copper);box-shadow:0 0 0 2px var(--copper)}
+.quick{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}.quick button{border:1px solid var(--line);background:var(--card);border-radius:10px;min-height:40px;padding:0 12px;cursor:pointer}
+.due{font-size:32px;font-weight:600}.chg{font-size:22px;font-weight:600;color:var(--turq)}
+.fg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.fg .f{grid-column:1/-1}@media(max-width:560px){.fg{grid-template-columns:minmax(0,1fr)}}
+label.l{display:block;font-size:13px;font-weight:500;margin-bottom:4px}
+.l3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}@media(max-width:640px){.l3{grid-template-columns:minmax(0,1fr)}}.l3 small{display:block;color:var(--ink2);font-size:11px}
+.prev{width:84px;height:104px;object-fit:cover;border-radius:10px;background:var(--bg2)}
+.chk{display:flex;gap:10px;align-items:center;min-height:40px}.chk input{width:20px;min-height:20px;height:20px;accent-color:var(--copper)}
+#toast{position:fixed;inset-inline:0;bottom:20px;margin-inline:auto;width:max-content;max-width:calc(100% - 32px);background:var(--walnut);color:var(--cream);padding:12px 20px;border-radius:999px;font-weight:500;z-index:70;opacity:0;transform:translateY(10px);transition:.25s;pointer-events:none}#toast.on{opacity:1;transform:none}#toast.alert{background:var(--copper)}
+.bars{display:grid;gap:6px}.bar{display:grid;grid-template-columns:minmax(70px,130px) minmax(0,1fr) auto;gap:10px;align-items:center;font-size:13px}.bar .tr{height:14px;background:var(--bg2);border-radius:999px;overflow:hidden;display:flex}.bar .tr i{display:block;height:100%}.bar .tr i.a{background:var(--walnut)}[data-theme=dark] .bar .tr i.a{background:#c9b49a}.bar .tr i.b{background:var(--copper)}
+.cols{display:flex;align-items:flex-end;gap:3px;height:160px;padding-top:10px}.cols div{flex:1;display:flex;flex-direction:column-reverse;min-width:4px;border-radius:4px 4px 0 0;overflow:hidden}.cols i{display:block}.cols i.a{background:var(--walnut)}.cols i.b{background:var(--copper)}.xl{display:flex;gap:3px;font-size:10px;color:var(--ink2)}.xl span{flex:1;text-align:center;min-width:4px;overflow:hidden}
+.leg{display:flex;gap:16px;font-size:13px;margin-top:6px}.leg i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-inline-end:6px;vertical-align:-1px}
+.g2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:16px;margin-bottom:16px}.g2 h3{font-size:22px;margin-bottom:10px}
+.lab{border:1px dashed var(--line);border-radius:12px;padding:14px;display:grid;grid-template-columns:auto 1fr;gap:14px;align-items:center;background:#fff;color:#000}.lab svg{max-width:100%}
+.oc{display:grid;gap:10px}.oc .card{display:grid;gap:8px}.oc .hd{display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between;align-items:center}
+</style>
+<div id="modal" role="dialog" aria-modal="true"><div class="mbox" id="mbox"></div></div>
+<div id="toast" role="status"></div>
+<div id="print"></div>
+
+<script src="../assets/data.js"></script>
+<script src="../assets/vendor/JsBarcode.all.min.js"></script>
+<script src="../assets/vendor/qrcode.js"></script>
+<script>
+{
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const STAFF=[{id:"ali",name:"Ali",role:"manager",pin:"1234"},{id:"sara",name:"Sara",role:"sales",pin:"0000"}];
+const LOC={en:"en-GB",hu:"hu-HU",fa:"fa-IR"};
+const CATS=["all","rugs","kilims","textiles","metal","jewel","wood"];
+const PMS=["cash","card","revolut","wise","bank"];
+const ECATS=["rent","event","shipping","marketing","other"];
+const T={
+en:{shop_link:"Online shop",sys:"System",logout:"Log out",sync_note:"Live demo: the POS, the online shop and the website share one inventory in this browser. Open the shop in another tab and watch stock and orders move. In production they share one Supabase database.",
+login_t:"Sign in to the POS",staff:"Staff",pin:"PIN",signin:"Sign in",pin_bad:"Wrong PIN.",pin_hint:"Demo PINs: Ali (manager) 1234 · Sara (sales) 0000",manager:"Manager",sales:"Sales",
+n_sell:"Sell",n_online:"Online orders",n_holds:"Reservations",n_inv:"Inventory",n_cust:"Customers",n_codes:"Codes & gift cards",n_rep:"Reports",
+loc_showroom:"Showroom",loc_warehouse:"Warehouse",loc_exhibition:"Exhibition",
+c_all:"All",c_rugs:"Rugs",c_kilims:"Kilims",c_textiles:"Textiles",c_metal:"Copper & enamel",c_jewel:"Jewellery",c_wood:"Wood & ceramics",
+scan:"Scan a barcode, or type SKU or name, then Enter",cart_empty:"Scan or tap a piece to start a sale.",sale:"Current sale",
+cust:"Customer",walkin:"Walk-in customer",find_cust:"Find by name, phone or email",new_cust:"New customer",change_c:"Change",pts:"points",use_pts:"Use {n} points (−{v})",
+disc:"Disc. %",code:"Discount code or gift card",apply:"Apply",subtotal:"Subtotal",discount:"Discount",points_d:"Points",gift_d:"Gift card",deposit:"Deposit paid",total:"Total",vat:"incl. VAT",
+pay:"Pay",hold:"Reserve",clear:"Clear",pm_cash:"Cash",pm_card:"Card",pm_revolut:"Revolut",pm_wise:"Wise",pm_bank:"Bank transfer",pm_online:"Online",
+cash_in:"Cash received",change:"Change to give",confirm:"Confirm payment",exact:"Exact",due:"Amount due",
+paid_t:"Sale complete",receipt:"Print receipt",cert:"Certificate of authenticity",wa_rcpt:"Send receipt on WhatsApp",new_sale:"New sale",earned:"+{n} points for {c}",
+hold_t:"Reserve for a customer",h_type:"Type",h_reserve:"Reservation with deposit",h_approval:"Home trial (on approval)",h_days:"Hold for (days)",h_dep:"Deposit (€)",h_dep_pm:"Deposit paid by",h_save:"Save reservation",need_cust:"Choose a customer first.",
+h_until:"until",h_finish:"Complete sale",h_cancel:"Cancel and return to stock",h_none:"No open reservations.",h_overdue:"Overdue",h_note:"Reserved pieces are taken off the online shop at once, and come back if the reservation is cancelled.",h_locked:"Reserved piece",
+o_none:"No online orders here.",o_new:"New",o_paid_btn:"Payment received",o_ship_btn:"Mark shipped",o_ready_btn:"Ready for pickup",o_done_btn:"Completed",o_cancel_btn:"Cancel order",o_slip:"Packing slip",o_track:"Tracking number",o_alert:"New online order",o_open:"To handle",o_all:"All",o_note:"Orders placed in the online shop appear here at once, with a sound alert.",
+st_pending:"Awaiting card payment",st_awaiting:"Awaiting payment",st_paid:"Paid",st_ready:"Ready for pickup",st_shipped:"Shipped",st_done:"Completed",st_cancelled:"Cancelled",st_refunded:"Refunded",st_open:"Open",st_overdue:"Overdue",
+inv_add:"Add piece",sku:"SKU",loc:"Location",owner:"Owner",own:"Own stock",consign:"Consignment",cost:"Cost (€)",price:"Price (€)",margin:"Margin",stock:"Stock",online:"Online",label:"Label",edit:"Edit",save:"Save",cancel:"Cancel",del:"Delete",
+inv_n:"Pieces in stock",inv_u:"One-of-a-kind pieces",inv_cost:"Stock value at cost",inv_retail:"Stock value at price",search:"Search",unique:"One of a kind",
+knots:"Knot density",age:"Year made",tech:"Technique",size:"Size",material:"Material",origin:"Origin",name:"Name",desc:"Description",img:"Image",upload:"Upload a photo",cat:"Category",
+phone:"Phone",email:"Email",note:"Note",since:"Customer since",spent:"Total spent",visits:"Purchases",last:"Last purchase",history:"Purchase history",mk_code:"Create a 10% code for this customer",wa_msg:"Message on WhatsApp",optout:"No marketing messages",
+codes_t:"Discount codes",c_new:"New code",c_type:"Type",pct:"% off",eurv:"€ off",c_val:"Value",c_until:"Valid until",c_max:"Max uses",c_for:"For customer",anyone:"Anyone",c_uses:"Uses",active:"Active",expired:"Expired",used_up:"Used up",off:"Off",c_shared:"Codes work in the POS and in the online shop.",
+gifts_t:"Gift cards",g_sell:"Sell a gift card",g_amt:"Amount (€)",g_to:"Name on the card",g_bal:"Balance",g_add:"Add to sale",g_print:"Print",gift_line:"Gift card",
+p_today:"Today",p_week:"This week",p_month:"This month",p_year:"This year",
+r_rev:"Revenue",r_pos:"Shop floor (POS)",r_onl:"Online shop",r_cnt:"Sales",r_avg:"Average sale",r_gp:"Gross profit",r_net:"Net after expenses",r_consign:"Owed to consignment supplier",r_chart:"Revenue over time",r_bycat:"By category",r_bypm:"By payment method",r_top:"Best sellers",r_sales:"Latest sales",r_exp:"Expenses",
+e_add:"Add expense",e_amt:"Amount (€)",ecat_rent:"Rent",ecat_event:"Exhibition",ecat_shipping:"Shipping",ecat_marketing:"Marketing",ecat_other:"Other",
+export:"Export CSV",x_sales:"Sales",x_orders:"Online orders",x_cust:"Customers",x_inv:"Inventory",refund:"Refund",refund_q:"Refund this sale and return its pieces to stock?",reprint:"Reprint",reset:"Reset demo data",reset_q:"Reset all demo data (stock, sales, orders, customers)?",
+added:"Added",saved:"Saved",not_found:"No piece with this code.",out:"Not available: sold or reserved.",in_sale:"This piece is already in the sale.",gone:"Sold online while in this sale. Remove it to continue.",code_bad:"Code not valid",code_ok:"Code applied",gift_ok:"Gift card applied",
+yes:"Yes",no:"Cancel",staff_l:"Staff",date:"Date",items:"Items",channel:"Channel",
+cert_body:"This certifies that the piece described below is an authentic handmade work from Iran, selected and sold by azartz, Budapest.",cert_buyer:"Sold to",cert_date:"Date of sale",cert_sig:"Signature and stamp",cert_no:"Certificate no.",rc_thanks:"Thank you for choosing azartz. Unique pieces come with a certificate of authenticity.",rc_t:"Receipt",slip_t:"Packing slip",
+tech_hand:"Hand-made",ship_to:"Ship to",pickup:"Pickup at showroom",sample:"Sample data for the demo."},
+hu:{shop_link:"Webshop",sys:"Rendszer",logout:"Kilépés",sync_note:"Élő demó: a pénztár, a webshop és a weboldal egy közös készletet használ ebben a böngészőben. Nyissa meg a webshopot egy másik lapon, és figyelje a készlet és a rendelések változását. Élesben ez egy közös Supabase adatbázis.",
+login_t:"Bejelentkezés a pénztárba",staff:"Munkatárs",pin:"PIN",signin:"Belépés",pin_bad:"Hibás PIN.",pin_hint:"Demó PIN: Ali (vezető) 1234 · Sara (eladó) 0000",manager:"Vezető",sales:"Eladó",
+n_sell:"Eladás",n_online:"Online rendelések",n_holds:"Foglalások",n_inv:"Készlet",n_cust:"Vásárlók",n_codes:"Kódok és ajándékkártyák",n_rep:"Riportok",
+loc_showroom:"Bemutatóterem",loc_warehouse:"Raktár",loc_exhibition:"Kiállítás",
+c_all:"Összes",c_rugs:"Szőnyegek",c_kilims:"Kilimek",c_textiles:"Textilek",c_metal:"Réz és zománc",c_jewel:"Ékszerek",c_wood:"Fa és kerámia",
+scan:"Vonalkód beolvasása, vagy cikkszám / név, majd Enter",cart_empty:"Olvasson be vagy koppintson egy termékre az eladáshoz.",sale:"Aktuális eladás",
+cust:"Vásárló",walkin:"Alkalmi vásárló",find_cust:"Keresés név, telefon vagy e-mail alapján",new_cust:"Új vásárló",change_c:"Csere",pts:"pont",use_pts:"{n} pont beváltása (−{v})",
+disc:"Kedv. %",code:"Kedvezménykód vagy ajándékkártya",apply:"Beváltás",subtotal:"Részösszeg",discount:"Kedvezmény",points_d:"Pontok",gift_d:"Ajándékkártya",deposit:"Befizetett előleg",total:"Végösszeg",vat:"áfával",
+pay:"Fizetés",hold:"Foglalás",clear:"Törlés",pm_cash:"Készpénz",pm_card:"Bankkártya",pm_revolut:"Revolut",pm_wise:"Wise",pm_bank:"Átutalás",pm_online:"Online",
+cash_in:"Átvett készpénz",change:"Visszajáró",confirm:"Fizetés rögzítése",exact:"Pontos",due:"Fizetendő",
+paid_t:"Sikeres eladás",receipt:"Nyugta nyomtatása",cert:"Eredetiségi tanúsítvány",wa_rcpt:"Nyugta küldése WhatsAppon",new_sale:"Új eladás",earned:"+{n} pont: {c}",
+hold_t:"Foglalás vásárlónak",h_type:"Típus",h_reserve:"Foglalás előleggel",h_approval:"Otthoni kipróbálás",h_days:"Foglalás (nap)",h_dep:"Előleg (€)",h_dep_pm:"Előleg fizetési módja",h_save:"Foglalás mentése",need_cust:"Előbb válasszon vásárlót.",
+h_until:"eddig:",h_finish:"Eladás lezárása",h_cancel:"Törlés, vissza a készletre",h_none:"Nincs nyitott foglalás.",h_overdue:"Lejárt",h_note:"A lefoglalt darabok azonnal eltűnnek a webshopból, és törléskor visszakerülnek.",h_locked:"Lefoglalt darab",
+o_none:"Itt nincs online rendelés.",o_new:"Új",o_paid_btn:"Fizetés megérkezett",o_ship_btn:"Feladva",o_ready_btn:"Átvehető",o_done_btn:"Teljesítve",o_cancel_btn:"Rendelés törlése",o_slip:"Szállítólevél",o_track:"Csomagszám",o_alert:"Új online rendelés",o_open:"Teendő",o_all:"Összes",o_note:"A webshop rendelései azonnal megjelennek itt, hangjelzéssel.",
+st_pending:"Kártyás fizetésre vár",st_awaiting:"Fizetésre vár",st_paid:"Fizetve",st_ready:"Átvehető",st_shipped:"Feladva",st_done:"Teljesítve",st_cancelled:"Törölve",st_refunded:"Visszatérítve",st_open:"Nyitott",st_overdue:"Lejárt",
+inv_add:"Új tétel",sku:"Cikkszám",loc:"Hely",owner:"Tulajdonos",own:"Saját készlet",consign:"Bizományi",cost:"Beszerzési ár (€)",price:"Ár (€)",margin:"Árrés",stock:"Készlet",online:"Online",label:"Címke",edit:"Szerkesztés",save:"Mentés",cancel:"Mégse",del:"Törlés",
+inv_n:"Darab raktáron",inv_u:"Egyedi darabok",inv_cost:"Készletérték beszerzési áron",inv_retail:"Készletérték eladási áron",search:"Keresés",unique:"Egyedi darab",
+knots:"Csomósűrűség",age:"Készült",tech:"Technika",size:"Méret",material:"Anyag",origin:"Származás",name:"Név",desc:"Leírás",img:"Kép",upload:"Fotó feltöltése",cat:"Kategória",
+phone:"Telefon",email:"E-mail",note:"Megjegyzés",since:"Vásárló óta",spent:"Összes vásárlás",visits:"Vásárlások",last:"Utolsó vásárlás",history:"Vásárlási előzmények",mk_code:"10%-os kód létrehozása neki",wa_msg:"Üzenet WhatsAppon",optout:"Nem kér reklámüzenetet",
+codes_t:"Kedvezménykódok",c_new:"Új kód",c_type:"Típus",pct:"% kedvezmény",eurv:"€ kedvezmény",c_val:"Érték",c_until:"Érvényes eddig",c_max:"Max. felhasználás",c_for:"Vásárlónak",anyone:"Bárkinek",c_uses:"Felhasználva",active:"Aktív",expired:"Lejárt",used_up:"Elfogyott",off:"Kikapcsolva",c_shared:"A kódok a pénztárban és a webshopban is működnek.",
+gifts_t:"Ajándékkártyák",g_sell:"Ajándékkártya eladása",g_amt:"Összeg (€)",g_to:"Név a kártyán",g_bal:"Egyenleg",g_add:"Hozzáadás",g_print:"Nyomtatás",gift_line:"Ajándékkártya",
+p_today:"Ma",p_week:"Ezen a héten",p_month:"Ebben a hónapban",p_year:"Idén",
+r_rev:"Bevétel",r_pos:"Üzlet (POS)",r_onl:"Webshop",r_cnt:"Eladások",r_avg:"Átlagos eladás",r_gp:"Bruttó haszon",r_net:"Költségek után",r_consign:"Bizományosnak fizetendő",r_chart:"Bevétel időben",r_bycat:"Kategóriánként",r_bypm:"Fizetési mód szerint",r_top:"Legkelendőbb",r_sales:"Legutóbbi eladások",r_exp:"Költségek",
+e_add:"Költség rögzítése",e_amt:"Összeg (€)",ecat_rent:"Bérleti díj",ecat_event:"Kiállítás",ecat_shipping:"Szállítás",ecat_marketing:"Marketing",ecat_other:"Egyéb",
+export:"CSV export",x_sales:"Eladások",x_orders:"Online rendelések",x_cust:"Vásárlók",x_inv:"Készlet",refund:"Visszáru",refund_q:"Visszatéríti ezt az eladást, és visszateszi a darabokat a készletbe?",reprint:"Újranyomtatás",reset:"Demó adatok visszaállítása",reset_q:"Visszaállítja az összes demó adatot (készlet, eladások, rendelések, vásárlók)?",
+added:"Hozzáadva",saved:"Mentve",not_found:"Nincs ilyen kódú termék.",out:"Nem elérhető: eladva vagy lefoglalva.",in_sale:"Ez a darab már az eladásban van.",gone:"Online elkelt, amíg az eladásban volt. Törölje a folytatáshoz.",code_bad:"Érvénytelen kód",code_ok:"Kód beváltva",gift_ok:"Ajándékkártya beváltva",
+yes:"Igen",no:"Mégse",staff_l:"Munkatárs",date:"Dátum",items:"Tételek",channel:"Csatorna",
+cert_body:"Igazoljuk, hogy az alább leírt darab eredeti, kézzel készült iráni mű, amelyet az azartz (Budapest) válogatott és értékesített.",cert_buyer:"Vásárló",cert_date:"Az eladás dátuma",cert_sig:"Aláírás és bélyegző",cert_no:"Tanúsítvány száma",rc_thanks:"Köszönjük, hogy az azartzot választotta. Az egyedi darabokhoz eredetiségi tanúsítvány jár.",rc_t:"Nyugta",slip_t:"Szállítólevél",
+tech_hand:"Kézműves",ship_to:"Szállítási cím",pickup:"Átvétel a bemutatóteremben",sample:"Demó mintaadatok."},
+fa:{shop_link:"فروشگاه آنلاین",sys:"سیستم",logout:"خروج",sync_note:"نسخه‌ی زنده: صندوق، فروشگاه آنلاین و وبسایت در این مرورگر یک انبار مشترک دارند. فروشگاه را در تب دیگری باز کنید و تغییر موجودی و سفارش‌ها را ببینید. در نسخه‌ی واقعی همه به یک دیتابیس Supabase وصل‌اند.",
+login_t:"ورود به صندوق",staff:"کارمند",pin:"رمز",signin:"ورود",pin_bad:"رمز اشتباه است.",pin_hint:"رمز نمونه: علی (مدیر) ۱۲۳۴ · سارا (فروشنده) ۰۰۰۰",manager:"مدیر",sales:"فروشنده",
+n_sell:"فروش",n_online:"سفارش آنلاین",n_holds:"رزروها",n_inv:"انبار و محصولات",n_cust:"مشتریان",n_codes:"کد تخفیف و کارت هدیه",n_rep:"گزارش‌ها",
+loc_showroom:"شوروم",loc_warehouse:"انبار",loc_exhibition:"نمایشگاه",
+c_all:"همه",c_rugs:"فرش",c_kilims:"گلیم",c_textiles:"منسوجات",c_metal:"مس و مینا",c_jewel:"زیورآلات",c_wood:"چوب و سفال",
+scan:"بارکد را اسکن کنید یا کد کالا / نام را بنویسید و Enter بزنید",cart_empty:"برای شروع فروش، محصولی را اسکن یا انتخاب کنید.",sale:"فروش جاری",
+cust:"مشتری",walkin:"مشتری عبوری",find_cust:"جستجو با نام، تلفن یا ایمیل",new_cust:"مشتری جدید",change_c:"تغییر",pts:"امتیاز",use_pts:"استفاده از {n} امتیاز (−{v})",
+disc:"تخفیف ٪",code:"کد تخفیف یا کارت هدیه",apply:"اعمال",subtotal:"جمع",discount:"تخفیف",points_d:"امتیاز",gift_d:"کارت هدیه",deposit:"بیعانه‌ی پرداخت‌شده",total:"مبلغ کل",vat:"با مالیات",
+pay:"پرداخت",hold:"رزرو",clear:"پاک کردن",pm_cash:"نقدی",pm_card:"کارت",pm_revolut:"Revolut",pm_wise:"Wise",pm_bank:"انتقال بانکی",pm_online:"آنلاین",
+cash_in:"مبلغ دریافتی",change:"باقی‌مانده برای مشتری",confirm:"تأیید پرداخت",exact:"مبلغ دقیق",due:"مبلغ قابل پرداخت",
+paid_t:"فروش ثبت شد",receipt:"چاپ رسید",cert:"شناسنامه‌ی اصالت",wa_rcpt:"ارسال رسید در واتس‌اپ",new_sale:"فروش جدید",earned:"+{n} امتیاز برای {c}",
+hold_t:"رزرو برای مشتری",h_type:"نوع",h_reserve:"رزرو با بیعانه",h_approval:"امانت برای امتحان در منزل",h_days:"مدت رزرو (روز)",h_dep:"بیعانه (یورو)",h_dep_pm:"روش پرداخت بیعانه",h_save:"ثبت رزرو",need_cust:"اول مشتری را انتخاب کنید.",
+h_until:"تا",h_finish:"تکمیل فروش",h_cancel:"لغو و برگشت به انبار",h_none:"رزرو بازی وجود ندارد.",h_overdue:"سررسید گذشته",h_note:"قطعه‌های رزروشده بلافاصله از فروشگاه آنلاین برداشته می‌شوند و با لغو رزرو برمی‌گردند.",h_locked:"قطعه‌ی رزروشده",
+o_none:"سفارش آنلاینی اینجا نیست.",o_new:"جدید",o_paid_btn:"پرداخت دریافت شد",o_ship_btn:"ارسال شد",o_ready_btn:"آماده‌ی تحویل",o_done_btn:"تحویل شد",o_cancel_btn:"لغو سفارش",o_slip:"برگه‌ی بسته‌بندی",o_track:"کد رهگیری",o_alert:"سفارش آنلاین جدید",o_open:"در دست اقدام",o_all:"همه",o_note:"سفارش‌های فروشگاه آنلاین بلافاصله با صدای هشدار اینجا می‌آیند.",
+st_pending:"در انتظار پرداخت کارتی",st_awaiting:"در انتظار پرداخت",st_paid:"پرداخت شده",st_ready:"آماده‌ی تحویل",st_shipped:"ارسال شده",st_done:"تکمیل شده",st_cancelled:"لغو شده",st_refunded:"مرجوع شده",st_open:"باز",st_overdue:"سررسید گذشته",
+inv_add:"افزودن محصول",sku:"کد کالا",loc:"محل",owner:"مالکیت",own:"مال خودمان",consign:"امانی",cost:"قیمت خرید (یورو)",price:"قیمت فروش (یورو)",margin:"سود",stock:"موجودی",online:"در سایت",label:"برچسب",edit:"ویرایش",save:"ذخیره",cancel:"انصراف",del:"حذف",
+inv_n:"قطعه‌ی موجود",inv_u:"قطعه‌ی تک‌نسخه",inv_cost:"ارزش موجودی به قیمت خرید",inv_retail:"ارزش موجودی به قیمت فروش",search:"جستجو",unique:"تک‌نسخه",
+knots:"تراکم گره",age:"سال بافت",tech:"روش ساخت",size:"ابعاد",material:"جنس",origin:"محل ساخت",name:"نام",desc:"توضیحات",img:"تصویر",upload:"بارگذاری عکس",cat:"دسته",
+phone:"تلفن",email:"ایمیل",note:"یادداشت",since:"مشتری از",spent:"مجموع خرید",visits:"تعداد خرید",last:"آخرین خرید",history:"سابقه‌ی خرید",mk_code:"ساخت کد ۱۰٪ برای این مشتری",wa_msg:"پیام در واتس‌اپ",optout:"پیام تبلیغاتی نمی‌خواهد",
+codes_t:"کدهای تخفیف",c_new:"کد جدید",c_type:"نوع",pct:"٪ تخفیف",eurv:"یورو تخفیف",c_val:"مقدار",c_until:"معتبر تا",c_max:"حداکثر استفاده",c_for:"برای مشتری",anyone:"همه",c_uses:"استفاده",active:"فعال",expired:"منقضی",used_up:"تمام شده",off:"غیرفعال",c_shared:"کدها هم در صندوق و هم در فروشگاه آنلاین کار می‌کنند.",
+gifts_t:"کارت‌های هدیه",g_sell:"فروش کارت هدیه",g_amt:"مبلغ (یورو)",g_to:"نام روی کارت",g_bal:"مانده",g_add:"افزودن به فروش",g_print:"چاپ",gift_line:"کارت هدیه",
+p_today:"امروز",p_week:"این هفته",p_month:"این ماه",p_year:"امسال",
+r_rev:"فروش",r_pos:"فروش حضوری",r_onl:"فروشگاه آنلاین",r_cnt:"تعداد فروش",r_avg:"میانگین هر فروش",r_gp:"سود ناخالص",r_net:"سود پس از هزینه‌ها",r_consign:"بدهی به تأمین‌کننده‌ی امانی",r_chart:"روند فروش",r_bycat:"بر اساس دسته",r_bypm:"بر اساس روش پرداخت",r_top:"پرفروش‌ترین‌ها",r_sales:"آخرین فروش‌ها",r_exp:"هزینه‌ها",
+e_add:"ثبت هزینه",e_amt:"مبلغ (یورو)",ecat_rent:"اجاره",ecat_event:"نمایشگاه",ecat_shipping:"ارسال",ecat_marketing:"تبلیغات",ecat_other:"سایر",
+export:"خروجی CSV",x_sales:"فروش‌ها",x_orders:"سفارش‌های آنلاین",x_cust:"مشتریان",x_inv:"انبار",refund:"مرجوع",refund_q:"این فروش مرجوع شود و قطعه‌ها به انبار برگردند؟",reprint:"چاپ دوباره",reset:"بازنشانی داده‌های نمونه",reset_q:"همه‌ی داده‌های نمونه (موجودی، فروش، سفارش، مشتری) بازنشانی شوند؟",
+added:"اضافه شد",saved:"ذخیره شد",not_found:"محصولی با این کد پیدا نشد.",out:"موجود نیست: فروخته یا رزرو شده.",in_sale:"این قطعه از قبل در فروش است.",gone:"در این فاصله آنلاین فروخته شد. برای ادامه حذفش کنید.",code_bad:"کد معتبر نیست",code_ok:"کد اعمال شد",gift_ok:"کارت هدیه اعمال شد",
+yes:"بله",no:"انصراف",staff_l:"کارمند",date:"تاریخ",items:"اقلام",channel:"کانال",
+cert_body:"گواهی می‌شود قطعه‌ی زیر اثری اصیل و دست‌ساز از ایران است که azartz در بوداپست آن را انتخاب و به فروش رسانده است.",cert_buyer:"خریدار",cert_date:"تاریخ فروش",cert_sig:"امضا و مهر",cert_no:"شماره‌ی شناسنامه",rc_thanks:"از انتخاب azartz سپاسگزاریم. قطعه‌های تک‌نسخه با شناسنامه‌ی اصالت عرضه می‌شوند.",rc_t:"رسید",slip_t:"برگه‌ی بسته‌بندی",
+tech_hand:"دست‌ساز",ship_to:"آدرس ارسال",pickup:"تحویل در شوروم",sample:"داده‌های نمونه برای نسخه‌ی آزمایشی."}
+};
+let S=AZ.load(), me=null, view="sell", F={cat:"all",q:""}, rp="month", ofil="open", invF={q:"",loc:"all",cat:"all"}, cq="", upImg=null, lastSale=null, payPm="cash", cashCur="EUR", sugOpen=false;
+let cart=newCart();
+function newCart(){return {lines:[],cust:null,code:"",gift:"",usePts:false,hold:null}}
+const lng=()=>S.posLang||"en";
+const t=k=>(T[lng()][k]??T.en[k]??k);
+const tx=o=>o?(o[lng()]||o.en||""):"";
+const h=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const num=n=>new Intl.NumberFormat(LOC[lng()]).format(n);
+const eur=n=>new Intl.NumberFormat(LOC[lng()],{style:"currency",currency:"EUR",currencyDisplay:"narrowSymbol",maximumFractionDigits:n%1?2:0}).format(n);
+const hufv=n=>Math.round(n*AZ.RATE/10)*10;
+const huf=n=>new Intl.NumberFormat(LOC[lng()],{style:"currency",currency:"HUF",maximumFractionDigits:0}).format(hufv(n));
+const dt=d=>new Date(d).toLocaleString(LOC[lng()],{dateStyle:"short",timeStyle:"short"});
+const dd=d=>new Date(d).toLocaleDateString(LOC[lng()],{dateStyle:"medium"});
+const prod=id=>S.products.find(p=>p.id===id);
+const custBy=id=>S.pos.customers.find(c=>c.id===id);
+const mgr=()=>me&&me.role==="manager";
+const save=()=>{if(!AZ.save(S))toast("Storage full")};
+let tt;function toast(m,alert){const e=$("#toast");e.textContent=m;e.className=alert?"on alert":"on";clearTimeout(tt);tt=setTimeout(()=>e.className="",2800)}
+function modal(html,w){$("#mbox").className="mbox"+(w?" w":"");$("#mbox").innerHTML=html;$("#modal").classList.add("on")}
+const close=()=>$("#modal").classList.remove("on");
+let askCb=null;function ask(m,cb){askCb=cb;modal(`<p style="font-size:17px;margin:0">${h(m)}</p><div class="mact"><button class="btn g" data-a="close">${t("no")}</button><button class="btn" data-a="askyes">${t("yes")}</button></div>`)}
+const digits=s=>String(s||"").replace(/[^\d]/g,"");
+const wa=(phone,txt)=>"https://wa.me/"+digits(phone)+"?text="+encodeURIComponent(txt);
+const shopUrl=id=>new URL("../shop/#p-"+id,location.href).href;
+
+/* ---------- online orders feed into customers and points ---------- */
+function syncOnline(){let ch=false;
+S.orders.forEach(o=>{if(!o.cust||!o.cust.email)return;const em=o.cust.email.toLowerCase();let c=S.pos.customers.find(x=>(x.email||"").toLowerCase()===em);
+if(!c&&o.status!=="cancelled"){c={id:"c"+Date.now().toString(36)+Math.random().toString(36).slice(2,5),name:o.cust.name,phone:o.cust.phone||"",email:o.cust.email,pts:0,note:"",since:o.date,optout:false,web:true};S.pos.customers.push(c);ch=true}
+if(c&&o.custId!==c.id){o.custId=c.id;ch=true}
+if(c&&["paid","ready","shipped","done"].includes(o.status)&&!o.pts){c.pts+=Math.floor((o.sub-(o.disc||0))*AZ.PT_EARN);o.pts=true;ch=true}});
+if(ch)save()}
+const unseen=()=>S.orders.filter(o=>!S.pos.seen.includes(o.no)&&!["done","cancelled"].includes(o.status));
+function beep(){try{const a=new (window.AudioContext||window.webkitAudioContext)();[0,.18].forEach((d,i)=>{const o=a.createOscillator(),g=a.createGain();o.frequency.value=i?1046:784;o.connect(g);g.connect(a.destination);g.gain.setValueAtTime(.0001,a.currentTime+d);g.gain.exponentialRampToValueAtTime(.25,a.currentTime+d+.02);g.gain.exponentialRampToValueAtTime(.0001,a.currentTime+d+.25);o.start(a.currentTime+d);o.stop(a.currentTime+d+.3)})}catch(e){}}
+
+/* ---------- login ---------- */
+let pinSel="ali",pin="";
+function vLogin(){$("#top").hidden=true;$("#appw").hidden=true;$("#demo").hidden=true;$("#login").hidden=false;document.documentElement.lang=lng();document.documentElement.dir=lng()==="fa"?"rtl":"ltr";
+$("#login").innerHTML=`<div class="card login"><span class="brand"><i></i>azartz <small class="muted">POS</small></span><h1 style="font-size:28px">${t("login_t")}</h1><span class="l">${t("staff")}</span><div class="st">${STAFF.map(s=>`<button data-st="${s.id}" class="${pinSel===s.id?"on":""}">${s.name}<br><small class="muted">${t(s.role)}</small></button>`).join("")}</div><span class="l">${t("pin")}</span><div class="dots">${[0,1,2,3].map(i=>`<i class="${pin.length>i?"f":""}"></i>`).join("")}</div><div class="pad">${[1,2,3,4,5,6,7,8,9,"⌫",0,"✓"].map(k=>`<button data-pin="${k}">${k}</button>`).join("")}</div><p class="err" id="perr"></p><p class="small muted" style="margin:0">${t("pin_hint")}</p><div class="lang" style="border-color:var(--line);justify-self:center">${["en","hu","fa"].map(l=>`<button data-l="${l}" style="color:var(--ink)" class="${lng()===l?"on":""}">${l==="fa"?"فا":l.toUpperCase()}</button>`).join("")}</div></div>`}
+function tryPin(){const s=STAFF.find(x=>x.id===pinSel);if(s&&s.pin===pin){me=s;try{sessionStorage.setItem("az-pos-me",s.id)}catch(e){}pin="";boot()}else{pin="";vLogin();$("#perr").textContent=t("pin_bad")}}
+
+/* ---------- shell ---------- */
+const NAV=["sell","online","holds","inv","cust","codes","rep"];
+function shell(){document.documentElement.lang=lng();document.documentElement.dir=lng()==="fa"?"rtl":"ltr";
+$("#login").hidden=true;$("#top").hidden=false;$("#appw").hidden=false;$("#demo").hidden=false;
+$$("[data-t]").forEach(e=>e.textContent=t(e.dataset.t));
+$$("#lang button").forEach(b=>b.classList.toggle("on",b.dataset.l===lng()));
+$("#loc").innerHTML=["showroom","exhibition"].map(l=>`<option value="${l}"${S.pos.loc===l?" selected":""}>${t("loc_"+l)}</option>`).join("");
+$("#who").textContent=me.name+" · "+t(me.role);
+nav()}
+function nav(){const u=unseen().length,ho=S.pos.holds.filter(x=>x.status==="open").length;
+$("#nav").innerHTML=NAV.filter(k=>k!=="rep"||mgr()).map(k=>`<button data-v="${k}" class="${view===k?"on":""}"><span>${t("n_"+k)}</span>${k==="online"&&u?`<b>${num(u)}</b>`:k==="holds"&&ho?`<b>${num(ho)}</b>`:""}</button>`).join("")}
+function render(){shell();({sell:vSell,online:vOnline,holds:vHolds,inv:vInv,cust:vCust,codes:vCodes,rep:vRep}[view]||vSell)()}
+
+/* ---------- sell ---------- */
+function inCart(id){return cart.lines.filter(l=>l.id===id).reduce((a,l)=>a+l.qty,0)}
+function avail(p){return p.stock-inCart(p.id)+cart.lines.filter(l=>l.id===p.id&&l.held).reduce((a,l)=>a+l.qty,0)}
+function addLine(p){if(!p){toast(t("not_found"));return}
+const held=cart.lines.find(l=>l.id===p.id&&l.held);
+if(p.unique&&inCart(p.id)){toast(t("in_sale"));return}
+if(p.stock-cart.lines.filter(l=>l.id===p.id&&!l.held).reduce((a,l)=>a+l.qty,0)<1||(held&&p.unique)){toast(t("out"));return}
+const l=cart.lines.find(x=>x.id===p.id&&!x.held);if(l)l.qty++;else cart.lines.push({id:p.id,qty:1,disc:0});renderCart();toast(t("added")+": "+tx(p.name))}
+function calc(){
+const L=cart.lines.map(l=>{if(l.id==="gift")return Object.assign({},l,{price:l.amt,gross:l.amt,d:0,total:l.amt,gift:true});const p=prod(l.id);if(!p)return null;const gross=p.price*l.qty,d=Math.round(gross*(l.disc||0)/100);const ok=l.held||p.stock>=cart.lines.filter(x=>x.id===p.id&&!x.held).reduce((a,x)=>a+x.qty,0);return Object.assign({},l,{p,price:p.price,gross,d,total:gross-d,ok})}).filter(Boolean);
+const goods=L.filter(l=>!l.gift).reduce((a,l)=>a+l.total,0), giftsSold=L.filter(l=>l.gift).reduce((a,l)=>a+l.total,0), ld=L.reduce((a,l)=>a+l.d,0), gross=L.reduce((a,l)=>a+l.gross,0);
+let C=null,cd=0;if(cart.code){C=AZ.codeCheck(S,cart.code,goods,cart.cust||null);if(C.ok)cd=C.amount;else C=null}
+const cu=cart.cust?custBy(cart.cust):null;let pu=0,pv=0;if(cart.usePts&&cu){pu=Math.min(cu.pts,Math.floor((goods-cd)/AZ.PT_VAL));pv=Math.round(pu*AZ.PT_VAL*100)/100}
+let G=null,gv=0;if(cart.gift){G=S.pos.gifts.find(g=>g.code===cart.gift);if(G)gv=Math.min(G.bal,goods-cd-pv)}
+const hold=cart.hold?S.pos.holds.find(x=>x.no===cart.hold):null,dep=hold?hold.deposit:0;
+const total=Math.max(0,Math.round((goods-cd-pv-gv+giftsSold-dep)*100)/100);
+return {L,goods,giftsSold,gross,ld,C,cd,cu,pu,pv,G,gv,dep,total,rev:goods-cd-pv,bad:L.some(l=>!l.gift&&!l.ok)}}
+function vSell(){
+const q=F.q.trim().toLowerCase();
+const P=S.products.filter(p=>(F.cat==="all"||p.cat===F.cat)&&(!q||[p.sku,p.name.en,p.name.hu,p.name.fa].join(" ").toLowerCase().includes(q)));
+$("#main").innerHTML=`<div class="sell"><section><div class="scan"><input id="scan" placeholder="${h(t("scan"))}" aria-label="${h(t("scan"))}" autocomplete="off" value="${h(F.q)}"></div><div class="chips">${CATS.map(c=>`<button class="chip${F.cat===c?" on":""}" data-c="${c}">${t("c_"+c)}</button>`).join("")}</div>
+<div class="tiles">${P.map(p=>{const a=avail(p);return `<button class="tile${a<1?" out":""}" data-add="${h(p.id)}"><img src="${h(p.img)}" alt="" loading="lazy">${p.unique?`<span class="bd">${t("unique")}</span>`:""}<b>${h(tx(p.name))}</b><span class="small muted">${h(p.sku)} · ${t("loc_"+p.loc)}</span><span class="pr">${eur(p.price)} <span class="small muted">· ${a<1?"—":num(a)}</span></span></button>`}).join("")}</div></section>
+<aside class="cart card" id="cart"></aside></div>`;renderCart();setTimeout(()=>{const s=$("#scan");if(s&&!("ontouchstart" in window))s.focus()},30)}
+function renderCart(){const el=$("#cart");if(!el)return;const c=calc(),cu=c.cu;
+el.innerHTML=`<div class="custbox"><div><span class="small muted">${t("cust")}</span><div><b>${cu?h(cu.name):t("walkin")}</b>${cu?` <span class="pill">${num(cu.pts)} ${t("pts")}</span>`:""}</div></div>${cu?`<button class="btn g s" data-a="uncust">${t("change_c")}</button>`:`<button class="btn g s" data-a="newcust">${t("new_cust")}</button>`}</div>
+${cu?"":`<div><input id="cfind" placeholder="${h(t("find_cust"))}" value="${h(cq)}" autocomplete="off"><div id="sug"></div></div>`}
+<h3 style="font-size:22px">${t("sale")}</h3>
+<div>${c.L.length?c.L.map((l,i)=>l.gift?`<div class="cl"><div class="prev" style="width:48px;height:58px;display:grid;place-items:center;font-size:11px">GC</div><div><div class="nm">${t("gift_line")} · ${h(l.to||"")}</div></div><div style="text-align:end"><b>${eur(l.total)}</b><br><button class="x" data-rm="${i}">${t("del")}</button></div></div>`:
+`<div class="cl${l.ok?"":" gone"}"><img src="${h(l.p.img)}" alt=""><div><div class="nm">${h(tx(l.p.name))}</div><div class="small muted">${h(l.p.sku)} · ${eur(l.price)}${l.held?" · "+t("h_locked"):""}</div>${l.ok?"":`<div class="small" style="color:var(--red)">${t("gone")}</div>`}
+<div class="mini">${l.p.unique||l.held?"":`<span class="qty"><button data-q="-1" data-i="${i}" aria-label="−">−</button><span>${num(l.qty)}</span><button data-q="1" data-i="${i}" aria-label="+">+</button></span>`}<label>${t("disc")} <input type="number" min="0" max="50" value="${l.disc||0}" data-disc="${i}"></label></div></div>
+<div style="text-align:end"><b>${eur(l.total)}</b>${l.d?`<br><span class="small muted"><s>${eur(l.gross)}</s></span>`:""}<br>${l.held?"":`<button class="x" data-rm="${i}">${t("del")}</button>`}</div></div>`).join(""):`<p class="muted">${t("cart_empty")}</p>`}</div>
+${c.L.length?`<div style="display:flex;gap:6px"><input id="code" placeholder="${h(t("code"))}" value="${h(cart.code||cart.gift)}" style="text-transform:uppercase" autocomplete="off"><button class="btn g s" data-a="code" style="min-height:44px">${t("apply")}</button></div>
+${cu&&cu.pts>0?`<label class="chk"><input type="checkbox" id="usepts" ${cart.usePts?"checked":""}><span>${t("use_pts").replace("{n}",num(Math.min(cu.pts,Math.floor((c.goods-c.cd)/AZ.PT_VAL)))).replace("{v}",eur(Math.min(cu.pts*AZ.PT_VAL,c.goods-c.cd)))}</span></label>`:""}
+<div class="tot"><div class="r"><span>${t("subtotal")}</span><span>${eur(c.gross)}</span></div>${c.ld?`<div class="r"><span>${t("discount")}</span><span>−${eur(c.ld)}</span></div>`:""}${c.cd?`<div class="r"><span>${t("discount")} · ${h(c.C.code)}</span><span>−${eur(c.cd)}</span></div>`:""}${c.pv?`<div class="r"><span>${t("points_d")} · ${num(c.pu)}</span><span>−${eur(c.pv)}</span></div>`:""}${c.gv?`<div class="r"><span>${t("gift_d")} · ${h(c.G.code)}</span><span>−${eur(c.gv)}</span></div>`:""}${c.dep?`<div class="r"><span>${t("deposit")}</span><span>−${eur(c.dep)}</span></div>`:""}
+<div class="r big"><span>${t("total")}</span><span>${eur(c.total)}</span></div><div class="r small muted"><span>≈ ${huf(c.total)}</span><span>${t("vat")}</span></div></div>
+<div class="acts"><button class="btn c" data-a="pay" ${c.bad?"disabled":""}>${t("pay")}</button><button class="btn g" data-a="hold" ${c.bad||cart.hold||c.giftsSold?"disabled":""}>${t("hold")}</button><button class="btn g" data-a="clear">${t("clear")}</button></div>`:""}`;
+sugRender()}
+function sugRender(){const el=$("#sug");if(!el)return;const q=cq.trim().toLowerCase();if(!q){el.innerHTML="";return}
+const R=S.pos.customers.filter(c=>[c.name,c.phone,c.email].join(" ").toLowerCase().includes(q)||digits(c.phone).includes(digits(q))&&digits(q).length>2).slice(0,6);
+el.innerHTML=R.length?`<div class="sug">${R.map(c=>`<button data-cust="${h(c.id)}"><b>${h(c.name)}</b> <span class="small muted">${h(c.phone)} · ${num(c.pts)} ${t("pts")}</span></button>`).join("")}</div>`:""}
+
+function payModal(){const c=calc();if(!c.L.length||c.bad)return;
+modal(`<h2>${t("pay")}</h2><p class="muted" style="margin:0">${t("due")}</p><div class="due">${eur(c.total)} <span class="small muted">≈ ${huf(c.total)}</span></div>
+<div class="pms" style="margin-top:14px">${PMS.map(m=>`<button data-pm="${m}" class="${payPm===m?"on":""}">${t("pm_"+m)}</button>`).join("")}</div><div id="cashbox"></div>
+<div class="mact"><button class="btn g" data-a="close">${t("cancel")}</button><button class="btn c" data-a="confirm" id="cfm">${t("confirm")}</button></div>`);cashBox()}
+function cashBox(){const el=$("#cashbox");if(!el)return;const c=calc();if(payPm!=="cash"){el.innerHTML="";$("#cfm").disabled=false;return}
+const due=cashCur==="EUR"?c.total:hufv(c.total);
+const q=cashCur==="EUR"?[due,Math.ceil(due/10)*10,Math.ceil(due/50)*50,Math.ceil(due/100)*100]:[due,Math.ceil(due/1000)*1000,Math.ceil(due/5000)*5000,Math.ceil(due/20000)*20000];
+el.innerHTML=`<div class="row2" style="margin-top:14px"><div><label class="l" for="cin">${t("cash_in")}</label><input id="cin" type="number" min="0" inputmode="decimal"></div><div style="flex:0 0 auto"><label class="l">&nbsp;</label><div class="chips"><button class="chip${cashCur==="EUR"?" on":""}" data-cur="EUR">EUR</button><button class="chip${cashCur==="HUF"?" on":""}" data-cur="HUF">HUF</button></div></div></div>
+<div class="quick">${[...new Set(q)].map((v,i)=>`<button data-cash="${v}">${i?(cashCur==="EUR"?eur(v):num(v)+" Ft"):t("exact")}</button>`).join("")}</div><p style="margin:12px 0 0">${t("change")}: <span class="chg" id="chg">—</span></p>`;chg()}
+function chg(){const c=calc(),i=$("#cin");if(!i)return;const due=cashCur==="EUR"?c.total:hufv(c.total),v=parseFloat(i.value);const ok=!isNaN(v)&&v>=due;$("#cfm").disabled=!ok;$("#chg").textContent=isNaN(v)?"—":ok?(cashCur==="EUR"?eur(Math.round((v-due)*100)/100):num(Math.round(v-due))+" Ft"):"—"}
+function gcode(){const A="ABCDEFGHJKLMNPQRSTUVWXYZ23456789",r=n=>Array.from({length:n},()=>A[Math.floor(Math.random()*A.length)]).join("");return "GC-"+r(4)+"-"+r(4)}
+function finalize(){const c=calc();if(c.bad||!c.L.length)return;const cin=$("#cin")?parseFloat($("#cin").value):null;
+const items=c.L.filter(l=>!l.gift).map(l=>({id:l.p.id,sku:l.p.sku,cat:l.p.cat,owner:l.p.owner,name:l.p.name,price:l.price,cost:l.p.cost,qty:l.qty,disc:l.d,unique:l.p.unique}));
+const gifts=c.L.filter(l=>l.gift).map(l=>({code:gcode(),amt:l.amt,to:l.to||""}));
+const earned=c.cu?Math.floor(c.rev*AZ.PT_EARN):0;
+const sale={no:"S-"+(S.pos.saleSeq++),date:Date.now(),chan:"pos",staff:me.name,loc:S.pos.loc,items,gifts,sub:c.gross,disc:c.ld+c.cd,code:c.C?c.C.code:"",pts:c.pu,ptsVal:c.pv,gift:c.gv,giftCode:c.G?c.G.code:"",deposit:c.dep,hold:cart.hold,total:c.total,rev:c.rev,pm:payPm,cash:payPm==="cash"&&cin?{in:cin,cur:cashCur}:null,cust:c.cu?c.cu.id:null,earned};
+cart.lines.forEach(l=>{if(l.id!=="gift"&&!l.held){const p=prod(l.id);if(p)p.stock=Math.max(0,p.stock-l.qty)}});
+if(c.C)c.C.c.uses++;
+if(c.cu){c.cu.pts=c.cu.pts-c.pu+earned}
+if(c.G)c.G.bal=Math.round((c.G.bal-c.gv)*100)/100;
+gifts.forEach(g=>S.pos.gifts.unshift({code:g.code,init:g.amt,bal:g.amt,date:sale.date,cust:sale.cust,to:g.to}));
+if(cart.hold){const ho=S.pos.holds.find(x=>x.no===cart.hold);if(ho){ho.status="done";ho.sale=sale.no}}
+S.pos.sales.unshift(sale);save();lastSale=sale.no;cart=newCart();cq="";if(view==="sell")vSell();nav();receiptModal(sale)}
+function receiptModal(s){const cu=s.cust?custBy(s.cust):null;const uniq=s.items.filter(i=>i.unique||i.cat==="rugs"||i.cat==="kilims");
+modal(`<h2>${t("paid_t")}</h2><div class="card"><div style="display:flex;justify-content:space-between"><b>${h(s.no)}</b><span class="muted small">${dt(s.date)}</span></div>${s.items.map(i=>`<div style="display:flex;justify-content:space-between;gap:10px;margin-top:6px"><span>${h(tx(i.name))}${i.qty>1?" × "+num(i.qty):""}</span><span>${eur(i.price*i.qty-(i.disc||0))}</span></div>`).join("")}${s.gifts.map(g=>`<div style="display:flex;justify-content:space-between;margin-top:6px"><span>${t("gift_line")} ${h(g.code)}</span><span>${eur(g.amt)}</span></div>`).join("")}
+<div style="display:flex;justify-content:space-between;margin-top:10px;font-size:20px;font-weight:600"><span>${t("total")}</span><span>${eur(s.total)}</span></div><div class="small muted">${t("pm_"+s.pm)}${s.cash?" · "+t("cash_in")+": "+(s.cash.cur==="EUR"?eur(s.cash.in):num(s.cash.in)+" Ft"):""}</div>${cu&&s.earned?`<p class="small" style="color:var(--turq);margin:8px 0 0">${h(t("earned").replace("{n}",num(s.earned)).replace("{c}",cu.name))}</p>`:""}</div>
+<div class="mact" style="justify-content:flex-start"><button class="btn g" data-prc="${h(s.no)}">${t("receipt")}</button>${uniq.map(i=>`<button class="btn g" data-cert="${h(s.no)}|${h(i.id)}">${t("cert")}${uniq.length>1?" · "+h(i.sku):""}</button>`).join("")}${s.gifts.map(g=>`<button class="btn g" data-gprint="${h(g.code)}">${t("gift_line")} ${t("g_print")}</button>`).join("")}${cu&&cu.phone?`<a class="btn g" target="_blank" rel="noopener" href="${h(wa(cu.phone,rcptText(s)))}">${t("wa_rcpt")}</a>`:""}</div>
+<div class="mact"><button class="btn c" data-a="newsale">${t("new_sale")}</button></div>`)}
+function rcptText(s){return `azartz · ${s.no}\n${s.items.map(i=>`${tx(i.name)} × ${i.qty}  ${eur(i.price*i.qty-(i.disc||0))}`).join("\n")}\n${t("total")}: ${eur(s.total)}\n${t("rc_thanks")}`}
+
+function holdModal(){const c=calc();if(!cart.cust){toast(t("need_cust"));$("#cfind")&&$("#cfind").focus();return}
+modal(`<h2>${t("hold_t")}</h2><form id="hf" class="fg"><div class="f"><label class="l">${t("h_type")}</label><select id="h_type"><option value="reserve">${t("h_reserve")}</option><option value="approval">${t("h_approval")}</option></select></div>
+<div><label class="l" for="h_days">${t("h_days")}</label><input id="h_days" type="number" min="1" value="7"></div><div><label class="l" for="h_dep">${t("h_dep")}</label><input id="h_dep" type="number" min="0" value="${Math.round(c.goods*.2/10)*10}"></div>
+<div class="f"><label class="l" for="h_pm">${t("h_dep_pm")}</label><select id="h_pm">${PMS.map(m=>`<option value="${m}">${t("pm_"+m)}</option>`).join("")}</select></div><p class="f small muted" style="margin:0">${t("h_note")}</p>
+<div class="f mact"><button type="button" class="btn g" data-a="close">${t("cancel")}</button><button class="btn c">${t("h_save")}</button></div></form>`)}
+function saveHold(){const c=calc(),days=Math.max(1,parseInt($("#h_days").value)||7);
+const ho={no:"R-"+(S.pos.holdSeq++),date:Date.now(),type:$("#h_type").value,cust:cart.cust,staff:me.name,deposit:Math.max(0,+$("#h_dep").value||0),depPm:$("#h_pm").value,until:Date.now()+days*864e5,status:"open",lines:cart.lines.filter(l=>l.id!=="gift").map(l=>({id:l.id,qty:l.qty,disc:l.disc||0})),value:c.goods};
+ho.lines.forEach(l=>{const p=prod(l.id);if(p)p.stock=Math.max(0,p.stock-l.qty)});
+S.pos.holds.unshift(ho);save();cart=newCart();close();toast(t("saved")+" · "+ho.no);view="holds";render()}
+
+/* ---------- online orders ---------- */
+function vOnline(){S.pos.seen=[...new Set(S.pos.seen.concat(S.orders.map(o=>o.no)))];save();nav();
+const O=S.orders.filter(o=>ofil==="all"||!["done","cancelled"].includes(o.status));
+$("#main").innerHTML=`<div class="h1"><h1>${t("n_online")}</h1><div class="chips">${["open","all"].map(k=>`<button class="chip${ofil===k?" on":""}" data-of="${k}">${t(k==="open"?"o_open":"o_all")}</button>`).join("")}</div></div><p class="muted small">${t("o_note")}</p>
+<div class="oc">${O.length?O.map(o=>{const pick=o.zone==="pickup";const acts=[];
+if(o.status==="awaiting")acts.push(`<button class="btn c s" data-os="paid|${h(o.no)}">${t("o_paid_btn")}</button>`);
+if(o.status==="paid")acts.push(pick?`<button class="btn c s" data-os="ready|${h(o.no)}">${t("o_ready_btn")}</button>`:`<input placeholder="${h(t("o_track"))}" id="tr_${h(o.no)}" style="max-width:200px;min-height:36px"><button class="btn c s" data-os="shipped|${h(o.no)}">${t("o_ship_btn")}</button>`);
+if(o.status==="ready"||o.status==="shipped")acts.push(`<button class="btn c s" data-os="done|${h(o.no)}">${t("o_done_btn")}</button>`);
+acts.push(`<button class="btn g s" data-slip="${h(o.no)}">${t("o_slip")}</button>`);
+if(!["done","cancelled"].includes(o.status))acts.push(`<button class="btn r s" data-os="cancelled|${h(o.no)}">${t("o_cancel_btn")}</button>`);
+return `<div class="card"><div class="hd"><div><b>${h(o.no)}</b> <span class="muted small">${dt(o.date)}</span></div><span class="pill st-${h(o.status)}">${t("st_"+o.status)}</span></div>
+<div class="row2" style="align-items:flex-start"><div><b>${h(o.cust.name)}</b><div class="small muted">${h(o.cust.email)} · ${h(o.cust.phone)}</div><div class="small">${pick?t("pickup"):h([o.cust.addr,o.cust.zip,o.cust.city,o.cust.country].filter(Boolean).join(", "))}</div>${o.cust.note?`<div class="small muted">“${h(o.cust.note)}”</div>`:""}${o.track?`<div class="small">${t("o_track")}: ${h(o.track)}</div>`:""}</div>
+<div>${o.items.map(i=>`<div class="small" style="display:flex;justify-content:space-between;gap:8px"><span>${h(tx(i.name))} × ${num(i.qty)}</span><span>${eur(i.price*i.qty)}</span></div>`).join("")}<div style="display:flex;justify-content:space-between;font-weight:600;margin-top:4px"><span>${t("total")} · ${t("pm_"+(o.pm==="barion"||o.pm==="pickup"?"card":o.pm))}</span><span>${eur(o.total)}</span></div></div></div>
+<div class="row2" style="justify-content:flex-end;flex-wrap:wrap">${acts.join("")}</div></div>`}).join(""):`<p class="muted">${t("o_none")}</p>`}</div>`}
+function setOrder(st,no){const o=S.orders.find(x=>x.no===no);if(!o)return;
+if(st==="cancelled"&&o.status!=="cancelled"){o.items.forEach(i=>{const p=prod(i.id);if(p)p.stock+=i.qty})}
+if(st==="shipped"){const tr=$("#tr_"+CSS.escape(no));o.track=tr?tr.value.trim():""}
+o.status=st;save();syncOnline();toast(t("saved"));vOnline()}
+
+/* ---------- holds ---------- */
+function vHolds(){const H=S.pos.holds.filter(x=>x.status==="open");
+$("#main").innerHTML=`<div class="h1"><h1>${t("n_holds")}</h1></div><p class="muted small">${t("h_note")}</p><div class="oc">${H.length?H.map(x=>{const c=custBy(x.cust),od=Date.now()>x.until;return `<div class="card"><div class="hd"><div><b>${h(x.no)}</b> <span class="muted small">${dt(x.date)} · ${h(x.staff)}</span></div><span class="pill st-${od?"overdue":"open"}">${od?t("h_overdue"):t(x.type==="approval"?"h_approval":"h_reserve")}</span></div>
+<div class="row2" style="align-items:flex-start"><div><b>${h(c?c.name:"—")}</b><div class="small muted">${h(c?c.phone:"")}</div><div class="small">${t("h_until")} ${dd(x.until)}</div></div><div>${x.lines.map(l=>{const p=prod(l.id);return `<div class="small" style="display:flex;justify-content:space-between;gap:8px"><span>${p?h(tx(p.name)):"—"} × ${num(l.qty)}</span><span>${p?eur(p.price*l.qty):""}</span></div>`}).join("")}<div class="small" style="display:flex;justify-content:space-between"><span>${t("deposit")} · ${t("pm_"+x.depPm)}</span><span>${eur(x.deposit)}</span></div></div></div>
+<div class="row2" style="justify-content:flex-end">${c&&c.phone?`<a class="btn g s" target="_blank" rel="noopener" href="${h(wa(c.phone,"azartz · "+x.no))}">WhatsApp</a>`:""}<button class="btn r s" data-hc="${h(x.no)}">${t("h_cancel")}</button><button class="btn c s" data-hf="${h(x.no)}">${t("h_finish")}</button></div></div>`}).join(""):`<p class="muted">${t("h_none")}</p>`}</div>`}
+function finishHold(no){const x=S.pos.holds.find(y=>y.no===no);if(!x)return;cart=newCart();cart.cust=x.cust;cart.hold=x.no;cart.lines=x.lines.map(l=>({id:l.id,qty:l.qty,disc:l.disc,held:true}));view="sell";render()}
+function cancelHold(no){const x=S.pos.holds.find(y=>y.no===no);if(!x)return;x.lines.forEach(l=>{const p=prod(l.id);if(p)p.stock+=l.qty});x.status="cancelled";save();vHolds();nav()}
+
+/* ---------- inventory ---------- */
+function vInv(){const q=invF.q.trim().toLowerCase(),M=mgr();
+const P=S.products.filter(p=>(invF.loc==="all"||p.loc===invF.loc)&&(invF.cat==="all"||p.cat===invF.cat)&&(!q||[p.sku,p.name.en,p.name.hu,p.name.fa].join(" ").toLowerCase().includes(q)));
+const all=S.products;const k=[[num(all.reduce((a,p)=>a+p.stock,0)),t("inv_n")],[num(all.filter(p=>p.unique&&p.stock>0).length),t("inv_u")]].concat(M?[[eur(all.reduce((a,p)=>a+p.cost*p.stock,0)),t("inv_cost")],[eur(all.reduce((a,p)=>a+p.price*p.stock,0)),t("inv_retail")]]:[]);
+$("#main").innerHTML=`<div class="h1"><h1>${t("n_inv")}</h1>${M?`<button class="btn c" data-a="newp">${t("inv_add")}</button>`:""}</div><div class="kpis">${k.map(([a,b])=>`<div class="card kpi"><b>${a}</b><span>${b}</span></div>`).join("")}</div>
+<div class="row2" style="margin-bottom:12px"><input id="iq" placeholder="${h(t("search"))}" value="${h(invF.q)}"><select id="iloc"><option value="all">${t("loc")}: ${t("c_all")}</option>${AZ.LOCS.map(l=>`<option value="${l}"${invF.loc===l?" selected":""}>${t("loc_"+l)}</option>`).join("")}</select><select id="icat">${CATS.map(c=>`<option value="${c}"${invF.cat===c?" selected":""}>${t("c_"+c)}</option>`).join("")}</select></div>
+<div class="card scroll"><table><thead><tr><th></th><th>${t("name")}</th><th>${t("loc")}</th><th>${t("owner")}</th>${M?`<th>${t("cost")}</th>`:""}<th>${t("price")}</th>${M?`<th>${t("margin")}</th>`:""}<th>${t("stock")}</th><th>${t("online")}</th><th></th></tr></thead><tbody>${P.map(p=>`<tr><td><img src="${h(p.img)}" alt=""></td><td><b>${h(tx(p.name))}</b><div class="small muted">${h(p.sku)}${p.unique?" · "+t("unique"):""}</div></td>
+<td><select data-pf="loc" data-id="${h(p.id)}" aria-label="${t("loc")}">${AZ.LOCS.map(l=>`<option value="${l}"${p.loc===l?" selected":""}>${t("loc_"+l)}</option>`).join("")}</select></td><td><span class="pill">${t(p.owner)}</span></td>
+${M?`<td><input type="number" min="0" value="${h(p.cost)}" data-pf="cost" data-id="${h(p.id)}" aria-label="${t("cost")}"></td>`:""}<td>${M?`<input type="number" min="0" value="${h(p.price)}" data-pf="price" data-id="${h(p.id)}" aria-label="${t("price")}">`:eur(p.price)}</td>${M?`<td>${p.price?num(Math.round((p.price-p.cost)/p.price*100))+"%":"—"}</td>`:""}
+<td>${M?`<input type="number" min="0" value="${h(p.stock)}" data-pf="stock" data-id="${h(p.id)}" aria-label="${t("stock")}">`:num(p.stock)}</td><td><input type="checkbox" ${p.vis!==false?"checked":""} data-pv="${h(p.id)}" ${M?"":"disabled"} aria-label="${t("online")}"></td>
+<td style="white-space:nowrap"><button class="btn g s" data-lbl="${h(p.id)}">${t("label")}</button> ${M?`<button class="btn g s" data-ed="${h(p.id)}">${t("edit")}</button>`:""}</td></tr>`).join("")}</tbody></table></div><p class="small muted">${t("sample")}</p>`}
+function editor(id){const p=id?prod(id):{id:"",sku:"AZ-NEW-"+String(S.products.length+1).padStart(4,"0"),cat:"rugs",price:0,cost:0,stock:1,unique:true,owner:"own",loc:"warehouse",size:"",img:AZ.IMG+"rug.webp",name:{},desc:{},mat:{},orig:{},knots:"",age:"",tech:""};upImg=null;
+const l3=(k,lab,area)=>`<div class="f"><label class="l">${lab}</label><div class="l3">${["en","hu","fa"].map(l=>`<div><small>${l.toUpperCase()}</small>${area?`<textarea id="e_${k}_${l}" dir="${l==="fa"?"rtl":"ltr"}">${h((p[k]||{})[l]||"")}</textarea>`:`<input id="e_${k}_${l}" dir="${l==="fa"?"rtl":"ltr"}" value="${h((p[k]||{})[l]||"")}">`}</div>`).join("")}</div></div>`;
+const f=(k,lab,ty)=>`<div><label class="l" for="e_${k}">${lab}</label><input id="e_${k}" type="${ty||"text"}" value="${h(p[k]??"")}"></div>`;
+const sel=(k,lab,opts)=>`<div><label class="l" for="e_${k}">${lab}</label><select id="e_${k}">${opts.map(([v,n])=>`<option value="${v}"${p[k]===v?" selected":""}>${n}</option>`).join("")}</select></div>`;
+modal(`<h2>${id?t("edit"):t("inv_add")}</h2><form id="ef" data-id="${h(id||"")}" class="fg">${l3("name",t("name"))}${l3("desc",t("desc"),1)}${l3("mat",t("material"))}${l3("orig",t("origin"))}
+${f("sku",t("sku"))}${sel("cat",t("cat"),CATS.slice(1).map(c=>[c,t("c_"+c)]))}${f("price",t("price"),"number")}${f("cost",t("cost"),"number")}${f("stock",t("stock"),"number")}${f("size",t("size"))}
+${sel("owner",t("owner"),[["own",t("own")],["consign",t("consign")]])}${sel("loc",t("loc"),AZ.LOCS.map(l=>[l,t("loc_"+l)]))}${f("knots",t("knots"))}${f("age",t("age"))}
+<label class="chk f"><input type="checkbox" id="e_unique" ${p.unique?"checked":""}><span>${t("unique")}</span></label>
+<div class="f"><label class="l">${t("img")}</label><div style="display:flex;gap:12px;align-items:center;flex-wrap:wrap"><img class="prev" id="e_prev" src="${h(p.img)}" alt=""><div style="flex:1;display:grid;gap:6px;min-width:200px"><select id="e_img">${(p.img.startsWith("data:")?[`<option value="__up" selected>${t("upload")}</option>`]:[]).concat(AZ.LIB.map(n=>`<option value="${AZ.IMG}${n}.webp"${p.img===AZ.IMG+n+".webp"?" selected":""}>${n}</option>`)).join("")}</select><input id="e_file" type="file" accept="image/*" aria-label="${t("upload")}"></div></div></div>
+<div class="f mact">${id?`<button type="button" class="btn r" data-pdel="${h(id)}">${t("del")}</button>`:""}<button type="button" class="btn g" data-a="close">${t("cancel")}</button><button class="btn c">${t("save")}</button></div></form>`,1)}
+function saveEditor(fm){const id=fm.dataset.id,g=k=>($("#e_"+k).value||"").trim(),tri=k=>({en:g(k+"_en"),hu:g(k+"_hu"),fa:g(k+"_fa")});const name=tri("name");if(!name.en&&!name.hu&&!name.fa){$("#e_name_en").focus();return}
+let p=id?prod(id):null;if(!p){p={id:"p"+Date.now().toString(36),vis:true};S.products.unshift(p)}const sel=$("#e_img").value,img=upImg||(sel==="__up"?p.img:sel);
+Object.assign(p,{name,desc:tri("desc"),mat:tri("mat"),orig:tri("orig"),sku:g("sku")||p.sku,barcode:g("sku")||p.sku,cat:g("cat"),price:Math.max(0,+g("price")||0),cost:Math.max(0,+g("cost")||0),stock:Math.max(0,parseInt(g("stock"))||0),size:g("size"),owner:g("owner"),loc:g("loc"),knots:g("knots"),age:g("age"),unique:$("#e_unique").checked,img});
+if(p.imgs&&!p.imgs.includes(img))delete p.imgs;save();close();vInv();toast(t("saved"))}
+function readImg(file){const r=new FileReader();r.onload=()=>{const im=new Image();im.onload=()=>{const k=Math.min(1,800/Math.max(im.width,im.height)),c=document.createElement("canvas");c.width=Math.round(im.width*k);c.height=Math.round(im.height*k);c.getContext("2d").drawImage(im,0,0,c.width,c.height);upImg=c.toDataURL("image/jpeg",.8);$("#e_prev").src=upImg};im.src=r.result};r.readAsDataURL(file)}
+
+/* ---------- labels, certificates, receipts ---------- */
+function codes128(el,val){try{window.JsBarcode&&JsBarcode(el,val,{format:"CODE128",height:44,width:1.6,fontSize:13,margin:0})}catch(e){}}
+function qr(el,val,sz){try{if(window.qrcode){const q=qrcode(0,"M");q.addData(val);q.make();el.innerHTML=q.createSvgTag({cellSize:2,margin:0,scalable:true});const v=el.querySelector("svg");if(v){v.setAttribute("width",sz||96);v.setAttribute("height",sz||96)}}}catch(e){}}
+function labelHTML(p){return `<div class="lab"><div class="q" data-qr="${h(shopUrl(p.id))}" style="width:96px;height:96px"></div><div><div style="font:600 20px 'Cormorant Garamond',Georgia,serif">azartz</div><div style="font-weight:600">${h(p.name.en)}</div><div style="font-size:12px">${h(p.size)} · ${h(p.orig.en)}</div><svg class="bc" data-bc="${h(p.barcode||p.sku)}"></svg><div style="font-size:18px;font-weight:700">${new Intl.NumberFormat("hu-HU",{style:"currency",currency:"EUR",currencyDisplay:"narrowSymbol",maximumFractionDigits:0}).format(p.price)}</div></div></div>`}
+function hydrate(root){root.querySelectorAll("[data-bc]").forEach(e=>codes128(e,e.dataset.bc));root.querySelectorAll("[data-qr]").forEach(e=>qr(e,e.dataset.qr,+e.dataset.sz||96))}
+function labelModal(id){const p=prod(id);if(!p)return;modal(`<h2>${t("label")}</h2>${labelHTML(p)}<p class="small muted">QR → ${h(shopUrl(p.id))}</p><div class="mact"><button class="btn g" data-a="close">${t("cancel")}</button><button class="btn c" data-plbl="${h(p.id)}">${t("g_print")}</button></div>`);hydrate($("#mbox"))}
+function doPrint(html){const el=$("#print");el.innerHTML=html;hydrate(el);setTimeout(()=>{try{window.print()}catch(e){}},350)}
+const PS=`<style>#print{font:13px/1.45 Inter,Arial,sans-serif}#print h1{font:600 34px 'Cormorant Garamond',Georgia,serif;margin:0}#print .rc{max-width:76mm}#print .r{display:flex;justify-content:space-between;gap:8px}#print .ln{border-top:1px dashed #999;margin:8px 0}#print .cert{border:3px double #3a2519;padding:14mm;max-width:180mm;margin:auto}#print .cert img{width:60mm;height:75mm;object-fit:cover}#print table{border-collapse:collapse}#print td{padding:4px 10px 4px 0;vertical-align:top}</style>`;
+function receiptHTML(s){const cu=s.cust?custBy(s.cust):null;return PS+`<div class="rc" dir="${lng()==="fa"?"rtl":"ltr"}"><h1>azartz</h1><div>Orczy út 3-5, Budapest VIII · +36 30 073 3540</div><div class="ln"></div><div class="r"><b>${t("rc_t")} ${h(s.no)}</b><span>${dt(s.date)}</span></div><div>${t("staff_l")}: ${h(s.staff)} · ${t("loc_"+s.loc)}</div><div class="ln"></div>
+${s.items.map(i=>`<div class="r"><span>${h(tx(i.name))} × ${i.qty}<br><small>${h(i.sku)}</small></span><span>${eur(i.price*i.qty)}</span></div>${i.disc?`<div class="r"><small>${t("discount")}</small><small>−${eur(i.disc)}</small></div>`:""}`).join("")}${s.gifts.map(g=>`<div class="r"><span>${t("gift_line")} ${h(g.code)}</span><span>${eur(g.amt)}</span></div>`).join("")}<div class="ln"></div>
+${s.code?`<div class="r"><span>${t("discount")} ${h(s.code)}</span><span>−${eur(s.disc-s.items.reduce((a,i)=>a+(i.disc||0),0))}</span></div>`:""}${s.ptsVal?`<div class="r"><span>${t("points_d")} ${num(s.pts)}</span><span>−${eur(s.ptsVal)}</span></div>`:""}${s.gift?`<div class="r"><span>${t("gift_d")}</span><span>−${eur(s.gift)}</span></div>`:""}${s.deposit?`<div class="r"><span>${t("deposit")}</span><span>−${eur(s.deposit)}</span></div>`:""}
+<div class="r" style="font-size:18px;font-weight:700"><span>${t("total")}</span><span>${eur(s.total)}</span></div><div class="r"><span>≈</span><span>${huf(s.total)}</span></div><div>${t("pm_"+s.pm)} · ${t("vat")} 27%</div>${cu?`<div class="ln"></div><div>${h(cu.name)} · ${num(cu.pts)} ${t("pts")}</div>`:""}<div class="ln"></div><div>${t("rc_thanks")}</div></div>`}
+function certHTML(s,id){const i=s.items.find(x=>x.id===id),p=prod(id)||{},cu=s.cust?custBy(s.cust):null;
+return PS+`<div class="cert" dir="${lng()==="fa"?"rtl":"ltr"}"><div style="display:flex;justify-content:space-between;align-items:center"><h1>azartz</h1><span>${t("cert_no")} ${h(s.no)}-${h(i.sku)}</span></div><h2 style="font:600 28px 'Cormorant Garamond',Georgia,serif;margin:10px 0">${t("cert")}</h2><p>${t("cert_body")}</p>
+<div style="display:flex;gap:10mm;margin-top:8mm">${p.img?`<img src="${h(p.img)}" alt="">`:""}<table><tr><td>${t("name")}</td><td><b>${h(tx(i.name))}</b></td></tr><tr><td>${t("sku")}</td><td>${h(i.sku)}</td></tr><tr><td>${t("size")}</td><td>${h(p.size||"")}</td></tr><tr><td>${t("material")}</td><td>${h(tx(p.mat))}</td></tr><tr><td>${t("origin")}</td><td>${h(tx(p.orig))}</td></tr>${p.knots?`<tr><td>${t("knots")}</td><td>${h(p.knots)}</td></tr>`:""}${p.age?`<tr><td>${t("age")}</td><td>${h(p.age)}</td></tr>`:""}<tr><td>${t("tech")}</td><td>${t("tech_hand")}</td></tr><tr><td>${t("cert_date")}</td><td>${dd(s.date)}</td></tr><tr><td>${t("cert_buyer")}</td><td>${h(cu?cu.name:"")}</td></tr></table></div>
+<div style="display:flex;justify-content:space-between;align-items:flex-end;margin-top:14mm"><div><div style="border-top:1px solid #000;width:70mm;padding-top:4px">${t("cert_sig")}</div><div style="font-size:11px;margin-top:6px">azartz · Orczy út 3-5, Budapest</div></div><div data-qr="${h(shopUrl(id))}" data-sz="80"></div></div></div>`}
+function slipHTML(o){return PS+`<div style="max-width:180mm" dir="${lng()==="fa"?"rtl":"ltr"}"><h1>azartz</h1><h2 style="margin:6px 0">${t("slip_t")} ${h(o.no)}</h2><p>${dt(o.date)}</p><p><b>${t("ship_to")}</b><br>${h(o.cust.name)}<br>${h(o.cust.addr)}<br>${h(o.cust.zip)} ${h(o.cust.city)}<br>${h(o.cust.country)}<br>${h(o.cust.phone)}</p><table>${o.items.map(i=>`<tr><td>${h(i.sku||"")}</td><td>${h(tx(i.name))}</td><td>× ${i.qty}</td></tr>`).join("")}</table>${o.cust.note?`<p>“${h(o.cust.note)}”</p>`:""}</div>`}
+function giftHTML(g){return PS+`<div class="cert" style="max-width:120mm;text-align:center"><h1>azartz</h1><h2 style="font:600 26px 'Cormorant Garamond',Georgia,serif">${t("gift_line")}</h2><div style="font-size:40px;font-weight:700;margin:6mm 0">${eur(g.init)}</div><div>${h(g.to||"")}</div><div style="font-size:20px;letter-spacing:2px;margin:6mm 0"><b>${h(g.code)}</b></div><div style="display:flex;justify-content:center"><svg data-bc="${h(g.code)}"></svg></div><p style="font-size:11px">Orczy út 3-5, Budapest · azartz</p></div>`}
+
+/* ---------- customers ---------- */
+function custStats(c){const s=S.pos.sales.filter(x=>x.cust===c.id&&!x.refunded),o=S.orders.filter(x=>x.custId===c.id&&!["cancelled","pending"].includes(x.status));const all=s.map(x=>({date:x.date,no:x.no,total:x.total,chan:"pos",items:x.items})).concat(o.map(x=>({date:x.date,no:x.no,total:x.total,chan:"online",items:x.items}))).sort((a,b)=>b.date-a.date);return {all,spent:all.reduce((a,x)=>a+x.total,0),last:all[0]?all[0].date:null}}
+let custQ="";
+function vCust(){const q=custQ.trim().toLowerCase();const C=S.pos.customers.filter(c=>!q||[c.name,c.phone,c.email].join(" ").toLowerCase().includes(q)).map(c=>Object.assign({c},custStats(c))).sort((a,b)=>b.spent-a.spent);
+$("#main").innerHTML=`<div class="h1"><h1>${t("n_cust")}</h1><button class="btn c" data-a="newcust">${t("new_cust")}</button></div><input id="custq" placeholder="${h(t("find_cust"))}" value="${h(custQ)}" style="margin-bottom:12px;max-width:420px">
+<div class="card scroll"><table><thead><tr><th>${t("name")}</th><th>${t("phone")}</th><th>${t("pts")}</th><th>${t("spent")}</th><th>${t("visits")}</th><th>${t("last")}</th><th></th></tr></thead><tbody>${C.map(x=>`<tr><td><b>${h(x.c.name)}</b><div class="small muted">${h(x.c.email)}${x.c.web?" · web":""}</div></td><td>${h(x.c.phone)}</td><td>${num(x.c.pts)}</td><td>${eur(x.spent)}</td><td>${num(x.all.length)}</td><td>${x.last?dd(x.last):"—"}</td><td><button class="btn g s" data-cv="${h(x.c.id)}">${t("edit")}</button></td></tr>`).join("")}</tbody></table></div><p class="small muted">${t("sample")}</p>`}
+function custModal(id){const c=id?custBy(id):{id:"",name:"",phone:"",email:"",pts:0,note:"",optout:false};const st=id?custStats(c):{all:[]};
+modal(`<h2>${id?h(c.name):t("new_cust")}</h2><form id="cf" data-id="${h(id||"")}" class="fg"><div><label class="l" for="c_name">${t("name")} *</label><input id="c_name" value="${h(c.name)}"></div><div><label class="l" for="c_phone">${t("phone")}</label><input id="c_phone" type="tel" value="${h(c.phone)}"></div><div class="f"><label class="l" for="c_email">${t("email")}</label><input id="c_email" type="email" value="${h(c.email)}"></div><div class="f"><label class="l" for="c_note">${t("note")}</label><textarea id="c_note">${h(c.note)}</textarea></div><label class="chk f"><input type="checkbox" id="c_opt" ${c.optout?"checked":""}><span>${t("optout")}</span></label>
+${id?`<div class="f card"><div class="row2"><div><span class="small muted">${t("pts")}</span><div style="font-size:24px;font-weight:600">${num(c.pts)}</div></div><div style="flex:0 0 auto;display:flex;gap:6px"><button type="button" class="btn g s" data-pts="-10|${h(id)}">−10</button><button type="button" class="btn g s" data-pts="10|${h(id)}">+10</button></div></div><div class="small muted">${t("since")} ${dd(c.since)}</div></div>
+<div class="f"><b>${t("history")}</b>${st.all.length?st.all.slice(0,12).map(x=>`<div class="small" style="display:flex;justify-content:space-between;gap:8px;padding:4px 0;border-bottom:1px solid var(--line)"><span>${dd(x.date)} · ${h(x.no)} · ${t(x.chan==="pos"?"r_pos":"r_onl")}<br><span class="muted">${x.items.map(i=>h(tx(i.name))).join(", ")}</span></span><b>${eur(x.total)}</b></div>`).join(""):`<p class="muted small">—</p>`}</div>
+<div class="f row2"><button type="button" class="btn g s" data-mkcode="${h(id)}">${t("mk_code")}</button>${c.phone?`<a class="btn g s" target="_blank" rel="noopener" href="${h(wa(c.phone,"Hello "+c.name+", "))}">${t("wa_msg")}</a>`:""}<button type="button" class="btn g s" data-sellto="${h(id)}">${t("n_sell")} →</button></div>`:""}
+<div class="f mact"><button type="button" class="btn g" data-a="close">${t("cancel")}</button><button class="btn c">${t("save")}</button></div></form>`,1)}
+function saveCust(fm){const id=fm.dataset.id,n=$("#c_name").value.trim();if(!n){$("#c_name").focus();return}let c=id?custBy(id):null;if(!c){c={id:"c"+Date.now().toString(36),pts:0,since:Date.now()};S.pos.customers.push(c)}
+Object.assign(c,{name:n,phone:$("#c_phone").value.trim(),email:$("#c_email").value.trim(),note:$("#c_note").value.trim(),optout:$("#c_opt").checked});save();close();toast(t("saved"));if(fromSell){fromSell=false;cart.cust=c.id;cq="";renderCart()}else vCust()}
+let fromSell=false;
+
+/* ---------- codes and gift cards ---------- */
+function codeState(c){if(!c.active)return "off";if(c.until&&Date.now()>c.until)return "expired";if(c.max&&c.uses>=c.max)return "used_up";return "active"}
+function vCodes(){const M=mgr();
+$("#main").innerHTML=`<div class="h1"><h1>${t("n_codes")}</h1></div><div class="g2"><div class="card"><h3>${t("codes_t")}</h3><p class="small muted">${t("c_shared")}</p>
+${M?`<form id="codef" class="fg" style="margin-bottom:14px"><div><label class="l" for="k_code">Code</label><input id="k_code" style="text-transform:uppercase" placeholder="SUMMER10"></div><div><label class="l" for="k_type">${t("c_type")}</label><select id="k_type"><option value="pct">${t("pct")}</option><option value="eur">${t("eurv")}</option></select></div><div><label class="l" for="k_val">${t("c_val")}</label><input id="k_val" type="number" min="1" value="10"></div><div><label class="l" for="k_until">${t("c_until")}</label><input id="k_until" type="date"></div><div><label class="l" for="k_max">${t("c_max")}</label><input id="k_max" type="number" min="1" placeholder="∞"></div><div><label class="l" for="k_for">${t("c_for")}</label><select id="k_for"><option value="">${t("anyone")}</option>${S.pos.customers.map(c=>`<option value="${h(c.id)}">${h(c.name)}</option>`).join("")}</select></div><div class="f"><button class="btn c">${t("c_new")}</button></div></form>`:""}
+<div class="scroll"><table><thead><tr><th>Code</th><th>${t("c_val")}</th><th>${t("c_until")}</th><th>${t("c_uses")}</th><th></th></tr></thead><tbody>${S.pos.codes.map(c=>{const s=codeState(c),cu=c.cust?custBy(c.cust):null;return `<tr><td><b>${h(c.code)}</b>${cu?`<div class="small muted">${h(cu.name)}</div>`:""}</td><td>${c.type==="pct"?num(c.val)+"%":eur(c.val)}</td><td>${c.until?dd(c.until):"—"}</td><td>${num(c.uses)}${c.max?" / "+num(c.max):""}</td><td>${M?`<button class="btn g s" data-ktog="${h(c.code)}">`:""}<span class="pill st-${s==="active"?"open":"cancelled"}">${t(s)}</span>${M?"</button>":""}</td></tr>`}).join("")}</tbody></table></div></div>
+<div class="card"><h3>${t("gifts_t")}</h3><form id="giftf" class="fg" style="margin-bottom:14px"><div><label class="l" for="g_amt">${t("g_amt")}</label><input id="g_amt" type="number" min="10" step="10" value="100"></div><div><label class="l" for="g_to">${t("g_to")}</label><input id="g_to"></div><div class="f"><button class="btn c">${t("g_sell")} · ${t("g_add")}</button></div></form>
+<div class="scroll"><table><thead><tr><th>Code</th><th>${t("g_amt")}</th><th>${t("g_bal")}</th><th>${t("date")}</th><th></th></tr></thead><tbody>${S.pos.gifts.map(g=>`<tr><td><b>${h(g.code)}</b><div class="small muted">${h(g.to||"")}</div></td><td>${eur(g.init)}</td><td>${eur(g.bal)}</td><td>${dd(g.date)}</td><td><button class="btn g s" data-gprint="${h(g.code)}">${t("g_print")}</button></td></tr>`).join("")}</tbody></table></div></div></div>`}
+
+/* ---------- reports ---------- */
+function range(){const n=new Date(),s=new Date(n.getFullYear(),n.getMonth(),n.getDate());if(rp==="week"){const d=(s.getDay()+6)%7;s.setDate(s.getDate()-d)}if(rp==="month")s.setDate(1);if(rp==="year"){s.setMonth(0);s.setDate(1)}return [s.getTime(),Date.now()]}
+function rows(){const [a,b]=range();
+const P=S.pos.sales.filter(s=>!s.refunded&&s.date>=a&&s.date<=b).map(s=>({date:s.date,no:s.no,chan:"pos",rev:s.rev??s.total,pm:s.pm,items:s.items,disc:s.disc,staff:s.staff,s}));
+const O=S.orders.filter(o=>["paid","ready","shipped","done"].includes(o.status)&&o.date>=a&&o.date<=b).map(o=>({date:o.date,no:o.no,chan:"online",rev:o.sub-(o.disc||0),pm:"online",items:o.items,disc:o.disc||0}));
+return P.concat(O).sort((x,y)=>y.date-x.date)}
+function vRep(){if(!mgr()){view="sell";render();return}const R=rows(),[a,b]=range();
+const rev=R.reduce((s,r)=>s+r.rev,0),rpos=R.filter(r=>r.chan==="pos").reduce((s,r)=>s+r.rev,0),ronl=rev-rpos;
+const costs=R.reduce((s,r)=>s+r.items.reduce((q,i)=>q+(i.cost||0)*i.qty,0),0),gp=rev-costs;
+const cons=R.reduce((s,r)=>s+r.items.filter(i=>i.owner==="consign").reduce((q,i)=>q+(i.cost||0)*i.qty,0),0);
+const ex=S.pos.expenses.filter(e=>e.date>=a&&e.date<=b),exs=ex.reduce((s,e)=>s+e.amt,0);
+const k=[[eur(rev),t("r_rev")],[eur(rpos),t("r_pos")],[eur(ronl),t("r_onl")],[num(R.length),t("r_cnt")],[eur(R.length?Math.round(rev/R.length):0),t("r_avg")],[eur(gp),t("r_gp")],[eur(gp-exs),t("r_net")],[eur(cons),t("r_consign")]];
+/* buckets */
+let B=[];const n=new Date();
+if(rp==="today"){for(let hh=9;hh<=20;hh++)B.push({k:hh,l:String(hh),a:0,b:0})}
+else if(rp==="year"){for(let m=0;m<=n.getMonth();m++)B.push({k:m,l:new Date(2000,m,1).toLocaleDateString(LOC[lng()],{month:"short"}),a:0,b:0})}
+else{const s=new Date(a);while(s.getTime()<=b){B.push({k:s.toDateString(),l:String(s.getDate()),a:0,b:0});s.setDate(s.getDate()+1)}}
+R.forEach(r=>{const d=new Date(r.date),key=rp==="today"?d.getHours():rp==="year"?d.getMonth():d.toDateString();const x=B.find(y=>y.k===key);if(x)x[r.chan==="pos"?"a":"b"]+=r.rev});
+const mx=Math.max(1,...B.map(x=>x.a+x.b));
+const grp=(f)=>{const m={};R.forEach(r=>r.items.forEach(i=>{const k=f(i,r);m[k]=(m[k]||0)+i.price*i.qty}));return Object.entries(m).sort((x,y)=>y[1]-x[1])};
+const bycat=grp(i=>i.cat||"other"),bypm={};R.forEach(r=>bypm[r.pm]=(bypm[r.pm]||0)+r.rev);const pmE=Object.entries(bypm).sort((x,y)=>y[1]-x[1]);
+const top={};R.forEach(r=>r.items.forEach(i=>{const k=i.id;top[k]=top[k]||{n:i.name,q:0,v:0};top[k].q+=i.qty;top[k].v+=i.price*i.qty}));const topE=Object.values(top).sort((x,y)=>y.v-x.v).slice(0,6);
+const bars=(E,lab)=>{const m=Math.max(1,...E.map(e=>e[1]));return `<div class="bars">${E.map(([k,v])=>`<div class="bar"><span>${h(lab(k))}</span><span class="tr"><i class="b" style="width:${v/m*100}%"></i></span><b>${eur(v)}</b></div>`).join("")}</div>`};
+$("#main").innerHTML=`<div class="h1"><h1>${t("n_rep")}</h1><div class="chips">${["today","week","month","year"].map(p=>`<button class="chip${rp===p?" on":""}" data-rp="${p}">${t("p_"+p)}</button>`).join("")}</div></div>
+<div class="kpis">${k.map(([x,y])=>`<div class="card kpi"><b>${x}</b><span>${y}</span></div>`).join("")}</div>
+<div class="card" style="margin-bottom:16px"><h3 style="font-size:22px">${t("r_chart")}</h3><div class="cols">${B.map(x=>`<div title="${h(x.l)}: ${eur(x.a+x.b)}" style="height:${(x.a+x.b)/mx*100}%"><i class="a" style="flex:${x.a||0}"></i><i class="b" style="flex:${x.b||0}"></i></div>`).join("")}</div><div class="xl">${B.map((x,i)=>`<span>${B.length>16&&i%3?"":h(x.l)}</span>`).join("")}</div><div class="leg"><span><i style="background:var(--walnut)"></i>${t("r_pos")}</span><span><i style="background:var(--copper)"></i>${t("r_onl")}</span></div></div>
+<div class="g2"><div class="card"><h3>${t("r_bycat")}</h3>${bars(bycat,k=>t("c_"+k))}</div><div class="card"><h3>${t("r_bypm")}</h3>${bars(pmE,k=>t("pm_"+k))}</div></div>
+<div class="g2"><div class="card"><h3>${t("r_top")}</h3>${topE.map(x=>`<div style="display:flex;justify-content:space-between;gap:8px;padding:5px 0;border-bottom:1px solid var(--line)"><span>${h(tx(x.n))} <span class="muted small">× ${num(x.q)}</span></span><b>${eur(x.v)}</b></div>`).join("")||"—"}</div>
+<div class="card"><h3>${t("r_exp")} · ${eur(exs)}</h3><form id="exf" class="row2" style="margin-bottom:10px"><select id="x_cat" aria-label="${t("cat")}">${ECATS.map(c=>`<option value="${c}">${t("ecat_"+c)}</option>`).join("")}</select><input id="x_amt" type="number" min="1" placeholder="${h(t("e_amt"))}" aria-label="${h(t("e_amt"))}"><input id="x_note" placeholder="${h(t("note"))}" aria-label="${h(t("note"))}"><button class="btn c s" style="flex:0 0 auto;min-height:44px">${t("e_add")}</button></form>${ex.map(e=>`<div class="small" style="display:flex;justify-content:space-between;gap:8px;padding:4px 0;border-bottom:1px solid var(--line)"><span>${dd(e.date)} · ${t("ecat_"+e.cat)} · ${h(e.note)}</span><b>${eur(e.amt)}</b></div>`).join("")}</div></div>
+<div class="card" style="margin-bottom:16px"><div class="h1" style="margin-bottom:6px"><h3 style="font-size:22px">${t("r_sales")}</h3><div class="row2" style="flex:0 1 auto">${["sales","orders","cust","inv"].map(k=>`<button class="btn g s" data-x="${k}">${t("export")} · ${t("x_"+k)}</button>`).join("")}</div></div>
+<div class="scroll"><table><thead><tr><th>#</th><th>${t("date")}</th><th>${t("channel")}</th><th>${t("items")}</th><th>${t("pay")}</th><th>${t("total")}</th><th></th></tr></thead><tbody>${R.slice(0,30).map(r=>`<tr><td><b>${h(r.no)}</b></td><td>${dt(r.date)}</td><td><span class="pill ${r.chan==="pos"?"":"st-shipped"}">${t(r.chan==="pos"?"r_pos":"r_onl")}</span></td><td class="small">${r.items.map(i=>h(tx(i.name))).join(", ")}</td><td>${t("pm_"+r.pm)}</td><td>${eur(r.rev)}</td><td style="white-space:nowrap">${r.s?`<button class="btn g s" data-prc="${h(r.no)}">${t("reprint")}</button> <button class="btn r s" data-rf="${h(r.no)}">${t("refund")}</button>`:""}</td></tr>`).join("")}</tbody></table></div></div>
+<div class="row2" style="justify-content:space-between"><p class="small muted" style="margin:0">${t("sample")}</p><button class="btn r s" style="flex:0 0 auto" data-a="reset">${t("reset")}</button></div>`}
+function csv(name,rows){const esc=v=>{v=String(v??"");return /[",\n;]/.test(v)?'"'+v.replace(/"/g,'""')+'"':v};const body="\ufeff"+rows.map(r=>r.map(esc).join(",")).join("\n");const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([body],{type:"text/csv"}));a.download="azartz-"+name+"-"+new Date().toLocaleDateString("sv")+".csv";document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},500)}
+function exportX(k){
+if(k==="sales")csv("sales",[["no","date","staff","location","customer","items","subtotal","discount","total","payment"]].concat(S.pos.sales.map(s=>[s.no,new Date(s.date).toLocaleString("sv"),s.staff,s.loc,s.cust?(custBy(s.cust)||{}).name:"",s.items.map(i=>i.sku+" x"+i.qty).join(" | "),s.sub,s.disc,s.total,s.pm+(s.refunded?" (refunded)":"")])));
+if(k==="orders")csv("online-orders",[["no","date","status","customer","email","country","items","total","payment"]].concat(S.orders.map(o=>[o.no,new Date(o.date).toLocaleString("sv"),o.status,o.cust.name,o.cust.email,o.cust.country,o.items.map(i=>(i.sku||i.id)+" x"+i.qty).join(" | "),o.total,o.pm])));
+if(k==="cust")csv("customers",[["name","phone","email","points","no_marketing","note"]].concat(S.pos.customers.map(c=>[c.name,c.phone,c.email,c.pts,c.optout?"yes":"",c.note])));
+if(k==="inv")csv("inventory",[["sku","name_en","category","location","owner","cost_eur","price_eur","stock","online"]].concat(S.products.map(p=>[p.sku,p.name.en,p.cat,p.loc,p.owner,p.cost,p.price,p.stock,p.vis!==false?"yes":"no"])))}
+
+/* ---------- events ---------- */
+document.addEventListener("click",e=>{const el=e.target.closest("button,a[data-a]");if(!el)return;const d=el.dataset;
+if(d.st){pinSel=d.st;pin="";vLogin();return}
+if(d.pin!==undefined){if(d.pin==="⌫")pin=pin.slice(0,-1);else if(d.pin==="✓")return tryPin();else if(pin.length<4)pin+=d.pin;if(pin.length===4)return tryPin();vLogin();return}
+if(d.l){S.posLang=d.l;save();me?render():vLogin();return}
+if(d.v){view=d.v;render();return}
+if(d.c){F.cat=d.c;vSell();return}
+if(d.add){addLine(prod(d.add));return}
+if(d.q){const l=cart.lines[+d.i],p=prod(l.id);l.qty=Math.max(1,Math.min(p.stock,l.qty+(+d.q)));renderCart();return}
+if(d.rm!==undefined){cart.lines.splice(+d.rm,1);renderCart();return}
+if(d.cust){cart.cust=d.cust;cq="";cart.usePts=false;renderCart();return}
+if(d.pm){payPm=d.pm;$$(".pms button").forEach(b=>b.classList.toggle("on",b===el));cashBox();return}
+if(d.cur){cashCur=d.cur;cashBox();return}
+if(d.cash){$("#cin").value=d.cash;chg();return}
+if(d.prc){const s=S.pos.sales.find(x=>x.no===d.prc);if(s)doPrint(receiptHTML(s));return}
+if(d.cert){const [no,id]=d.cert.split("|"),s=S.pos.sales.find(x=>x.no===no);if(s)doPrint(certHTML(s,id));return}
+if(d.gprint){const g=S.pos.gifts.find(x=>x.code===d.gprint);if(g)doPrint(giftHTML(g));return}
+if(d.plbl){const p=prod(d.plbl);if(p)doPrint(PS+labelHTML(p));return}
+if(d.lbl){labelModal(d.lbl);return}
+if(d.ed){editor(d.ed);return}
+if(d.pdel){ask(t("del")+"?",()=>{S.products=S.products.filter(p=>p.id!==d.pdel);save();vInv()});return}
+if(d.os){const [st,no]=d.os.split("|");setOrder(st,no);return}
+if(d.of){ofil=d.of;vOnline();return}
+if(d.slip){const o=S.orders.find(x=>x.no===d.slip);if(o)doPrint(slipHTML(o));return}
+if(d.hf){finishHold(d.hf);return}
+if(d.hc){cancelHold(d.hc);return}
+if(d.cv){custModal(d.cv);return}
+if(d.pts){const [v,id]=d.pts.split("|"),c=custBy(id);if(c){c.pts=Math.max(0,c.pts+(+v));save();custModal(id)}return}
+if(d.mkcode){const c=custBy(d.mkcode);if(!c)return;const code=(c.name.split(" ")[0].normalize("NFD").replace(/[^A-Za-z]/g,"").toUpperCase().slice(0,8)||"VIP")+"10";S.pos.codes.unshift({code,type:"pct",val:10,until:Date.now()+30*864e5,uses:0,max:1,cust:c.id,active:true});save();toast(code+" ✓");return}
+if(d.sellto){cart.cust=d.sellto;close();view="sell";render();return}
+if(d.ktog){const c=S.pos.codes.find(x=>x.code===d.ktog);if(c){c.active=!c.active;save();vCodes()}return}
+if(d.rp){rp=d.rp;vRep();return}
+if(d.x){exportX(d.x);return}
+if(d.rf){ask(t("refund_q"),()=>{const s=S.pos.sales.find(x=>x.no===d.rf);if(!s||s.refunded)return;s.refunded=true;s.items.forEach(i=>{const p=prod(i.id);if(p)p.stock+=i.qty});const c=s.cust?custBy(s.cust):null;if(c)c.pts=Math.max(0,c.pts-(s.earned||0)+(s.pts||0));save();vRep()});return}
+const a=d.a;if(!a)return;
+if(a==="close")close();
+if(a==="askyes"){close();const f=askCb;askCb=null;f&&f()}
+if(a==="logout"){me=null;try{sessionStorage.removeItem("az-pos-me")}catch(e){}vLogin()}
+if(a==="uncust"){cart.cust=null;cart.usePts=false;renderCart()}
+if(a==="newcust"){fromSell=view==="sell";custModal(null)}
+if(a==="code"){const v=($("#code").value||"").trim().toUpperCase();if(!v){cart.code="";cart.gift="";renderCart();return}const g=S.pos.gifts.find(x=>x.code===v&&x.bal>0);if(g){cart.gift=v;cart.code="";toast(t("gift_ok"))}else{const r=AZ.codeCheck(S,v,calc().goods,cart.cust||null);if(r.ok){cart.code=v;cart.gift="";toast(t("code_ok"))}else{toast(t("code_bad"));return}}renderCart()}
+if(a==="pay")payModal();
+if(a==="confirm")finalize();
+if(a==="hold")holdModal();
+if(a==="clear"){if(cart.hold){cart=newCart()}else cart=newCart();cq="";renderCart()}
+if(a==="newsale"){close();view="sell";render()}
+if(a==="newp")editor(null);
+if(a==="reset")ask(t("reset_q"),()=>{const l=S.posLang;S=AZ.reset();S.posLang=l;save();cart=newCart();render()});
+});
+document.addEventListener("keydown",e=>{if(e.key==="Escape")close();
+if(e.target.id==="scan"&&e.key==="Enter"){e.preventDefault();const v=e.target.value.trim();if(!v)return;const V=v.toUpperCase();let p=S.products.find(x=>(x.barcode||"").toUpperCase()===V||(x.sku||"").toUpperCase()===V);
+if(!p){const m=S.products.filter(x=>[x.name.en,x.name.hu,x.name.fa].join(" ").toLowerCase().includes(v.toLowerCase()));if(m.length===1)p=m[0]}
+if(p){addLine(p);F.q="";vSell()}else toast(t("not_found"))}
+if(!me&&!$("#login").hidden&&/^[0-9]$/.test(e.key)){if(pin.length<4)pin+=e.key;if(pin.length===4)tryPin();else vLogin()}
+if(!me&&!$("#login").hidden&&e.key==="Backspace"){pin=pin.slice(0,-1);vLogin()}});
+document.addEventListener("input",e=>{const el=e.target,d=el.dataset;
+if(el.id==="scan"){F.q=el.value;const pos=el.selectionStart;clearTimeout(window._st);window._st=setTimeout(()=>{vSell();const s=$("#scan");if(s){s.focus();s.setSelectionRange(pos,pos)}},250);return}
+if(el.id==="cfind"){cq=el.value;sugRender();return}
+if(el.id==="cin"){chg();return}
+if(el.id==="custq"){custQ=el.value;clearTimeout(window._cq);window._cq=setTimeout(()=>{vCust();const s=$("#custq");s.focus();s.setSelectionRange(s.value.length,s.value.length)},250);return}
+if(el.id==="iq"){invF.q=el.value;clearTimeout(window._iq);window._iq=setTimeout(()=>{vInv();const s=$("#iq");s.focus();s.setSelectionRange(s.value.length,s.value.length)},250);return}});
+document.addEventListener("change",e=>{const el=e.target,d=el.dataset;
+if(d.disc!==undefined){cart.lines[+d.disc].disc=Math.max(0,Math.min(50,+el.value||0));renderCart();return}
+if(el.id==="usepts"){cart.usePts=el.checked;renderCart();return}
+if(el.id==="loc"){S.pos.loc=el.value;save();return}
+if(el.id==="iloc"){invF.loc=el.value;vInv();return}
+if(el.id==="icat"){invF.cat=el.value;vInv();return}
+if(d.pf){const p=prod(d.id);if(p){p[d.pf]=d.pf==="loc"?el.value:Math.max(0,d.pf==="stock"?parseInt(el.value)||0:+el.value||0);save();toast(t("saved"));if(d.pf!=="loc")vInv()}return}
+if(d.pv){const p=prod(d.pv);if(p){p.vis=el.checked;save();toast(t("saved"))}return}
+if(el.id==="e_img"&&el.value!=="__up"){upImg=null;$("#e_prev").src=el.value}
+if(el.id==="e_file"&&el.files[0])readImg(el.files[0])});
+document.addEventListener("submit",e=>{e.preventDefault();const f=e.target;
+if(f.id==="hf")saveHold();
+if(f.id==="ef")saveEditor(f);
+if(f.id==="cf")saveCust(f);
+if(f.id==="codef"){const code=$("#k_code").value.trim().toUpperCase().replace(/\s+/g,"");if(!code||S.pos.codes.some(c=>c.code===code)){$("#k_code").focus();return}const u=$("#k_until").value;S.pos.codes.unshift({code,type:$("#k_type").value,val:Math.max(1,+$("#k_val").value||1),until:u?new Date(u+"T23:59:59").getTime():null,uses:0,max:+$("#k_max").value||null,cust:$("#k_for").value||null,active:true});save();toast(code+" ✓");vCodes()}
+if(f.id==="giftf"){const amt=Math.max(10,+$("#g_amt").value||0);cart.lines.push({id:"gift",qty:1,amt,to:$("#g_to").value.trim()});view="sell";render()}
+if(f.id==="exf"){const amt=+$("#x_amt").value;if(!amt){$("#x_amt").focus();return}S.pos.expenses.unshift({id:"e"+Date.now(),date:Date.now(),cat:$("#x_cat").value,amt,note:$("#x_note").value.trim()});save();vRep()}});
+$("#modal").addEventListener("click",e=>{if(e.target.id==="modal")close()});
+/* live sync with the online shop and the hub */
+addEventListener("storage",e=>{if(e.key!==AZ.KEY)return;const before=unseen().length;S=AZ.load();syncOnline();if(!me)return;const after=unseen().length;
+if(after>before){beep();toast(t("o_alert")+" · "+(S.orders[0]?S.orders[0].no:""),true)}
+if($("#modal").classList.contains("on")){nav();return}
+if(view==="sell"){renderCart();const tl=$(".tiles");if(tl){const st=document.scrollingElement.scrollTop;vSell();document.scrollingElement.scrollTop=st}}else render()});
+setInterval(()=>{const c=$("#clock");if(c)c.textContent=new Date().toLocaleTimeString(LOC[lng()],{hour:"2-digit",minute:"2-digit"})},1000);
+function boot(){syncOnline();render();const c=$("#clock");if(c)c.textContent=new Date().toLocaleTimeString(LOC[lng()],{hour:"2-digit",minute:"2-digit"})}
+try{const id=sessionStorage.getItem("az-pos-me");me=STAFF.find(s=>s.id===id)||null}catch(e){}
+me?boot():vLogin();
+}
+</script>
+</body>
+</html>
