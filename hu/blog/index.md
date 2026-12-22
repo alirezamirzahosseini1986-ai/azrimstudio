@@ -8,6 +8,10 @@ description: "Gyakorlati tanácsok arculatról, grafikáról, weboldalról és k
 
 Gyakorlati tanácsok arculatról, grafikáról és közösségi médiáról kisvállalkozásoknak. Rendszeresen új cikkekkel.
 
+## Logótervezés kisvállalkozásoknak: 7 szabály, hogy a logó mindenhol működjön
+
+Hol jelenik meg, kicsiben is működik-e, egy színben, logócsalád, olvasható név, jó fájlok és tiszta jogok: 7 logószabály kisvállalkozásoknak.
+
 ## Instagram-profil helyi vállalkozásoknak: 7 javítás, amely ügyfelet hoz
 
 Kereshető név, világos bio, kapcsolatfelvételi gombok, egy fő link, jól olvasható profilkép, kitűzött posztok és a magasabb rács: 7 javítás.

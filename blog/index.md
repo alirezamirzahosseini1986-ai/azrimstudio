@@ -8,6 +8,10 @@ description: "Practical branding, graphic design, website and social media advic
 
 Practical branding, design and social media advice for small businesses, with new articles regularly.
 
+## Logo Design for Small Business: 7 Rules for a Logo That Works Everywhere
+
+Where it lives, how it looks small, one colour, a logo family, a readable name, the right files and clear rights: 7 logo rules for small businesses.
+
 ## Instagram Profile for Local Business: 7 Fixes That Bring Customers
 
 A searchable name, a clear bio, contact buttons, one main link, a readable photo, pinned posts and the taller grid: 7 Instagram profile fixes.

@@ -5,14 +5,14 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://azrimstudio.com/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://azrimstudio.com/"/>
     <xhtml:link rel="alternate" hreflang="hu" href="https://azrimstudio.com/hu/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://azrimstudio.com/"/>
   </url>
   <url>
     <loc>https://azrimstudio.com/hu/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://azrimstudio.com/"/>
     <xhtml:link rel="alternate" hreflang="hu" href="https://azrimstudio.com/hu/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://azrimstudio.com/"/>
@@ -131,17 +131,33 @@
   </url>
   <url>
     <loc>https://azrimstudio.com/blog/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://azrimstudio.com/blog/"/>
     <xhtml:link rel="alternate" hreflang="hu" href="https://azrimstudio.com/hu/blog/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://azrimstudio.com/blog/"/>
   </url>
   <url>
     <loc>https://azrimstudio.com/hu/blog/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://azrimstudio.com/blog/"/>
     <xhtml:link rel="alternate" hreflang="hu" href="https://azrimstudio.com/hu/blog/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://azrimstudio.com/blog/"/>
+  </url>
+  <url>
+    <loc>https://azrimstudio.com/blog/logo-design-rules-small-business/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <image:image><image:loc>https://azrimstudio.com/blog/logo-design-rules-small-business/cover.jpg</image:loc></image:image>
+    <xhtml:link rel="alternate" hreflang="en" href="https://azrimstudio.com/blog/logo-design-rules-small-business/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://azrimstudio.com/blog/logo-design-rules-small-business/hu/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://azrimstudio.com/blog/logo-design-rules-small-business/"/>
+  </url>
+  <url>
+    <loc>https://azrimstudio.com/blog/logo-design-rules-small-business/hu/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <image:image><image:loc>https://azrimstudio.com/blog/logo-design-rules-small-business/cover.jpg</image:loc></image:image>
+    <xhtml:link rel="alternate" hreflang="en" href="https://azrimstudio.com/blog/logo-design-rules-small-business/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://azrimstudio.com/blog/logo-design-rules-small-business/hu/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://azrimstudio.com/blog/logo-design-rules-small-business/"/>
   </url>
   <url>
     <loc>https://azrimstudio.com/blog/instagram-profile-local-business-fixes/</loc>
