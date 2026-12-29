@@ -82,10 +82,12 @@ Arculattervezés Budapesten
 
 Csomagolás- és címketervezés Budapesten
 
-Grafikus stúdió Budapesten – grafikai tervezés
+Grafikai tervezés Budapesten – grafikus stúdió
+
+Étlaptervezés és menütervezés Budapesten
 
 Közösségimédia-kezelés és tartalomtervezés Budapesten
 
-Weboldal-készítés kisvállalkozásoknak Budapesten
+Weboldal készítés Budapesten kisvállalkozásoknak
 
 Blog

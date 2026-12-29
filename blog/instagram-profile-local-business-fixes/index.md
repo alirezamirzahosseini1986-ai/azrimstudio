@@ -1,10 +1,10 @@
 ---
-title: "Instagram Profile for Local Business: 7 Fixes That Bring Customers"
+title: "Instagram Profile Tips for Local Businesses: 7 Quick Fixes"
 url: https://azrimstudio.com/blog/instagram-profile-local-business-fixes/
 language: en
 description: "A searchable name, a clear bio, contact buttons, one main link, a readable photo, pinned posts and the taller grid: 7 Instagram profile fixes."
 ---
-# Instagram Profile for Local Business: 7 Fixes That Bring Customers
+# Instagram Profile Tips for Local Businesses: 7 Quick Fixes
 
 When someone hears about your café, clinic or shop, there is a good chance they look you up on Instagram before they visit, call or book. They tap your name, land on your profile and decide in a few seconds whether you look open, trustworthy and close enough to visit. Your posts matter, but that first decision is made on the profile itself: the name, the bio, the buttons, the photo and the top row of the grid.
 
@@ -64,6 +64,6 @@ Send us a message — we’ll tell you what we notice first.
 
 Related services:
 
-Social Media Management in Budapest
+Social Media Marketing Agency in Budapest
 
 Graphic Design Studio in Budapest

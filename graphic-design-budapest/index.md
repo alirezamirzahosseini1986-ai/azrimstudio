@@ -29,6 +29,8 @@ If you need new pieces every month — seasonal menus, campaign posters, social 
 
 Our founder led graphic design and advertising for Avicenna International College, a school with students from more than 30 countries, including multi-country campaigns and exhibition booths, and has designed for retail, dental clinics, food brands and fashion. Read our practical guides on [menu design](https://azrimstudio.com/blog/restaurant-menu-design-tips/), [shop signs](https://azrimstudio.com/blog/shop-sign-design-rules/) and [business cards](https://azrimstudio.com/blog/business-card-design-rules/).
 
+For cafés and restaurants we also offer a dedicated [menu design service](https://azrimstudio.com/menu-design-budapest/) — printed, QR and delivery-app menus as one system.
+
 ## What affects the price
 
 Every project is quoted individually after a short call. The main factors are:
@@ -51,9 +53,9 @@ You receive a written quote with the scope, timeline and number of revision roun
 
 ## Useful reading
 
-- [Restaurant Menu Design: 7 Fixes That Help Guests Order](https://azrimstudio.com/blog/restaurant-menu-design-tips/)
-- [Business Card Design: 7 Rules for a Card People Keep](https://azrimstudio.com/blog/business-card-design-rules/)
-- [Shop Sign Design: 7 Rules for a Storefront People Notice](https://azrimstudio.com/blog/shop-sign-design-rules/)
+- [How to Improve Your Restaurant Menu: 7 Menu Design Tips](https://azrimstudio.com/blog/restaurant-menu-design-tips/)
+- [Business Card Design Rules: 7 Tips for a Card People Keep](https://azrimstudio.com/blog/business-card-design-rules/)
+- [Shop Sign Design Guidelines: 7 Rules for Signs People Notice](https://azrimstudio.com/blog/shop-sign-design-rules/)
 
 ## Questions
 
@@ -81,8 +83,10 @@ Logo Design in Budapest
 
 Packaging & Label Design in Budapest
 
-Social Media Management in Budapest
+Restaurant Menu Design in Budapest
 
-Website Design for Small Businesses in Budapest
+Social Media Marketing Agency in Budapest
+
+Website Designer in Budapest for Small Businesses
 
 Read the blog

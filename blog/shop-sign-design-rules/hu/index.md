@@ -64,6 +64,6 @@ Szeretnél egy külső szemet a márkádra?
 
 Kapcsolódó szolgáltatások:
 
-Grafikus stúdió Budapesten – grafikai tervezés
+Grafikai tervezés Budapesten – grafikus stúdió
 
 Arculattervezés Budapesten

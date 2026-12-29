@@ -1,10 +1,10 @@
 ---
-title: "Grafikus stúdió Budapesten – grafikai tervezés | Azrim Studio"
+title: "Grafikai tervezés Budapesten – grafikus stúdió | Azrim Studio"
 url: https://azrimstudio.com/hu/grafikai-tervezes-budapest/
 language: hu
-description: "Grafikai tervezés Budapesten: étlapok, szórólapok, plakátok, prospektusok, cégtáblák, névjegyek, közösségimédia-grafikák – nyomdakészen."
+description: "Grafikus Budapesten: grafikai tervezés étlaptól, szórólaptól és plakáttól cégtábláig, névjegyig és közösségimédia-grafikáig – nyomdakész fájlokkal."
 ---
-# Grafikus stúdió Budapesten – grafikai tervezés
+# Grafikai tervezés Budapesten – grafikus stúdió
 
 Minden, amit a vásárlóid a kezükbe vesznek, elolvasnak vagy görgetés közben látnak, grafikai tervezés. Mi gondoskodunk róla, hogy minden darab egyazon profi márka része legyen – és könnyen olvasható.
 
@@ -29,6 +29,8 @@ Ha havonta van szükséged új anyagokra – szezonális étlapokra, kampánypla
 
 Alapítónk vezette a grafikai tervezést és a reklámot az Avicenna International College-nál, ahol több mint 30 ország diákjai tanulnak – többországos kampányokkal és kiállítási standokkal együtt –, emellett dolgozott kiskereskedelmi cégeknek, fogászati rendelőknek, élelmiszer- és divatmárkáknak. Olvasd el gyakorlati útmutatóinkat az [étlaptervezésről](https://azrimstudio.com/blog/restaurant-menu-design-tips/hu/), a [cégtáblákról](https://azrimstudio.com/blog/shop-sign-design-rules/hu/) és a [névjegykártyákról](https://azrimstudio.com/blog/business-card-design-rules/hu/).
 
+Kávézóknak és éttermeknek külön [étlaptervezési szolgáltatást](https://azrimstudio.com/hu/menutervezes-budapest/) is kínálunk – nyomtatott, QR-kódos és házhozszállítós étlapot egy rendszerben.
+
 ## Mitől függ az ár?
 
 Minden projektre egy rövid egyeztetés után adunk egyedi árajánlatot. A legfontosabb tényezők:
@@ -51,7 +53,7 @@ A munka megkezdése előtt írásos ajánlatot kapsz a tartalommal, a határidő
 
 ## Hasznos olvasnivaló
 
-- [Étlaptervezés: 7 javítás, amitől a vendégek könnyebben rendelnek](https://azrimstudio.com/blog/restaurant-menu-design-tips/hu/)
+- [Étlap készítés és étlaptervezés: 7 tipp kávézóknak és éttermeknek](https://azrimstudio.com/blog/restaurant-menu-design-tips/hu/)
 - [Névjegykártya-tervezés: 7 szabály, hogy ne dobják ki](https://azrimstudio.com/blog/business-card-design-rules/hu/)
 - [Cégtáblatervezés: 7 szabály, hogy észrevegyék az üzletét](https://azrimstudio.com/blog/shop-sign-design-rules/hu/)
 
@@ -81,8 +83,10 @@ Logótervezés Budapesten
 
 Csomagolás- és címketervezés Budapesten
 
+Étlaptervezés és menütervezés Budapesten
+
 Közösségimédia-kezelés és tartalomtervezés Budapesten
 
-Weboldal-készítés kisvállalkozásoknak Budapesten
+Weboldal készítés Budapesten kisvállalkozásoknak
 
 Blog

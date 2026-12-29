@@ -1,10 +1,10 @@
 ---
-title: "Restaurant Menu Design: 7 Fixes That Help Guests Order"
+title: "How to Improve Your Restaurant Menu: 7 Menu Design Tips"
 url: https://azrimstudio.com/blog/restaurant-menu-design-tips/
 language: en
-description: "How guests really read menus, simpler prices, readable type, clear allergens and one consistent menu: 7 practical fixes for cafés and restaurants."
+description: "Menu design guidelines for cafés and restaurants: how guests read menus, simpler prices, readable type and clear allergens – 7 ways to improve your menu."
 ---
-# Restaurant Menu Design: 7 Fixes That Help Guests Order
+# How to Improve Your Restaurant Menu: 7 Menu Design Tips
 
 Your menu is the one piece of marketing every single guest reads. It is in their hands for several minutes, right at the moment they decide what to spend. Yet in many cafés and restaurants it is the most neglected design in the building: a Word document from opening day, prices crossed out with a pen, and dish names that only the kitchen understands.
 
@@ -66,6 +66,6 @@ Send us a message — we’ll tell you what we notice first.
 
 Related services:
 
-Graphic Design Studio in Budapest
+Restaurant Menu Design in Budapest
 
-Brand Identity Design in Budapest
+Graphic Design Studio in Budapest

@@ -1,10 +1,10 @@
 ---
-title: "Social Media Management in Budapest | Azrim Studio"
+title: "Social Media Marketing Agency in Budapest | Azrim Studio"
 url: https://azrimstudio.com/social-media-management-budapest/
 language: en
-description: "Social media management for small businesses in Budapest: content strategy, designed posts, Reels, stories and monthly reports."
+description: "Social media marketing agency in Budapest for small businesses: content strategy, designed posts, Reels, stories, Meta ads and a clear monthly report."
 ---
-# Social Media Management in Budapest
+# Social Media Marketing Agency in Budapest
 
 Posting every day is easy. Posting things people stop for, save and send to a friend is the work. We plan, design and publish social media that looks like a real brand — not like a template.
 
@@ -81,6 +81,8 @@ Packaging & Label Design in Budapest
 
 Graphic Design Studio in Budapest
 
-Website Design for Small Businesses in Budapest
+Restaurant Menu Design in Budapest
+
+Website Designer in Budapest for Small Businesses
 
 Read the blog

@@ -64,6 +64,6 @@ Send us a message — we’ll tell you what we notice first.
 
 Related services:
 
-Website Design for Small Businesses in Budapest
+Website Designer in Budapest for Small Businesses
 
 Brand Identity Design in Budapest

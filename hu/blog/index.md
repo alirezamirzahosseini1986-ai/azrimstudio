@@ -8,15 +8,15 @@ description: "Gyakorlati tanácsok arculatról, grafikáról, weboldalról és k
 
 Gyakorlati tanácsok arculatról, grafikáról és közösségi médiáról kisvállalkozásoknak. Rendszeresen új cikkekkel.
 
-## Arculati kézikönyv kisvállalkozásoknak: 7 dolog, ami nem hiányozhat az egyoldalas útmutatóból
+## Arculati kézikönyv kisvállalkozásoknak: 7 alapelem
 
 Logóváltozatok, színkódok, olvasható színpárok, két betűtípus, licencek, hangnem és fotóstílus: ezek kerüljenek az egyoldalas arculati kézikönyvbe.
 
-## Logótervezés kisvállalkozásoknak: 7 szabály, hogy a logó mindenhol működjön
+## Logótervezés kisvállalkozásoknak: 7 alapszabály
 
 Hol jelenik meg, kicsiben is működik-e, egy színben, logócsalád, olvasható név, jó fájlok és tiszta jogok: 7 logószabály kisvállalkozásoknak.
 
-## Instagram-profil helyi vállalkozásoknak: 7 javítás, amely ügyfelet hoz
+## Instagram-profil helyi vállalkozásoknak: 7 gyors javítás
 
 Kereshető név, világos bio, kapcsolatfelvételi gombok, egy fő link, jól olvasható profilkép, kitűzött posztok és a magasabb rács: 7 javítás.
 
@@ -28,9 +28,9 @@ Valódi telefonos teszt, világos első képernyő, egyérintéses kapcsolatfelv
 
 Betűméret, szószám, kontraszt, kirakat és kerületi szabályok: 7 gyakorlati tanács, hogy a cégtábláját az utca túloldaláról is elolvassák.
 
-## Étlaptervezés: 7 javítás, amitől a vendégek könnyebben rendelnek
+## Étlap készítés és étlaptervezés: 7 tipp kávézóknak és éttermeknek
 
-Hogyan olvassák valójában a vendégek az étlapot? Egyszerűbb árak, olvasható betűk, egyértelmű allergénjelölés: 7 tipp kávézóknak és éttermeknek.
+Étlap készítés lépésről lépésre: hogyan olvassák a vendégek az étlapot, egyszerűbb árak, olvasható betűk, allergénjelölés – 7 tipp kávézóknak, éttermeknek.
 
 ## Névjegykártya-tervezés: 7 szabály, hogy ne dobják ki
 

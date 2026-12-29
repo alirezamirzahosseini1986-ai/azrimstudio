@@ -1,10 +1,10 @@
 ---
-title: "Logótervezés kisvállalkozásoknak: 7 szabály, hogy a logó mindenhol működjön"
+title: "Logótervezés kisvállalkozásoknak: 7 alapszabály | Azrim Studio"
 url: https://azrimstudio.com/blog/logo-design-rules-small-business/hu/
 language: hu
 description: "Hol jelenik meg, kicsiben is működik-e, egy színben, logócsalád, olvasható név, jó fájlok és tiszta jogok: 7 logószabály kisvállalkozásoknak."
 ---
-# Logótervezés kisvállalkozásoknak: 7 szabály, hogy a logó mindenhol működjön
+# Logótervezés kisvállalkozásoknak: 7 alapszabály
 
 A logó az a dizájnelem, amely mindenhová elkíséri a vállalkozását: ott van a cégtáblán, az étlapon, a kávéspoháron, a kiszállításhoz használt zacskón, az Instagram-profilképen, a számlán és a böngészőfül apró ikonján. A legtöbb tulajdonos egy nagy laptopképernyőn dönti el, hogy tetszik-e neki a logó. Az ügyfelek viszont ritkán látják így: kicsiben, messziről, egy színben vagy kör alakúra vágva találkoznak vele.
 
@@ -68,4 +68,4 @@ Kapcsolódó szolgáltatások:
 
 Arculattervezés Budapesten
 
-Grafikus stúdió Budapesten – grafikai tervezés
+Grafikai tervezés Budapesten – grafikus stúdió

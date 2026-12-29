@@ -51,7 +51,7 @@ You receive a written quote with the scope, timeline and number of revision roun
 ## Useful reading
 
 - [5 Signs Your Brand Looks Cheap — and How to Fix Each One](https://azrimstudio.com/blog/5-signs-your-brand-looks-cheap/)
-- [Shop Sign Design: 7 Rules for a Storefront People Notice](https://azrimstudio.com/blog/shop-sign-design-rules/)
+- [Shop Sign Design Guidelines: 7 Rules for Signs People Notice](https://azrimstudio.com/blog/shop-sign-design-rules/)
 
 ## Questions
 
@@ -79,8 +79,10 @@ Logo Design in Budapest
 
 Graphic Design Studio in Budapest
 
-Social Media Management in Budapest
+Restaurant Menu Design in Budapest
 
-Website Design for Small Businesses in Budapest
+Social Media Marketing Agency in Budapest
+
+Website Designer in Budapest for Small Businesses
 
 Read the blog

@@ -66,6 +66,6 @@ Send us a message — we’ll tell you what we notice first.
 
 Related services:
 
-Website Design for Small Businesses in Budapest
+Website Designer in Budapest for Small Businesses
 
-Social Media Management in Budapest
+Social Media Marketing Agency in Budapest

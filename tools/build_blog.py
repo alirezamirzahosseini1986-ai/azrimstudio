@@ -95,12 +95,12 @@ def head(title, desc, url, lang, alternates, image, extra='', og_type='article',
 NAV_EN = '<header class="top"><a class="brand" href="/"><span class="mark"><span>A</span></span>AZRIM STUDIO</a>\n<nav class="nav"><a href="/#services">Services</a><a href="/work/">Work</a><a href="/about/">About</a><a href="/blog/">Blog</a><a href="/#contact">Contact</a></nav></header>'
 NAV_HU = '<header class="top"><a class="brand" href="/hu/"><span class="mark"><span>A</span></span>AZRIM STUDIO</a>\n<nav class="nav"><a href="/hu/#services">Szolgáltatások</a><a href="/hu/munkaink/">Munkáink</a><a href="/hu/rolunk/">Rólunk</a><a href="/hu/blog/">Blog</a><a href="/hu/#contact">Kapcsolat</a></nav></header>'
 FOOT_HU = ('<footer><div style="margin-bottom:10px"><a href="/hu/arculattervezes-budapest/">Arculattervezés</a> · <a href="/hu/logotervezes-budapest/">Logótervezés</a> · '
-           '<a href="/hu/csomagolastervezes-budapest/">Csomagolástervezés</a> · <a href="/hu/grafikai-tervezes-budapest/">Grafikai tervezés</a> · '
+           '<a href="/hu/csomagolastervezes-budapest/">Csomagolástervezés</a> · <a href="/hu/grafikai-tervezes-budapest/">Grafikai tervezés</a> · <a href="/hu/menutervezes-budapest/">Étlaptervezés</a> · '
            '<a href="/hu/kozossegi-media-kezeles-budapest/">Közösségimédia-kezelés</a> · <a href="/hu/weboldal-keszites-budapest/">Weboldal-készítés</a></div>'
            '<div style="margin-bottom:10px"><a href="/hu/munkaink/">Munkáink</a> · <a href="/hu/rolunk/">Rólunk</a> · <a href="/hu/blog/">Blog</a> · <a href="/">English</a></div>'
            '© 2026 Azrim Studio · Lechner Ödön fasor 1, 1095 Budapest · <a href="mailto:alireza@azrimstudio.com">alireza@azrimstudio.com</a> · <a href="https://wa.me/36705738870">+36 70 573 8870</a> · <a href="https://www.instagram.com/azrimstudio_bp">Instagram</a></footer>\n</body>\n</html>\n')
 FOOT = ('<footer><div style="margin-bottom:10px"><a href="/branding-budapest/">Brand identity</a> · <a href="/logo-design-budapest/">Logo design</a> · '
-        '<a href="/packaging-design-budapest/">Packaging design</a> · <a href="/graphic-design-budapest/">Graphic design</a> · '
+        '<a href="/packaging-design-budapest/">Packaging design</a> · <a href="/graphic-design-budapest/">Graphic design</a> · <a href="/menu-design-budapest/">Menu design</a> · '
         '<a href="/social-media-management-budapest/">Social media management</a> · <a href="/web-design-budapest/">Web design</a></div>'
         '<div style="margin-bottom:10px"><a href="/work/">Work</a> · <a href="/about/">About</a> · <a href="/blog/">Blog</a> · <a href="/hu/">Magyarul</a></div>'
         '© 2026 Azrim Studio · Lechner Ödön fasor 1, 1095 Budapest · <a href="mailto:alireza@azrimstudio.com">alireza@azrimstudio.com</a> · <a href="https://wa.me/36705738870">+36 70 573 8870</a> · <a href="https://www.instagram.com/azrimstudio_bp">Instagram</a></footer>\n</body>\n</html>\n')
@@ -152,7 +152,7 @@ def post_page(p, lang):
 
 SERVICE_FOR_CAT = {'brand strategy': ['branding', 'logo'], 'branding': ['branding', 'logo'], 'logo': ['logo', 'branding'],
                    'packaging': ['packaging', 'branding'], 'print design': ['graphic', 'branding'], 'graphic design': ['graphic', 'branding'],
-                   'signage': ['graphic', 'branding'], 'menu design': ['graphic', 'branding'], 'local seo': ['web', 'social'],
+                   'signage': ['graphic', 'branding'], 'menu design': ['menu', 'graphic'], 'local seo': ['web', 'social'],
                    'social media': ['social', 'graphic'], 'web design': ['web', 'branding']}
 
 

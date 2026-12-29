@@ -9,7 +9,8 @@ import glob, html, json, os, re, sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from build_blog import head, FOOT, FOOT_HU, SITE, ROOT  # noqa: E402
-import build_pages  # noqa: E402
+import build_pages
+import build_cases  # noqa: E402
 
 HOME_UPDATED = '2026-12-10'   # change when the homepage itself is edited
 ABOUT_UPDATED = '2026-12-10'
@@ -185,8 +186,17 @@ def work_page(lang):
     cards = []
     for fid, te, th, client, de, dh, tge, tgh in WORKS:
         client = client.split('|')[1 if hu and '|' in client else 0]
-        cards.append(f'<div class="work">{build_pages.img_tag(fid, (th if hu else te) + " – " + client)}<div><div class="tags">{html.escape(tgh if hu else tge)}</div>'
-                     f'<h2>{html.escape(th if hu else te)}</h2><p style="color:var(--tm)">{html.escape(client)}</p><p>{html.escape(dh if hu else de)}</p></div></div>')
+        case = build_cases.by_img().get(fid)
+        img = build_pages.img_tag(fid, (th if hu else te) + " – " + client)
+        title = html.escape(th if hu else te)
+        more = ''
+        if case:
+            cu = build_cases.path(case, lang)
+            img = f'<a href="{cu}">{img}</a>'
+            title = f'<a href="{cu}" style="text-decoration:none">{title}</a>'
+            more = f'<p><a href="{cu}">{"Esettanulmány →" if hu else "Read the case study →"}</a></p>'
+        cards.append(f'<div class="work">{img}<div><div class="tags">{html.escape(tgh if hu else tge)}</div>'
+                     f'<h2>{title}</h2><p style="color:var(--tm)">{html.escape(client)}</p><p>{html.escape(dh if hu else de)}</p>{more}</div></div>')
     cards.append(f'<div class="work"><a href="/work/prime-brief/"><img src="/work/prime-brief/img/cover.jpg" alt="The Budapest Prime Brief" width="1000" height="1414" loading="lazy"></a><div><div class="tags">{"Esettanulmány" if hu else "Case study"}</div>'
                  f'<h2><a href="/work/prime-brief/" style="text-decoration:none">{html.escape(w["case"])}</a></h2><p>{html.escape(w["case_text"])}</p></div></div>')
     ld = [{"@context": "https://schema.org", "@type": "CollectionPage", "url": url, "name": w['title'], "inLanguage": lang,
@@ -247,7 +257,7 @@ def patch_prime_brief():
 def urls():
     """(en_url, hu_url, lastmod) for the sitemap."""
     return [(SITE + ABOUT['en']['path'], SITE + ABOUT['hu']['path'], ABOUT_UPDATED),
-            (SITE + WORK['en']['path'], SITE + WORK['hu']['path'], WORK_UPDATED)]
+            (SITE + WORK['en']['path'], SITE + WORK['hu']['path'], WORK_UPDATED)] + build_cases.urls()
 
 
 def single_urls():
@@ -266,6 +276,7 @@ def main(posts=None):
         write(WORK[lang]['path'], work_page(lang))
     open(os.path.join(ROOT, '404.html'), 'w', encoding='utf-8').write(not_found())
     patch_prime_brief()
+    build_cases.main()
     print('built about, work, 404')
 
 
@@ -422,6 +433,7 @@ def build_llms(posts):
           f'- [Work / portfolio]({SITE}/work/index.md): selected branding, packaging, campaign and website projects.',
           f'- [Munkáink]({SITE}/hu/munkaink/index.md)',
           f'- [Case study: The Budapest Prime Brief]({SITE}/work/prime-brief/index.md)',
+         ] + [f'- [Case study: {c["en"]["title"]}]({SITE}{build_cases.path(c, "en")}index.md): {c["en"]["desc"]}' for c in build_cases.CASES] + [
           '', '## Blog (practical guides for small businesses)']
     for p in posts:
         L.append(f'- [{p["title_en"]}]({SITE}/blog/{p["slug"]}/index.md): {p["desc_en"]}')
