@@ -1,10 +1,10 @@
 ---
-title: "Arculati kézikönyv kisvállalkozásoknak: 7 dolog, ami nem hiányozhat az egyoldalas útmutatóból"
+title: "Arculati kézikönyv kisvállalkozásoknak: 7 alapelem | Azrim Studio"
 url: https://azrimstudio.com/blog/brand-style-guide-small-business/hu/
 language: hu
 description: "Logóváltozatok, színkódok, olvasható színpárok, két betűtípus, licencek, hangnem és fotóstílus: ezek kerüljenek az egyoldalas arculati kézikönyvbe."
 ---
-# Arculati kézikönyv kisvállalkozásoknak: 7 dolog, ami nem hiányozhat az egyoldalas útmutatóból
+# Arculati kézikönyv kisvállalkozásoknak: 7 alapelem
 
 Ha egy kisvállalkozásban három különböző emberre bízzák egy Instagram-poszt, egy árlista és egy kirakatplakát elkészítését, gyakran három különböző márka születik: kicsit más árnyalatú zöld, egy legördülő menüből kiválasztott új betűtípus és a helyhez igazítva megnyújtott logó. Senki sem csinálja szándékosan. Egyszerűen arról van szó, hogy a szabályok csak a tulajdonos fejében léteznek – vagy egy 40 oldalas, a tervezőtől kapott PDF-ben, amelyet soha senki nem nyit meg.
 

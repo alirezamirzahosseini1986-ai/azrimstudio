@@ -61,42 +61,56 @@
   </url>
   <url>
     <loc>https://azrimstudio.com/graphic-design-budapest/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://azrimstudio.com/graphic-design-budapest/"/>
     <xhtml:link rel="alternate" hreflang="hu" href="https://azrimstudio.com/hu/grafikai-tervezes-budapest/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://azrimstudio.com/graphic-design-budapest/"/>
   </url>
   <url>
     <loc>https://azrimstudio.com/hu/grafikai-tervezes-budapest/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://azrimstudio.com/graphic-design-budapest/"/>
     <xhtml:link rel="alternate" hreflang="hu" href="https://azrimstudio.com/hu/grafikai-tervezes-budapest/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://azrimstudio.com/graphic-design-budapest/"/>
   </url>
   <url>
+    <loc>https://azrimstudio.com/menu-design-budapest/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://azrimstudio.com/menu-design-budapest/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://azrimstudio.com/hu/menutervezes-budapest/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://azrimstudio.com/menu-design-budapest/"/>
+  </url>
+  <url>
+    <loc>https://azrimstudio.com/hu/menutervezes-budapest/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://azrimstudio.com/menu-design-budapest/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://azrimstudio.com/hu/menutervezes-budapest/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://azrimstudio.com/menu-design-budapest/"/>
+  </url>
+  <url>
     <loc>https://azrimstudio.com/social-media-management-budapest/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://azrimstudio.com/social-media-management-budapest/"/>
     <xhtml:link rel="alternate" hreflang="hu" href="https://azrimstudio.com/hu/kozossegi-media-kezeles-budapest/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://azrimstudio.com/social-media-management-budapest/"/>
   </url>
   <url>
     <loc>https://azrimstudio.com/hu/kozossegi-media-kezeles-budapest/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://azrimstudio.com/social-media-management-budapest/"/>
     <xhtml:link rel="alternate" hreflang="hu" href="https://azrimstudio.com/hu/kozossegi-media-kezeles-budapest/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://azrimstudio.com/social-media-management-budapest/"/>
   </url>
   <url>
     <loc>https://azrimstudio.com/web-design-budapest/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://azrimstudio.com/web-design-budapest/"/>
     <xhtml:link rel="alternate" hreflang="hu" href="https://azrimstudio.com/hu/weboldal-keszites-budapest/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://azrimstudio.com/web-design-budapest/"/>
   </url>
   <url>
     <loc>https://azrimstudio.com/hu/weboldal-keszites-budapest/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://azrimstudio.com/web-design-budapest/"/>
     <xhtml:link rel="alternate" hreflang="hu" href="https://azrimstudio.com/hu/weboldal-keszites-budapest/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://azrimstudio.com/web-design-budapest/"/>
@@ -128,6 +142,76 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://azrimstudio.com/work/"/>
     <xhtml:link rel="alternate" hreflang="hu" href="https://azrimstudio.com/hu/munkaink/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://azrimstudio.com/work/"/>
+  </url>
+  <url>
+    <loc>https://azrimstudio.com/work/organic-food-brand-eu-launch/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://azrimstudio.com/work/organic-food-brand-eu-launch/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://azrimstudio.com/hu/munkaink/organic-food-brand-eu-launch/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://azrimstudio.com/work/organic-food-brand-eu-launch/"/>
+  </url>
+  <url>
+    <loc>https://azrimstudio.com/hu/munkaink/organic-food-brand-eu-launch/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://azrimstudio.com/work/organic-food-brand-eu-launch/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://azrimstudio.com/hu/munkaink/organic-food-brand-eu-launch/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://azrimstudio.com/work/organic-food-brand-eu-launch/"/>
+  </url>
+  <url>
+    <loc>https://azrimstudio.com/work/luxury-fashion-brand-identity/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://azrimstudio.com/work/luxury-fashion-brand-identity/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://azrimstudio.com/hu/munkaink/luxury-fashion-brand-identity/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://azrimstudio.com/work/luxury-fashion-brand-identity/"/>
+  </url>
+  <url>
+    <loc>https://azrimstudio.com/hu/munkaink/luxury-fashion-brand-identity/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://azrimstudio.com/work/luxury-fashion-brand-identity/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://azrimstudio.com/hu/munkaink/luxury-fashion-brand-identity/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://azrimstudio.com/work/luxury-fashion-brand-identity/"/>
+  </url>
+  <url>
+    <loc>https://azrimstudio.com/work/international-college-campaigns/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://azrimstudio.com/work/international-college-campaigns/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://azrimstudio.com/hu/munkaink/international-college-campaigns/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://azrimstudio.com/work/international-college-campaigns/"/>
+  </url>
+  <url>
+    <loc>https://azrimstudio.com/hu/munkaink/international-college-campaigns/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://azrimstudio.com/work/international-college-campaigns/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://azrimstudio.com/hu/munkaink/international-college-campaigns/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://azrimstudio.com/work/international-college-campaigns/"/>
+  </url>
+  <url>
+    <loc>https://azrimstudio.com/work/aradi-market-marketing-web/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://azrimstudio.com/work/aradi-market-marketing-web/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://azrimstudio.com/hu/munkaink/aradi-market-marketing-web/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://azrimstudio.com/work/aradi-market-marketing-web/"/>
+  </url>
+  <url>
+    <loc>https://azrimstudio.com/hu/munkaink/aradi-market-marketing-web/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://azrimstudio.com/work/aradi-market-marketing-web/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://azrimstudio.com/hu/munkaink/aradi-market-marketing-web/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://azrimstudio.com/work/aradi-market-marketing-web/"/>
+  </url>
+  <url>
+    <loc>https://azrimstudio.com/work/dental-clinic-social-media/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://azrimstudio.com/work/dental-clinic-social-media/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://azrimstudio.com/hu/munkaink/dental-clinic-social-media/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://azrimstudio.com/work/dental-clinic-social-media/"/>
+  </url>
+  <url>
+    <loc>https://azrimstudio.com/hu/munkaink/dental-clinic-social-media/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://azrimstudio.com/work/dental-clinic-social-media/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://azrimstudio.com/hu/munkaink/dental-clinic-social-media/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://azrimstudio.com/work/dental-clinic-social-media/"/>
   </url>
   <url>
     <loc>https://azrimstudio.com/blog/</loc>

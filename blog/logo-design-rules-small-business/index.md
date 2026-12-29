@@ -1,10 +1,10 @@
 ---
-title: "Logo Design for Small Business: 7 Rules for a Logo That Works Everywhere"
+title: "Logo Design for Small Business: 7 Rules That Work Everywhere"
 url: https://azrimstudio.com/blog/logo-design-rules-small-business/
 language: en
 description: "Where it lives, how it looks small, one colour, a logo family, a readable name, the right files and clear rights: 7 logo rules for small businesses."
 ---
-# Logo Design for Small Business: 7 Rules for a Logo That Works Everywhere
+# Logo Design for Small Business: 7 Rules That Work Everywhere
 
 Your logo is the one piece of design that goes everywhere: on the shop sign, the menu, the coffee cup, the delivery bag, the Instagram profile photo, the invoice and the tiny icon in a browser tab. Most small businesses judge a logo by how it looks on a big laptop screen. Customers rarely see it that way. They see it small, at a distance, in one colour, or cropped into a circle.
 

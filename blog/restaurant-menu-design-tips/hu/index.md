@@ -1,10 +1,10 @@
 ---
-title: "Étlaptervezés: 7 javítás, amitől a vendégek könnyebben rendelnek"
+title: "Étlap készítés és étlaptervezés: 7 tipp kávézóknak és éttermeknek"
 url: https://azrimstudio.com/blog/restaurant-menu-design-tips/hu/
 language: hu
-description: "Hogyan olvassák valójában a vendégek az étlapot? Egyszerűbb árak, olvasható betűk, egyértelmű allergénjelölés: 7 tipp kávézóknak és éttermeknek."
+description: "Étlap készítés lépésről lépésre: hogyan olvassák a vendégek az étlapot, egyszerűbb árak, olvasható betűk, allergénjelölés – 7 tipp kávézóknak, éttermeknek."
 ---
-# Étlaptervezés: 7 javítás, amitől a vendégek könnyebben rendelnek
+# Étlap készítés és étlaptervezés: 7 tipp kávézóknak és éttermeknek
 
 Az étlap az egyetlen marketinganyag, amelyet minden vendég elolvas. Perceken át a kezében tartja, épp akkor, amikor eldönti, mennyit költ. Mégis sok kávézóban és étteremben ez a leginkább elhanyagolt arculati elem: egy nyitáskor összerakott Word-dokumentum, tollal áthúzott árak és olyan ételnevek, amelyeket csak a konyha ért.
 
@@ -66,6 +66,6 @@ Szeretnél egy külső szemet a márkádra?
 
 Kapcsolódó szolgáltatások:
 
-Grafikus stúdió Budapesten – grafikai tervezés
+Étlaptervezés és menütervezés Budapesten
 
-Arculattervezés Budapesten
+Grafikai tervezés Budapesten – grafikus stúdió

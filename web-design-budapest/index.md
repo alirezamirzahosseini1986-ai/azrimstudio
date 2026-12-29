@@ -1,10 +1,10 @@
 ---
-title: "Website Design for Small Businesses in Budapest | Azrim Studio"
+title: "Website Designer in Budapest for Small Businesses | Azrim Studio"
 url: https://azrimstudio.com/web-design-budapest/
 language: en
-description: "Fast, clear, multilingual websites for small businesses in Budapest: design, mobile-first build, basic SEO and Google Business Profile setup."
+description: "Website designer and developer in Budapest: fast, clear, multilingual websites for small businesses – design, mobile-first build, SEO and Google setup."
 ---
-# Website Design for Small Businesses in Budapest
+# Website Designer in Budapest for Small Businesses
 
 Your website has one job: help the right visitor understand what you do and take the next step — call, book, order or visit. We design sites that are fast on a phone, clear in the first five seconds and easy for you to keep up to date.
 
@@ -81,6 +81,8 @@ Packaging & Label Design in Budapest
 
 Graphic Design Studio in Budapest
 
-Social Media Management in Budapest
+Restaurant Menu Design in Budapest
+
+Social Media Marketing Agency in Budapest
 
 Read the blog

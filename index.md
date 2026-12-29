@@ -14,8 +14,9 @@ Brand identity, logo and packaging design, graphic design, social media manageme
 - [Logo Design in Budapest](https://azrimstudio.com/logo-design-budapest/): Custom logo design in Budapest for cafés, clinics, shops and start-ups: research, 2–3 concepts and a logo family that works from shop sign to Instagram.
 - [Packaging & Label Design in Budapest](https://azrimstudio.com/packaging-design-budapest/): Packaging and label design in Budapest for food, cosmetics and retail brands: shelf research, 3D mock-ups, a range system and print-ready files.
 - [Graphic Design Studio in Budapest](https://azrimstudio.com/graphic-design-budapest/): Graphic design in Budapest: menus, flyers, posters, brochures, signage, business cards, social media graphics and presentations — print-ready.
-- [Social Media Management in Budapest](https://azrimstudio.com/social-media-management-budapest/): Social media management for small businesses in Budapest: content strategy, designed posts, Reels, stories and monthly reports.
-- [Website Design for Small Businesses in Budapest](https://azrimstudio.com/web-design-budapest/): Fast, clear, multilingual websites for small businesses in Budapest: design, mobile-first build, basic SEO and Google Business Profile setup.
+- [Restaurant Menu Design in Budapest](https://azrimstudio.com/menu-design-budapest/): Menu design in Budapest for cafés and restaurants: clear structure, readable layout, allergens, printed and QR menus in Hungarian and English.
+- [Social Media Marketing Agency in Budapest](https://azrimstudio.com/social-media-management-budapest/): Social media marketing agency in Budapest for small businesses: content strategy, designed posts, Reels, stories, Meta ads and a clear monthly report.
+- [Website Designer in Budapest for Small Businesses](https://azrimstudio.com/web-design-budapest/): Website designer and developer in Budapest: fast, clear, multilingual websites for small businesses – design, mobile-first build, SEO and Google setup.
 
 ## More
 

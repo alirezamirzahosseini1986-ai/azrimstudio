@@ -13,9 +13,10 @@ Arculattervezés, logó- és csomagolástervezés, grafika, közösségimédia-k
 - [Arculattervezés Budapesten](https://azrimstudio.com/hu/arculattervezes-budapest/): Arculattervezés Budapesten kávézóknak, rendelőknek, üzleteknek és növekvő cégeknek: stratégia, logócsalád, színek, betűk és arculati kézikönyv.
 - [Logótervezés Budapesten](https://azrimstudio.com/hu/logotervezes-budapest/): Egyedi logótervezés Budapesten kávézóknak, rendelőknek, üzleteknek és induló cégeknek: kutatás, 2–3 koncepció, logócsalád és minden fájl.
 - [Csomagolás- és címketervezés Budapesten](https://azrimstudio.com/hu/csomagolastervezes-budapest/): Csomagolás- és címketervezés Budapesten élelmiszer-, kozmetikai és kereskedelmi márkáknak: polckutatás, 3D látványtervek, nyomdakész fájlok.
-- [Grafikus stúdió Budapesten – grafikai tervezés](https://azrimstudio.com/hu/grafikai-tervezes-budapest/): Grafikai tervezés Budapesten: étlapok, szórólapok, plakátok, prospektusok, cégtáblák, névjegyek, közösségimédia-grafikák – nyomdakészen.
+- [Grafikai tervezés Budapesten – grafikus stúdió](https://azrimstudio.com/hu/grafikai-tervezes-budapest/): Grafikus Budapesten: grafikai tervezés étlaptól, szórólaptól és plakáttól cégtábláig, névjegyig és közösségimédia-grafikáig – nyomdakész fájlokkal.
+- [Étlaptervezés és menütervezés Budapesten](https://azrimstudio.com/hu/menutervezes-budapest/): Étlaptervezés Budapesten kávézóknak és éttermeknek: átlátható szerkezet, olvasható design, allergénjelölés, nyomtatott és QR-étlap magyarul és angolul.
 - [Közösségimédia-kezelés és tartalomtervezés Budapesten](https://azrimstudio.com/hu/kozossegi-media-kezeles-budapest/): Közösségimédia-kezelés budapesti kisvállalkozásoknak: tartalomstratégia, megtervezett posztok, Reels, storyk és havi riport.
-- [Weboldal-készítés kisvállalkozásoknak Budapesten](https://azrimstudio.com/hu/weboldal-keszites-budapest/): Gyors, átlátható, többnyelvű weboldalak budapesti kisvállalkozásoknak: design, mobilra optimalizált fejlesztés, alap SEO és Google Cégprofil.
+- [Weboldal készítés Budapesten kisvállalkozásoknak](https://azrimstudio.com/hu/weboldal-keszites-budapest/): Weboldal készítés Budapesten: gyors, átlátható, többnyelvű weboldalak kisvállalkozásoknak – design, mobilra optimalizált fejlesztés, SEO, Google Cégprofil.
 
 ## Továbbiak
 

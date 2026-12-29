@@ -34,9 +34,10 @@ Minden projekten közvetlenül Alirezával dolgozol. Ha egy feladathoz több emb
 - [Arculattervezés Budapesten](https://azrimstudio.com/hu/arculattervezes-budapest/)
 - [Logótervezés Budapesten](https://azrimstudio.com/hu/logotervezes-budapest/)
 - [Csomagolás- és címketervezés Budapesten](https://azrimstudio.com/hu/csomagolastervezes-budapest/)
-- [Grafikus stúdió Budapesten – grafikai tervezés](https://azrimstudio.com/hu/grafikai-tervezes-budapest/)
+- [Grafikai tervezés Budapesten – grafikus stúdió](https://azrimstudio.com/hu/grafikai-tervezes-budapest/)
+- [Étlaptervezés és menütervezés Budapesten](https://azrimstudio.com/hu/menutervezes-budapest/)
 - [Közösségimédia-kezelés és tartalomtervezés Budapesten](https://azrimstudio.com/hu/kozossegi-media-kezeles-budapest/)
-- [Weboldal-készítés kisvállalkozásoknak Budapesten](https://azrimstudio.com/hu/weboldal-keszites-budapest/)
+- [Weboldal készítés Budapesten kisvállalkozásoknak](https://azrimstudio.com/hu/weboldal-keszites-budapest/)
 
 ## Nyelvek
 

@@ -1,10 +1,10 @@
 ---
-title: "Weboldal-készítés kisvállalkozásoknak Budapesten | Azrim Studio"
+title: "Weboldal készítés Budapesten kisvállalkozásoknak | Azrim Studio"
 url: https://azrimstudio.com/hu/weboldal-keszites-budapest/
 language: hu
-description: "Gyors, átlátható, többnyelvű weboldalak budapesti kisvállalkozásoknak: design, mobilra optimalizált fejlesztés, alap SEO és Google Cégprofil."
+description: "Weboldal készítés Budapesten: gyors, átlátható, többnyelvű weboldalak kisvállalkozásoknak – design, mobilra optimalizált fejlesztés, SEO, Google Cégprofil."
 ---
-# Weboldal-készítés kisvállalkozásoknak Budapesten
+# Weboldal készítés Budapesten kisvállalkozásoknak
 
 A weboldaladnak egyetlen feladata van: hogy a megfelelő látogató megértse, mivel foglalkozol, és megtegye a következő lépést – felhívjon, foglaljon, rendeljen vagy betérjen. Olyan oldalakat tervezünk, amelyek telefonon is gyorsak, az első öt másodpercben érthetők, és könnyen naprakészen tarthatók.
 
@@ -79,7 +79,9 @@ Logótervezés Budapesten
 
 Csomagolás- és címketervezés Budapesten
 
-Grafikus stúdió Budapesten – grafikai tervezés
+Grafikai tervezés Budapesten – grafikus stúdió
+
+Étlaptervezés és menütervezés Budapesten
 
 Közösségimédia-kezelés és tartalomtervezés Budapesten
 

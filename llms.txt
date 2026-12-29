@@ -9,16 +9,18 @@ Every page below links to a Markdown copy (index.md) with the same content as th
 - [Logo Design in Budapest](https://azrimstudio.com/logo-design-budapest/index.md): Custom logo design in Budapest for cafés, clinics, shops and start-ups: research, 2–3 concepts and a logo family that works from shop sign to Instagram.
 - [Packaging & Label Design in Budapest](https://azrimstudio.com/packaging-design-budapest/index.md): Packaging and label design in Budapest for food, cosmetics and retail brands: shelf research, 3D mock-ups, a range system and print-ready files.
 - [Graphic Design Studio in Budapest](https://azrimstudio.com/graphic-design-budapest/index.md): Graphic design in Budapest: menus, flyers, posters, brochures, signage, business cards, social media graphics and presentations — print-ready.
-- [Social Media Management in Budapest](https://azrimstudio.com/social-media-management-budapest/index.md): Social media management for small businesses in Budapest: content strategy, designed posts, Reels, stories and monthly reports.
-- [Website Design for Small Businesses in Budapest](https://azrimstudio.com/web-design-budapest/index.md): Fast, clear, multilingual websites for small businesses in Budapest: design, mobile-first build, basic SEO and Google Business Profile setup.
+- [Restaurant Menu Design in Budapest](https://azrimstudio.com/menu-design-budapest/index.md): Menu design in Budapest for cafés and restaurants: clear structure, readable layout, allergens, printed and QR menus in Hungarian and English.
+- [Social Media Marketing Agency in Budapest](https://azrimstudio.com/social-media-management-budapest/index.md): Social media marketing agency in Budapest for small businesses: content strategy, designed posts, Reels, stories, Meta ads and a clear monthly report.
+- [Website Designer in Budapest for Small Businesses](https://azrimstudio.com/web-design-budapest/index.md): Website designer and developer in Budapest: fast, clear, multilingual websites for small businesses – design, mobile-first build, SEO and Google setup.
 
 ## Szolgáltatások (magyarul)
 - [Arculattervezés Budapesten](https://azrimstudio.com/hu/arculattervezes-budapest/index.md): Arculattervezés Budapesten kávézóknak, rendelőknek, üzleteknek és növekvő cégeknek: stratégia, logócsalád, színek, betűk és arculati kézikönyv.
 - [Logótervezés Budapesten](https://azrimstudio.com/hu/logotervezes-budapest/index.md): Egyedi logótervezés Budapesten kávézóknak, rendelőknek, üzleteknek és induló cégeknek: kutatás, 2–3 koncepció, logócsalád és minden fájl.
 - [Csomagolás- és címketervezés Budapesten](https://azrimstudio.com/hu/csomagolastervezes-budapest/index.md): Csomagolás- és címketervezés Budapesten élelmiszer-, kozmetikai és kereskedelmi márkáknak: polckutatás, 3D látványtervek, nyomdakész fájlok.
-- [Grafikus stúdió Budapesten – grafikai tervezés](https://azrimstudio.com/hu/grafikai-tervezes-budapest/index.md): Grafikai tervezés Budapesten: étlapok, szórólapok, plakátok, prospektusok, cégtáblák, névjegyek, közösségimédia-grafikák – nyomdakészen.
+- [Grafikai tervezés Budapesten – grafikus stúdió](https://azrimstudio.com/hu/grafikai-tervezes-budapest/index.md): Grafikus Budapesten: grafikai tervezés étlaptól, szórólaptól és plakáttól cégtábláig, névjegyig és közösségimédia-grafikáig – nyomdakész fájlokkal.
+- [Étlaptervezés és menütervezés Budapesten](https://azrimstudio.com/hu/menutervezes-budapest/index.md): Étlaptervezés Budapesten kávézóknak és éttermeknek: átlátható szerkezet, olvasható design, allergénjelölés, nyomtatott és QR-étlap magyarul és angolul.
 - [Közösségimédia-kezelés és tartalomtervezés Budapesten](https://azrimstudio.com/hu/kozossegi-media-kezeles-budapest/index.md): Közösségimédia-kezelés budapesti kisvállalkozásoknak: tartalomstratégia, megtervezett posztok, Reels, storyk és havi riport.
-- [Weboldal-készítés kisvállalkozásoknak Budapesten](https://azrimstudio.com/hu/weboldal-keszites-budapest/index.md): Gyors, átlátható, többnyelvű weboldalak budapesti kisvállalkozásoknak: design, mobilra optimalizált fejlesztés, alap SEO és Google Cégprofil.
+- [Weboldal készítés Budapesten kisvállalkozásoknak](https://azrimstudio.com/hu/weboldal-keszites-budapest/index.md): Weboldal készítés Budapesten: gyors, átlátható, többnyelvű weboldalak kisvállalkozásoknak – design, mobilra optimalizált fejlesztés, SEO, Google Cégprofil.
 
 ## About and work
 - [About Azrim Studio and the founder](https://azrimstudio.com/about/index.md): background, awards and how the studio works.
@@ -26,25 +28,30 @@ Every page below links to a Markdown copy (index.md) with the same content as th
 - [Work / portfolio](https://azrimstudio.com/work/index.md): selected branding, packaging, campaign and website projects.
 - [Munkáink](https://azrimstudio.com/hu/munkaink/index.md)
 - [Case study: The Budapest Prime Brief](https://azrimstudio.com/work/prime-brief/index.md)
+- [Case study: Organic food brand for the EU market — New Way Group](https://azrimstudio.com/work/organic-food-brand-eu-launch/index.md): Case study: brand identity and packaging for a 17-product organic food range launched in France, Germany and Sweden, by Azrim Studio’s founder.
+- [Case study: Luxury fashion brand identity — Turanna Fashion](https://azrimstudio.com/work/luxury-fashion-brand-identity/index.md): Case study: a complete luxury identity built from scratch for Turanna Fashion — logo, packaging, tags, catalogues and campaigns, by Azrim Studio’s founder.
+- [Case study: College marketing campaigns — Avicenna International College](https://azrimstudio.com/work/international-college-campaigns/index.md): Case study: creative direction, brochures, exhibition booths and social media campaigns for a Budapest college with students from 30+ countries.
+- [Case study: Marketing, website and automation — Arádi Market, Budapest](https://azrimstudio.com/work/aradi-market-marketing-web/index.md): Case study: Azrim Studio runs marketing for Arádi Market in Budapest — a trilingual website with product search, social content, video ads and automation.
+- [Case study: Social media for a dental clinic — Violindent, Dunakeszi](https://azrimstudio.com/work/dental-clinic-social-media/index.md): Case study: ongoing Instagram and TikTok content for Dunakeszi Violin Fogászat — a template system, Hungarian captions and regular patient-friendly posts.
 
 ## Blog (practical guides for small businesses)
-- [Brand Style Guide for Small Businesses: 7 Things Your One-Page Guide Needs](https://azrimstudio.com/blog/brand-style-guide-small-business/index.md): Logo versions, colour codes, readable colour pairs, two fonts, font licences, voice and photo style: what a one-page brand style guide needs.
-- [Logo Design for Small Business: 7 Rules for a Logo That Works Everywhere](https://azrimstudio.com/blog/logo-design-rules-small-business/index.md): Where it lives, how it looks small, one colour, a logo family, a readable name, the right files and clear rights: 7 logo rules for small businesses.
-- [Instagram Profile for Local Business: 7 Fixes That Bring Customers](https://azrimstudio.com/blog/instagram-profile-local-business-fixes/index.md): A searchable name, a clear bio, contact buttons, one main link, a readable photo, pinned posts and the taller grid: 7 Instagram profile fixes.
+- [Brand Style Guide for Small Businesses: 7 Essentials](https://azrimstudio.com/blog/brand-style-guide-small-business/index.md): Logo versions, colour codes, readable colour pairs, two fonts, font licences, voice and photo style: what a one-page brand style guide needs.
+- [Logo Design for Small Business: 7 Rules That Work Everywhere](https://azrimstudio.com/blog/logo-design-rules-small-business/index.md): Where it lives, how it looks small, one colour, a logo family, a readable name, the right files and clear rights: 7 logo rules for small businesses.
+- [Instagram Profile Tips for Local Businesses: 7 Quick Fixes](https://azrimstudio.com/blog/instagram-profile-local-business-fixes/index.md): A searchable name, a clear bio, contact buttons, one main link, a readable photo, pinned posts and the taller grid: 7 Instagram profile fixes.
 - [Small Business Website: 7 Fixes for Customers on Their Phones](https://azrimstudio.com/blog/small-business-website-mobile-fixes/index.md): Test on a real phone, answer the big questions first, one-tap contact, fast loading, no jumping, readable text: 7 mobile website fixes.
-- [Shop Sign Design: 7 Rules for a Storefront People Notice](https://azrimstudio.com/blog/shop-sign-design-rules/index.md): Letter size, word count, contrast, shop windows and Budapest district rules: 7 practical fixes for a shop sign people can read from across the street.
-- [Restaurant Menu Design: 7 Fixes That Help Guests Order](https://azrimstudio.com/blog/restaurant-menu-design-tips/index.md): How guests really read menus, simpler prices, readable type, clear allergens and one consistent menu: 7 practical fixes for cafés and restaurants.
-- [Business Card Design: 7 Rules for a Card People Keep](https://azrimstudio.com/blog/business-card-design-rules/index.md): Size, bleed, hierarchy, readable text, print-ready files, a useful QR code and the right paper: 7 business card rules for small businesses.
+- [Shop Sign Design Guidelines: 7 Rules for Signs People Notice](https://azrimstudio.com/blog/shop-sign-design-rules/index.md): Shop sign design guidelines: letter size, word count, contrast, shop windows and Budapest district rules – 7 fixes for a storefront people notice.
+- [How to Improve Your Restaurant Menu: 7 Menu Design Tips](https://azrimstudio.com/blog/restaurant-menu-design-tips/index.md): Menu design guidelines for cafés and restaurants: how guests read menus, simpler prices, readable type and clear allergens – 7 ways to improve your menu.
+- [Business Card Design Rules: 7 Tips for a Card People Keep](https://azrimstudio.com/blog/business-card-design-rules/index.md): Business card design rules for small businesses: size, bleed, hierarchy, readable text, print-ready files, a useful QR code and the right paper.
 - [Google Business Profile: 7 Fixes Before the Christmas Rush](https://azrimstudio.com/blog/google-business-profile-checklist-before-christmas/index.md): Verify, use your real name, pick the right categories, set holiday hours, add photos, earn reviews: 7 Google Business Profile fixes for small businesses.
 - [5 Signs Your Brand Looks Cheap — and How to Fix Each One](https://azrimstudio.com/blog/5-signs-your-brand-looks-cheap/index.md): Too many fonts, random colours, a logo that vanishes when small, stock photos, inconsistency: five signs a small business looks cheap, and how to fix each.
 
 ## Blog magyarul
-- [Arculati kézikönyv kisvállalkozásoknak: 7 dolog, ami nem hiányozhat az egyoldalas útmutatóból](https://azrimstudio.com/blog/brand-style-guide-small-business/hu/index.md)
-- [Logótervezés kisvállalkozásoknak: 7 szabály, hogy a logó mindenhol működjön](https://azrimstudio.com/blog/logo-design-rules-small-business/hu/index.md)
-- [Instagram-profil helyi vállalkozásoknak: 7 javítás, amely ügyfelet hoz](https://azrimstudio.com/blog/instagram-profile-local-business-fixes/hu/index.md)
+- [Arculati kézikönyv kisvállalkozásoknak: 7 alapelem](https://azrimstudio.com/blog/brand-style-guide-small-business/hu/index.md)
+- [Logótervezés kisvállalkozásoknak: 7 alapszabály](https://azrimstudio.com/blog/logo-design-rules-small-business/hu/index.md)
+- [Instagram-profil helyi vállalkozásoknak: 7 gyors javítás](https://azrimstudio.com/blog/instagram-profile-local-business-fixes/hu/index.md)
 - [Kisvállalkozói weboldal: 7 javítás a mobilon érkező ügyfelekért](https://azrimstudio.com/blog/small-business-website-mobile-fixes/hu/index.md)
 - [Cégtáblatervezés: 7 szabály, hogy észrevegyék az üzletét](https://azrimstudio.com/blog/shop-sign-design-rules/hu/index.md)
-- [Étlaptervezés: 7 javítás, amitől a vendégek könnyebben rendelnek](https://azrimstudio.com/blog/restaurant-menu-design-tips/hu/index.md)
+- [Étlap készítés és étlaptervezés: 7 tipp kávézóknak és éttermeknek](https://azrimstudio.com/blog/restaurant-menu-design-tips/hu/index.md)
 - [Névjegykártya-tervezés: 7 szabály, hogy ne dobják ki](https://azrimstudio.com/blog/business-card-design-rules/hu/index.md)
 - [Google Cégprofil: 7 teendő a karácsonyi hajrá előtt](https://azrimstudio.com/blog/google-business-profile-checklist-before-christmas/hu/index.md)
 - [5 jel, hogy a márkád olcsónak tűnik – és hogyan javítsd](https://azrimstudio.com/blog/5-signs-your-brand-looks-cheap/hu/index.md)

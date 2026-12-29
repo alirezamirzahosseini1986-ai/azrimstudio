@@ -35,8 +35,9 @@ You work directly with Alireza on every project. When a project needs more hands
 - [Logo Design in Budapest](https://azrimstudio.com/logo-design-budapest/)
 - [Packaging & Label Design in Budapest](https://azrimstudio.com/packaging-design-budapest/)
 - [Graphic Design Studio in Budapest](https://azrimstudio.com/graphic-design-budapest/)
-- [Social Media Management in Budapest](https://azrimstudio.com/social-media-management-budapest/)
-- [Website Design for Small Businesses in Budapest](https://azrimstudio.com/web-design-budapest/)
+- [Restaurant Menu Design in Budapest](https://azrimstudio.com/menu-design-budapest/)
+- [Social Media Marketing Agency in Budapest](https://azrimstudio.com/social-media-management-budapest/)
+- [Website Designer in Budapest for Small Businesses](https://azrimstudio.com/web-design-budapest/)
 
 ## Languages
 

@@ -1,10 +1,10 @@
 ---
-title: "Brand Style Guide for Small Businesses: 7 Things Your One-Page Guide Needs"
+title: "Brand Style Guide for Small Businesses: 7 Essentials"
 url: https://azrimstudio.com/blog/brand-style-guide-small-business/
 language: en
 description: "Logo versions, colour codes, readable colour pairs, two fonts, font licences, voice and photo style: what a one-page brand style guide needs."
 ---
-# Brand Style Guide for Small Businesses: 7 Things Your One-Page Guide Needs
+# Brand Style Guide for Small Businesses: 7 Essentials
 
 Ask three people in a small business to make an Instagram post, a price list and a window poster, and you will often get three different brands: a slightly different green, a new font picked from a drop-down menu, and the logo stretched to fit. None of this happens on purpose. It happens because the rules only live in the owner’s head, or in a 40-page PDF from the designer that nobody opens.
 

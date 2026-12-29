@@ -1,10 +1,10 @@
 ---
-title: "Business Card Design: 7 Rules for a Card People Keep"
+title: "Business Card Design Rules: 7 Tips for a Card People Keep"
 url: https://azrimstudio.com/blog/business-card-design-rules/
 language: en
-description: "Size, bleed, hierarchy, readable text, print-ready files, a useful QR code and the right paper: 7 business card rules for small businesses."
+description: "Business card design rules for small businesses: size, bleed, hierarchy, readable text, print-ready files, a useful QR code and the right paper."
 ---
-# Business Card Design: 7 Rules for a Card People Keep
+# Business Card Design Rules: 7 Tips for a Card People Keep
 
 A business card is the smallest piece of design your business owns, and often the one people hold the longest. It goes into a wallet after a meeting, sits next to the till in a café, or ends up stuck on the fridge. When it looks sharp, it quietly says “this business is organised”. When the text is cut off at the edge or the phone number is too small to read, it says the opposite.
 

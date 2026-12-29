@@ -66,6 +66,6 @@ Szeretnél egy külső szemet a márkádra?
 
 Kapcsolódó szolgáltatások:
 
-Weboldal-készítés kisvállalkozásoknak Budapesten
+Weboldal készítés Budapesten kisvállalkozásoknak
 
 Közösségimédia-kezelés és tartalomtervezés Budapesten

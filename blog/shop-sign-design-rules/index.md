@@ -1,10 +1,10 @@
 ---
-title: "Shop Sign Design: 7 Rules for a Storefront People Notice"
+title: "Shop Sign Design Guidelines: 7 Rules for Signs People Notice"
 url: https://azrimstudio.com/blog/shop-sign-design-rules/
 language: en
-description: "Letter size, word count, contrast, shop windows and Budapest district rules: 7 practical fixes for a shop sign people can read from across the street."
+description: "Shop sign design guidelines: letter size, word count, contrast, shop windows and Budapest district rules – 7 fixes for a storefront people notice."
 ---
-# Shop Sign Design: 7 Rules for a Storefront People Notice
+# Shop Sign Design Guidelines: 7 Rules for Signs People Notice
 
 Your shop sign may be the hardest-working ad you have. It is on duty every hour you are open and every hour you are closed, and it is often the first thing a new customer ever sees of your business. Yet many signs are designed the way a business card is: on a laptop screen, at arm’s length, with no thought for the person walking past on the other side of the street.
 

@@ -10,35 +10,43 @@ A selection of projects led by Azrim Studio’s founder — from a single logo t
 
 Packaging · Brand identity · EU market
 
-## Organic food brand — EU launch
+## [Organic food brand — EU launch](https://azrimstudio.com/work/organic-food-brand-eu-launch/)
 
 New Way Group Kft. · Budapest
 
 Branding and visual identity for 17 organic food products prepared for France, Germany and Sweden, including packaging and launch materials.
 
+[Read the case study →](https://azrimstudio.com/work/organic-food-brand-eu-launch/)
+
 Logo · Packaging · Video
 
-## Luxury fashion brand identity
+## [Luxury fashion brand identity](https://azrimstudio.com/work/luxury-fashion-brand-identity/)
 
 Turanna Fashion · Azerbaijan
 
 A complete identity built from scratch — logo, packaging, catalogues and video campaigns for a luxury label.
 
+[Read the case study →](https://azrimstudio.com/work/luxury-fashion-brand-identity/)
+
 Marketing · Web · Video ads
 
-## Marketing, web and automation
+## [Marketing, web and automation](https://azrimstudio.com/work/aradi-market-marketing-web/)
 
 Arádi Market · Budapest
 
 Marketing management, web presence, video ads and automation for a Budapest supermarket.
 
+[Read the case study →](https://azrimstudio.com/work/aradi-market-marketing-web/)
+
 Creative direction · Campaigns · Exhibitions
 
-## International education campaigns
+## [International education campaigns](https://azrimstudio.com/work/international-college-campaigns/)
 
 Avicenna International College · Budapest
 
 Graphic design and advertising for a college with students from more than 30 countries: multi-country digital campaigns and exhibition booths.
+
+[Read the case study →](https://azrimstudio.com/work/international-college-campaigns/)
 
 Website · Video · Strategy
 
@@ -50,11 +58,13 @@ Website, promotional videos, social media strategy and campaigns for a Budapest 
 
 Social media · Brand design
 
-## Social media and visual identity
+## [Social media and visual identity](https://azrimstudio.com/work/dental-clinic-social-media/)
 
 Violindent · Dunakeszi
 
 Ongoing social media content and visual design for a dental clinic — post design, brand storytelling and community growth.
+
+[Read the case study →](https://azrimstudio.com/work/dental-clinic-social-media/)
 
 Logo · Packaging
 
@@ -88,6 +98,8 @@ Packaging & Label Design in Budapest
 
 Graphic Design Studio in Budapest
 
-Social Media Management in Budapest
+Restaurant Menu Design in Budapest
 
-Website Design for Small Businesses in Budapest
+Social Media Marketing Agency in Budapest
+
+Website Designer in Budapest for Small Businesses

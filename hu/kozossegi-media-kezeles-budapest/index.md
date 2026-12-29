@@ -79,8 +79,10 @@ Logótervezés Budapesten
 
 Csomagolás- és címketervezés Budapesten
 
-Grafikus stúdió Budapesten – grafikai tervezés
+Grafikai tervezés Budapesten – grafikus stúdió
 
-Weboldal-készítés kisvállalkozásoknak Budapesten
+Étlaptervezés és menütervezés Budapesten
+
+Weboldal készítés Budapesten kisvállalkozásoknak
 
 Blog
