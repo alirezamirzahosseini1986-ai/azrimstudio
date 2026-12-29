@@ -28,6 +28,12 @@ Every page below links to a Markdown copy (index.md) with the same content as th
 - [Work / portfolio](https://azrimstudio.com/work/index.md): selected branding, packaging, campaign and website projects.
 - [Munkáink](https://azrimstudio.com/hu/munkaink/index.md)
 - [Case study: The Budapest Prime Brief](https://azrimstudio.com/work/prime-brief/index.md)
+
+## International clients (English)
+- [Packaging & Branding for EU Market Entry](https://azrimstudio.com/eu-market-entry-packaging-design/index.md): Packaging and brand design for US and international brands launching in Europe: multi-country packs, label layouts for EU rules, launch materials.
+- [Arabic & Persian Bilingual Brand Identity](https://azrimstudio.com/arabic-persian-bilingual-branding/index.md): Bilingual brand identity in Latin and Arabic script: logos, typography and right-to-left layouts for Persian, Arabic and English-speaking audiences.
+- [Remote Branding & Design Studio for International Clients](https://azrimstudio.com/remote-design-studio/index.md): Work with a senior branding and design studio in Budapest from the US, UK or anywhere in Europe: clear process, English communication, overlap with US hours.
+
 - [Case study: Organic food brand for the EU market — New Way Group](https://azrimstudio.com/work/organic-food-brand-eu-launch/index.md): Case study: brand identity and packaging for a 17-product organic food range launched in France, Germany and Sweden, by Azrim Studio’s founder.
 - [Case study: Luxury fashion brand identity — Turanna Fashion](https://azrimstudio.com/work/luxury-fashion-brand-identity/index.md): Case study: a complete luxury identity built from scratch for Turanna Fashion — logo, packaging, tags, catalogues and campaigns, by Azrim Studio’s founder.
 - [Case study: College marketing campaigns — Avicenna International College](https://azrimstudio.com/work/international-college-campaigns/index.md): Case study: creative direction, brochures, exhibition booths and social media campaigns for a Budapest college with students from 30+ countries.

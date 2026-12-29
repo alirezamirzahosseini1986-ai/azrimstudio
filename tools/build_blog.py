@@ -102,7 +102,7 @@ FOOT_HU = ('<footer><div style="margin-bottom:10px"><a href="/hu/arculattervezes
 FOOT = ('<footer><div style="margin-bottom:10px"><a href="/branding-budapest/">Brand identity</a> · <a href="/logo-design-budapest/">Logo design</a> · '
         '<a href="/packaging-design-budapest/">Packaging design</a> · <a href="/graphic-design-budapest/">Graphic design</a> · <a href="/menu-design-budapest/">Menu design</a> · '
         '<a href="/social-media-management-budapest/">Social media management</a> · <a href="/web-design-budapest/">Web design</a></div>'
-        '<div style="margin-bottom:10px"><a href="/work/">Work</a> · <a href="/about/">About</a> · <a href="/blog/">Blog</a> · <a href="/hu/">Magyarul</a></div>'
+        '<div style="margin-bottom:10px">International: <a href="/remote-design-studio/">Remote design studio</a> · <a href="/eu-market-entry-packaging-design/">EU market entry packaging</a> · <a href="/arabic-persian-bilingual-branding/">Arabic &amp; Persian bilingual branding</a></div><div style="margin-bottom:10px"><a href="/work/">Work</a> · <a href="/about/">About</a> · <a href="/blog/">Blog</a> · <a href="/hu/">Magyarul</a></div>'
         '© 2026 Azrim Studio · Lechner Ödön fasor 1, 1095 Budapest · <a href="mailto:alireza@azrimstudio.com">alireza@azrimstudio.com</a> · <a href="https://wa.me/36705738870">+36 70 573 8870</a> · <a href="https://www.instagram.com/azrimstudio_bp">Instagram</a></footer>\n</body>\n</html>\n')
 
 
