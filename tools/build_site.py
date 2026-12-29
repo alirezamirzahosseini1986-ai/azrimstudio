@@ -10,7 +10,8 @@ import glob, html, json, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from build_blog import head, FOOT, FOOT_HU, SITE, ROOT  # noqa: E402
 import build_pages
-import build_cases  # noqa: E402
+import build_cases
+import build_intl  # noqa: E402
 
 HOME_UPDATED = '2026-12-10'   # change when the homepage itself is edited
 ABOUT_UPDATED = '2026-12-10'
@@ -261,7 +262,7 @@ def urls():
 
 
 def single_urls():
-    return [(f'{SITE}/work/prime-brief/', WORK_UPDATED)]
+    return [(f'{SITE}/work/prime-brief/', WORK_UPDATED)] + build_intl.single_urls()
 
 
 def write(path, text):
@@ -277,6 +278,7 @@ def main(posts=None):
     open(os.path.join(ROOT, '404.html'), 'w', encoding='utf-8').write(not_found())
     patch_prime_brief()
     build_cases.main()
+    build_intl.main()
     print('built about, work, 404')
 
 
@@ -433,7 +435,7 @@ def build_llms(posts):
           f'- [Work / portfolio]({SITE}/work/index.md): selected branding, packaging, campaign and website projects.',
           f'- [Munkáink]({SITE}/hu/munkaink/index.md)',
           f'- [Case study: The Budapest Prime Brief]({SITE}/work/prime-brief/index.md)',
-         ] + [f'- [Case study: {c["en"]["title"]}]({SITE}{build_cases.path(c, "en")}index.md): {c["en"]["desc"]}' for c in build_cases.CASES] + [
+         ] + ['', '## International clients (English)'] + [f'- [{p["title"]}]({SITE}{p["path"]}index.md): {p["desc"]}' for p in build_intl.PAGES] + [''] + [f'- [Case study: {c["en"]["title"]}]({SITE}{build_cases.path(c, "en")}index.md): {c["en"]["desc"]}' for c in build_cases.CASES] + [
           '', '## Blog (practical guides for small businesses)']
     for p in posts:
         L.append(f'- [{p["title_en"]}]({SITE}/blog/{p["slug"]}/index.md): {p["desc_en"]}')
