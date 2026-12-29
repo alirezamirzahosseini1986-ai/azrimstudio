@@ -8,6 +8,10 @@ description: "Practical branding, graphic design, website and social media advic
 
 Practical branding, design and social media advice for small businesses, with new articles regularly.
 
+## Brand Style Guide for Small Businesses: 7 Things Your One-Page Guide Needs
+
+Logo versions, colour codes, readable colour pairs, two fonts, font licences, voice and photo style: what a one-page brand style guide needs.
+
 ## Logo Design for Small Business: 7 Rules for a Logo That Works Everywhere
 
 Where it lives, how it looks small, one colour, a logo family, a readable name, the right files and clear rights: 7 logo rules for small businesses.

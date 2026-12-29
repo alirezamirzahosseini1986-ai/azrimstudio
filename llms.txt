@@ -28,6 +28,7 @@ Every page below links to a Markdown copy (index.md) with the same content as th
 - [Case study: The Budapest Prime Brief](https://azrimstudio.com/work/prime-brief/index.md)
 
 ## Blog (practical guides for small businesses)
+- [Brand Style Guide for Small Businesses: 7 Things Your One-Page Guide Needs](https://azrimstudio.com/blog/brand-style-guide-small-business/index.md): Logo versions, colour codes, readable colour pairs, two fonts, font licences, voice and photo style: what a one-page brand style guide needs.
 - [Logo Design for Small Business: 7 Rules for a Logo That Works Everywhere](https://azrimstudio.com/blog/logo-design-rules-small-business/index.md): Where it lives, how it looks small, one colour, a logo family, a readable name, the right files and clear rights: 7 logo rules for small businesses.
 - [Instagram Profile for Local Business: 7 Fixes That Bring Customers](https://azrimstudio.com/blog/instagram-profile-local-business-fixes/index.md): A searchable name, a clear bio, contact buttons, one main link, a readable photo, pinned posts and the taller grid: 7 Instagram profile fixes.
 - [Small Business Website: 7 Fixes for Customers on Their Phones](https://azrimstudio.com/blog/small-business-website-mobile-fixes/index.md): Test on a real phone, answer the big questions first, one-tap contact, fast loading, no jumping, readable text: 7 mobile website fixes.
@@ -38,6 +39,7 @@ Every page below links to a Markdown copy (index.md) with the same content as th
 - [5 Signs Your Brand Looks Cheap — and How to Fix Each One](https://azrimstudio.com/blog/5-signs-your-brand-looks-cheap/index.md): Too many fonts, random colours, a logo that vanishes when small, stock photos, inconsistency: five signs a small business looks cheap, and how to fix each.
 
 ## Blog magyarul
+- [Arculati kézikönyv kisvállalkozásoknak: 7 dolog, ami nem hiányozhat az egyoldalas útmutatóból](https://azrimstudio.com/blog/brand-style-guide-small-business/hu/index.md)
 - [Logótervezés kisvállalkozásoknak: 7 szabály, hogy a logó mindenhol működjön](https://azrimstudio.com/blog/logo-design-rules-small-business/hu/index.md)
 - [Instagram-profil helyi vállalkozásoknak: 7 javítás, amely ügyfelet hoz](https://azrimstudio.com/blog/instagram-profile-local-business-fixes/hu/index.md)
 - [Kisvállalkozói weboldal: 7 javítás a mobilon érkező ügyfelekért](https://azrimstudio.com/blog/small-business-website-mobile-fixes/hu/index.md)

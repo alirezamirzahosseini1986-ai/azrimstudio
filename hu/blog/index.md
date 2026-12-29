@@ -8,6 +8,10 @@ description: "Gyakorlati tanácsok arculatról, grafikáról, weboldalról és k
 
 Gyakorlati tanácsok arculatról, grafikáról és közösségi médiáról kisvállalkozásoknak. Rendszeresen új cikkekkel.
 
+## Arculati kézikönyv kisvállalkozásoknak: 7 dolog, ami nem hiányozhat az egyoldalas útmutatóból
+
+Logóváltozatok, színkódok, olvasható színpárok, két betűtípus, licencek, hangnem és fotóstílus: ezek kerüljenek az egyoldalas arculati kézikönyvbe.
+
 ## Logótervezés kisvállalkozásoknak: 7 szabály, hogy a logó mindenhol működjön
 
 Hol jelenik meg, kicsiben is működik-e, egy színben, logócsalád, olvasható név, jó fájlok és tiszta jogok: 7 logószabály kisvállalkozásoknak.
